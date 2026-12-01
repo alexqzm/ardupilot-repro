@@ -153,7 +153,7 @@ def test_statement_and_report():
                         "targets": [{"build_commit": "f" * 40}]}]}
     assert IMG.find(b"apfwver") < 0          # синтетический образ без AP_FWVersion: версия не определяется
     s = report.summary(plan, [res])
-    assert s["sample"] == {"n": 1, "ok": 1, "wilson95": [round(report.wilson(1, 1)[0], 4), 1.0]}
+    assert s["sample"] == {"n": 1, "ok": 1, "wilson95": [report.wilson(1, 1)[0], 1.0]}
     md = report.markdown(plan, "p", [res])
     assert "| Copter-4.7.2 | CubeOrange | выборка | совпадает побитово |" in md
     assert "| Copter-4.7.2 | `ffffffff` | `ffffffff` | 4.7.2-FIRMWARE_VERSION_TYPE_OFFICIAL |" in md
@@ -168,6 +168,12 @@ def test_wilson():
     assert 0.96 < lo < 0.97 and hi == pytest.approx(1.0)
     lo, hi = report.wilson(0, 10)
     assert lo == pytest.approx(0.0, abs=1e-12) and 0.27 < hi < 0.28
+
+
+def test_wilson_rounded_once():
+    # 46 из 48, как в study-2026-11: верхняя граница 0,98849…; округление до 4 знаков перед выводом давало 98,9 %
+    lo, hi = report.wilson(46, 48)
+    assert report._pct(lo) == "86,0 %" and report._pct(hi) == "98,8 %"
 
 
 def test_romfs_unpack_formats():
