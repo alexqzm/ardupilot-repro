@@ -1,6 +1,7 @@
 # ardupilot-repro
 
 [![CI](https://github.com/alexqzm/ardupilot-repro/actions/workflows/ci.yml/badge.svg)](https://github.com/alexqzm/ardupilot-repro/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24719243.svg)](https://doi.org/10.5281/zenodo.24719243)
 
 Воспроизводимость официальных прошивок [ArduPilot](https://ardupilot.org): можно ли, имея только
 открытый исходный код, получить побитово ту же прошивку, что опубликована на
