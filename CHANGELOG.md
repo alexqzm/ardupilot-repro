@@ -3,7 +3,7 @@
 Формат — [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/),
 версии — [SemVer](https://semver.org/lang/ru/). До 1.0 форматы плана и результатов могут меняться.
 
-## [Unreleased]
+## [0.1.0] — 2026-12-01
 
 ### Добавлено
 - Инструмент `aprepro`: манифест firmware.ardupilot.org, план с постоянной панелью плат и
