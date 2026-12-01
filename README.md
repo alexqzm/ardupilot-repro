@@ -3,6 +3,8 @@
 [![CI](https://github.com/alexqzm/ardupilot-repro/actions/workflows/ci.yml/badge.svg)](https://github.com/alexqzm/ardupilot-repro/actions/workflows/ci.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24719243.svg)](https://doi.org/10.5281/zenodo.24719243)
 
+**English:** [README.en.md](README.en.md)
+
 Воспроизводимость официальных прошивок [ArduPilot](https://ardupilot.org): можно ли, имея только
 открытый исходный код, получить побитово ту же прошивку, что опубликована на
 [firmware.ardupilot.org](https://firmware.ardupilot.org). Инструмент `aprepro` пересобирает
@@ -58,10 +60,13 @@
   эти прошивки не воспроизводит; с деревом, каталогом сборки и тулчейном в тех же каталогах — все
   11 совпали побитово. В 4.7 ArduPilot добавил `-ffile-prefix-map` и убрал `__FILE__` из
   утверждений lwIP.
-- **Тег Copter-4.6.3 не указывает на коммит официальной сборки.** Официальные прошивки Copter
-  stable-4.6.3 собраны из `3fc7011a`, тег указывает на следующий коммит `92b0cd78`, который меняет
-  тип выпуска с BETA на OFFICIAL. В образах официальных прошивок зашит тип BETA, рядом лежит
-  `firmware-version.txt` с OFFICIAL; ни одна из 8 плат, собранных из тега, не совпала.
+- **Архив Copter 4.6.3 отстаёт от тега.** Тег `Copter-4.6.3` указывает на `92b0cd78` — коммит
+  перевыпуска 20.11.2025: в первом выпуске тип остался BETA ([объявление](https://discuss.ardupilot.org/t/copter-4-6-3-released/140596)). По снимку
+  манифеста все 469 прошивок плат в `stable-4.6.3` собраны из предыдущего коммита `3fc7011a`, из
+  `92b0cd78` — только `sitl` и `sitl-heli`. В образах плат зашит тип BETA, рядом лежит
+  `firmware-version.txt` с OFFICIAL. Пересборка из коммита, который называет сервер, совпадает:
+  образ получается из этого коммита, но отсюда не следует, что коммит и есть выпуск. Ни одна из 8
+  плат, собранных из тега, не совпала, поэтому коммит из `git-version.txt` нужно сверять с тегом.
 
 ## Как это работает
 
@@ -145,8 +150,9 @@ cosign verify-blob-attestation --type urn:scii:predicate:rebuild:v1 \
 Три изделия, четыре линейки и 12 плат на группу; Sub, вертолётные варианты, Tracker, AP_Periph и
 форматы кроме `.apj` не проверялись. Среда официального сервера сборки не опубликована —
 реализация zlib на нём выведена из того, какой вывод совпадает, каталоги — из путей в официальных
-образах. SHA-256 тулчейна закреплён по первой загрузке. Совпадение подтверждает происхождение
-прошивки из коммита, а не безопасность кода.
+образах. SHA-256 тулчейна закреплён по первой загрузке. Состояние архива сервера известно по
+снимку манифеста от 06.11.2026. Совпадение подтверждает происхождение прошивки из коммита, а не
+безопасность кода.
 
 ## Связанные репозитории
 
@@ -157,19 +163,7 @@ cosign verify-blob-attestation --type urn:scii:predicate:rebuild:v1 \
 
 ## In English
 
-Are official ArduPilot firmware files on firmware.ardupilot.org bit-for-bit reproducible from the
-public source? `aprepro` rebuilds them from the release commit with the pinned toolchain,
-compares the `.apj` files, explains mismatches (byte regions, ELF symbols, ROMFS blobs, build paths
-embedded in the image) and emits an in-toto rebuild attestation usable as SCII evidence s24. A
-pre-registered plan covers 152 builds (Copter, Plane and Rover; the latest release of the 4.4–4.7
-lines; a fixed panel of boards plus a seeded random sample). Result: 133 of 144 official firmware
-files rebuilt bit-for-bit with a standard in-tree build; the other 11 embed the build server's
-paths (lwIP `__FILE__` assertions with an out-of-tree `waf --out` build in 4.5–4.6, debug data in
-the external-flash image of SPRacingH7 in 4.4.4) and match once the source tree, build directory
-and toolchain sit at the server's paths, which can be read from the official image itself. Every
-image also depends on the zlib implementation linked into Python (ROMFS compression; zlib-ng output
-differs from classic zlib), and the Copter-4.6.3 tag points to a commit later than the one the
-official binaries were built from.
+Description, findings and instructions in English: [README.en.md](README.en.md).
 
 ## Лицензия
 
