@@ -124,7 +124,7 @@ def run_group(plan: dict, plan_name: str, gid: str, work: Path, results: Path, b
                 except (ToolError, ElfError, OSError) as e:
                     res["diagnosis"] = {"cause": "unavailable", "error": str(e)[-500:]}
             res["finished"] = now_utc()
-            wjson(out / f"{t['board']}.intoto.json", statement(res, tc))
+            wjson(out / f"{t['board']}.intoto.json", statement(res, tc, python=env["python"]))
         except (ToolError, ApjError, OSError) as e:
             res.update(verdict="error", stage=stage, error=str(e)[-2000:], finished=now_utc())
         except Exception as e:                       # непредвиденное: записать и перейти к следующей плате

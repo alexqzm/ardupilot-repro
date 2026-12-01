@@ -38,6 +38,7 @@ jobs:
           a, b = (json.load(open(p)) for p in sys.argv[1:])
           for p in (a, b):
               p.pop("created")
+              p.pop("tool")    # версия, которой составлен план (0.1.0), в сверку не входит
           assert a == b, "план не воспроизводится из снимка манифеста"
           print("план воспроизводится:", sum(len(g["targets"]) for g in a["groups"]), "сборок")
           PY
