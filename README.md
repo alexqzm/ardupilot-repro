@@ -137,9 +137,13 @@ aprepro run plans/study-2026-11.json --group Copter-4.5.7 --board Pixhawk6X \
 
 ### Проверка подписанной аттестации
 
+Аттестации опубликованного прогона не подписаны: подпись создаётся, только если запустить
+`rebuild` с параметром `attest`, и тогда пакет `<плата>.sigstore.json` ложится в результаты рядом с
+аттестацией. Проверка такого пакета:
+
 ```bash
 cosign verify-blob-attestation --type urn:scii:predicate:rebuild:v1 \
-  --bundle results/study-2026-11/Copter-4.7.2/CubeOrange.sigstore.json \
+  --bundle results/<план>/<группа>/<плата>.sigstore.json \
   --certificate-identity-regexp '^https://github.com/alexqzm/ardupilot-repro/\.github/workflows/rebuild\.yml@' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
   arducopter.apj    # официальный файл с firmware.ardupilot.org

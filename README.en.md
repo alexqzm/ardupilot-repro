@@ -135,9 +135,13 @@ results without rebuilding.
 
 ### Verifying a signed attestation
 
+The attestations of the published run are not signed: a signature is made only when `rebuild`
+runs with the `attest` input, and the bundle `<board>.sigstore.json` then lands in the results next
+to the attestation. To verify such a bundle:
+
 ```bash
 cosign verify-blob-attestation --type urn:scii:predicate:rebuild:v1 \
-  --bundle results/study-2026-11/Copter-4.7.2/CubeOrange.sigstore.json \
+  --bundle results/<plan>/<group>/<board>.sigstore.json \
   --certificate-identity-regexp '^https://github.com/alexqzm/ardupilot-repro/\.github/workflows/rebuild\.yml@' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
   arducopter.apj    # the official file from firmware.ardupilot.org
