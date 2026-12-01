@@ -78,7 +78,9 @@ def summary(plan: dict, rows: list) -> dict:
     by_debug = [r for r in pathful if host_dirs(r["paths_official"])]
     return {"groups": by_group,
             "release": {"n": len(release), **{v: sum(r["verdict"] == v for r in release) for v in VERDICTS[:3]}},
-            "sample": {"n": len(sample), "ok": k, "wilson95": [round(lo, 4), round(hi, 4)]},
+            # границы без округления: их округляет один раз _pct при выводе. Округление до 4 знаков здесь
+            # давало двойное округление: для 46 из 48 верхняя граница 0,98849… → 0,9885 → 98,9 % вместо 98,8 %.
+            "sample": {"n": len(sample), "ok": k, "wilson95": [lo, hi]},
             "romfs_official": {"checked": len(checked), "with_compressed": len(packed),
                                "local_zlib_all_equal": sum(c["local_zlib_all_equal"] for c in packed),
                                "zlib_ng_differs": sum(c.get("zlib_ng_differs") is True for c in packed),
