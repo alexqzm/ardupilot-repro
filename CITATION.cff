@@ -3,7 +3,7 @@ message: "Если вы используете эти данные или инс
 title: "ardupilot-repro: воспроизводимость официальных прошивок ArduPilot"
 type: software
 version: 0.1.2
-date-released: 2026-12-01
+date-released: 2026-12-02
 doi: 10.5281/zenodo.24719243
 license: Apache-2.0
 repository-code: "https://github.com/alexqzm/ardupilot-repro"
