@@ -153,7 +153,8 @@ Three vehicle types, four release series and 12 boards per group; Sub, helicopte
 Tracker, AP_Periph and formats other than `.apj` were not rebuilt. The environment of the official
 build server is not published: its zlib implementation is inferred from which output matches, and
 its directories from the paths in the official images. The toolchain SHA-256 is pinned on first
-download. The state of the server's archive is known from the manifest snapshot of 6 November 2026.
+download. The state of the server's archive is known from the manifest snapshot of 6 November 2026; on
+2 December 2026 the board directories in `stable-4.6.3` were dated 4 November 2025.
 A match confirms that the firmware is built from the named commit, not that the code is safe.
 
 ## Related repositories
