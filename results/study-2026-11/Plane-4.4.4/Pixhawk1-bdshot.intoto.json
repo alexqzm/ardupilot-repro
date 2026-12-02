@@ -12,6 +12,7 @@
   },
   "environment": {
    "outDir": null,
+   "python": "3.10.22",
    "pythonZlib": "1.3",
    "srcPath": "/home/runner/work/_temp/work/src/16b783822905",
    "toolchainDir": "/home/runner/work/_temp/work/toolchain/gcc-arm-none-eabi-10-2020-q4-major"
@@ -25,6 +26,7 @@
   "source": {
    "commit": "16b783822905668b160b0eb1ef5599ce0d3a0231",
    "tag": "Plane-4.4.4",
+   "tagCommit": "16b783822905668b160b0eb1ef5599ce0d3a0231",
    "uri": "git+https://github.com/ArduPilot/ardupilot@16b783822905668b160b0eb1ef5599ce0d3a0231"
   },
   "toolchain": {

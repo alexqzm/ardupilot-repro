@@ -144,9 +144,12 @@ def test_statement_and_report():
            "build_commit": "f" * 40, "manifest_commit": "f" * 40, "git_version_commit": "f" * 40,
            "firmware_version": "4.7.2-FIRMWARE_VERSION_TYPE_OFFICIAL", "official_url": "https://x/arducopter.apj",
            "finished": "2026-11-06T00:00:00Z", "role": "sample", "group": "Copter-4.7.2", "build_from": "release",
-           **compare(apj(IMG), apj(IMG))}
-    st = statement(res, {"name": "tc", "url": "https://tc", "sha256": "a" * 64})
+           "tag_commit": "e" * 40, **compare(apj(IMG), apj(IMG))}
+    st = statement(res, {"name": "tc", "url": "https://tc", "sha256": "a" * 64}, python="3.11.18")
     assert st["predicateType"] == PREDICATE_TYPE and st["predicate"]["result"] == "MATCH"
+    # коммит тега рядом с коммитом сборки: MATCH не читается как подтверждение сборки из тега
+    assert st["predicate"]["source"]["commit"] == "f" * 40 and st["predicate"]["source"]["tagCommit"] == "e" * 40
+    assert st["predicate"]["environment"]["python"] == "3.11.18"
     assert st["predicate"]["rebuilt"]["sha256"] == st["predicate"]["candidate"]["sha256"]
     plan = {"created": "2026-11-06T00:00:00Z", "manifest": {"sha256": "b" * 64}, "toolchain": "tc",
             "groups": [{"id": "Copter-4.7.2", "build_from": "release", "tag_commit": "f" * 40, "boards_in_release": 7,
@@ -251,3 +254,23 @@ def test_report_variants(tmp_path):
     assert "| дерево в каталоге сборочного сервера, сборка вне дерева (waf --out) | Copter-4.5.7 | Pixhawk6X | " \
            "не совпадает | совпадает побитово | 1.3 | `/mnt/srv`; `--out /tmp/out` |" in md
 
+
+
+def test_regenerate_keeps_builder(tmp_path):
+    from aprepro.attest import regenerate
+    res = {"vehicle": "Copter", "version": "4.6.3", "board": "CubeOrange", "tag": "Copter-4.6.3",
+           "tag_commit": "9" * 40, "build_commit": "3" * 40, "official_url": "https://x/arducopter.apj",
+           "finished": "2026-11-06T00:00:00Z", **compare(apj(IMG), apj(IMG))}
+    env = {"python": "3.11.18", "toolchain": {"name": "tc", "url": "https://tc", "sha256": "a" * 64}}
+    g = tmp_path / "study" / "Copter-4.6.3"
+    g.mkdir(parents=True)
+    (g / "CubeOrange.json").write_text(json.dumps(res))
+    (g / "_group.json").write_text(json.dumps(env))
+    old = statement(res, env["toolchain"], builder="https://github.com/o/r/actions/runs/1")
+    del old["predicate"]["source"]["tagCommit"], old["predicate"]["environment"]["python"]
+    (g / "CubeOrange.intoto.json").write_text(json.dumps(old))
+    assert regenerate(tmp_path) == [g / "CubeOrange.intoto.json"]
+    st = json.loads((g / "CubeOrange.intoto.json").read_text())
+    assert st["predicate"]["builder"]["id"] == "https://github.com/o/r/actions/runs/1"
+    assert st["predicate"]["source"]["tagCommit"] == "9" * 40 and st["predicate"]["environment"]["python"] == "3.11.18"
+    assert st["predicate"]["source"]["commit"] == "3" * 40 and st["predicate"]["result"] == "MATCH"

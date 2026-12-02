@@ -12,8 +12,10 @@
   },
   "environment": {
    "outDir": "/tmp/aprepro-out",
+   "python": "3.11.18",
    "pythonZlib": "1.3",
-   "srcPath": "/mnt/volume_nyc3_01/autotest/APM/APM"
+   "srcPath": "/mnt/volume_nyc3_01/autotest/APM/APM",
+   "toolchainDir": null
   },
   "finishedOn": "2026-11-06T20:25:16Z",
   "rebuilt": {
@@ -24,6 +26,7 @@
   "source": {
    "commit": "0358a9c210bc6c965006f5d6029239b7033616df",
    "tag": "Plane-4.5.7",
+   "tagCommit": "0358a9c210bc6c965006f5d6029239b7033616df",
    "uri": "git+https://github.com/ArduPilot/ardupilot@0358a9c210bc6c965006f5d6029239b7033616df"
   },
   "toolchain": {

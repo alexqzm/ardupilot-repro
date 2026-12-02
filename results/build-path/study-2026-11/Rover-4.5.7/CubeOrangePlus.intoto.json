@@ -12,8 +12,10 @@
   },
   "environment": {
    "outDir": "/tmp/aprepro-out",
+   "python": "3.11.18",
    "pythonZlib": "1.3",
-   "srcPath": "/mnt/volume_nyc3_01/autotest/APM/APM"
+   "srcPath": "/mnt/volume_nyc3_01/autotest/APM/APM",
+   "toolchainDir": null
   },
   "finishedOn": "2026-11-06T20:24:38Z",
   "rebuilt": {
@@ -24,6 +26,7 @@
   "source": {
    "commit": "52bed8d542003c4767fea21b0f5a78fe864a377f",
    "tag": "Rover-4.5.7",
+   "tagCommit": "52bed8d542003c4767fea21b0f5a78fe864a377f",
    "uri": "git+https://github.com/ArduPilot/ardupilot@52bed8d542003c4767fea21b0f5a78fe864a377f"
   },
   "toolchain": {
