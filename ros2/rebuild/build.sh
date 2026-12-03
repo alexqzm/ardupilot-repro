@@ -8,7 +8,8 @@
 #   PHASE=uris  — только записать в /io/uris.txt адреса всех пакетов, которые понадобятся
 #                 (их параллельно скачивает хост: snapshot.ubuntu.com медленный при одном соединении);
 #   PHASE=build — установка (из предзагруженного кэша) и сборка.
-# REPEAT=1 — вторая сборка из нетронутой копии исходников без ccache (проверка детерминизма).
+# REPEAT=1 — вторая сборка из нетронутой копии исходников без ccache (проверка детерминизма);
+#            если она разошлась с первой — ещё две с PYTHONHASHSEED=0.
 set -euo pipefail
 export PS4='+ $(date -u +%T) '
 set -x
@@ -75,5 +76,15 @@ if [ "${REPEAT:-0}" = 1 ]; then
     cp -a /tmp/pristine "/tmp/binarydeb/$SRCDIR"
     chown -R "$BUILD_UID:$BUILD_UID" "/tmp/binarydeb/$SRCDIR"
     build /io/run2 "CCACHE_DISABLE=1"
+    # если две сборки разошлись — ещё две с закреплённым PYTHONHASHSEED: так видно, виноват ли
+    # случайный порядок обхода множеств в генераторах кода на Python
+    if ! cmp -s /io/run1/"${DEB}_${VER}"_*.deb /io/run2/"${DEB}_${VER}"_*.deb; then
+        for r in run3 run4; do
+            rm -rf "/tmp/binarydeb/$SRCDIR"
+            cp -a /tmp/pristine "/tmp/binarydeb/$SRCDIR"
+            chown -R "$BUILD_UID:$BUILD_UID" "/tmp/binarydeb/$SRCDIR"
+            build "/io/$r" "CCACHE_DISABLE=1 PYTHONHASHSEED=0"
+        done
+    fi
 fi
 chmod -R a+rwX /io

@@ -116,6 +116,13 @@ def main():
                              "identical_to_official": bool(ours_deb and sha256(ours_deb) == sha256(official_deb))}
             if ours_deb and r1 and sha256(ours_deb) != sha256(r1):
                 res["repeat"]["diffoscope"] = diffoscope(r1, ours_deb, os.path.join(out, "diffoscope-run1-run2.txt"))
+    r3, r4 = (find(os.path.join(io, r), f"{deb}_{ver}_") if os.path.isdir(os.path.join(io, r)) else None
+              for r in ("run3", "run4"))
+    if r3 and r4:
+        res["hashseed"] = {"run3_identical_to_run4": sha256(r3) == sha256(r4),
+                           "run3_identical_to_official": sha256(r3) == sha256(official_deb)}
+        if sha256(r3) != sha256(r4):
+            res["hashseed"]["diffoscope"] = diffoscope(r3, r4, os.path.join(out, "diffoscope-run3-run4.txt"))
     with open(os.path.join(out, "result.json"), "w", encoding="utf-8") as f:
         json.dump(res, f, ensure_ascii=False, indent=1)
     print(json.dumps({k: res.get(k) for k in ("deb", "status", "identical", "source_from", "installed_ros_built_later")},

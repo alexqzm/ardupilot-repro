@@ -84,7 +84,7 @@ docker run --rm --network=host -v "$HERE:/rebuild:ro" -v "$OUT/io:/io" -v "$WORK
     "$IMG" bash /rebuild/prep.sh 2>&1 | tee "$OUT/prep.log" || status=prep_failed
 t1=$(date +%s)
 if [ "$status" = ok ]; then
-    run build.sh uris.log uris && python3 "$HERE/prefetch.py" "$OUT/io/uris.txt" "$APT_DIR/archives" 16 \
+    run build.sh uris.log uris && python3 "$HERE/prefetch.py" "$OUT/io/uris.txt" "$APT_DIR/archives" 12 \
         | tee "$OUT/prefetch.log" || status=env_failed
 fi
 t2=$(date +%s)

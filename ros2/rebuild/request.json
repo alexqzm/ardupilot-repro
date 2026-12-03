@@ -1,59 +1,861 @@
 {
- "name": "pilot-3",
+ "name": "jazzy-2026-11-16-n50",
  "created": "2026-12-03",
  "distro": "jazzy",
  "codename": "noble",
  "arch": "amd64",
  "snapshot": "2026-11-16",
  "repeat": true,
- "note": "отладка конвейера: по одному пакету C++, Python и интерфейсов",
+ "note": "стратифицированная случайная выборка, пропорциональное размещение по методу наибольших остатков",
+ "sampling": {
+  "population": "пакеты ros-jazzy-* снимка 2026-11-16 (amd64), выпущенные в rosdistro на теге jazzy/2026-11-16, без -dbgsym",
+  "strata_rule": "vendor — имя содержит vendor; interfaces — Depends содержит ros-jazzy-rosidl-default-runtime или rosidl-typesupport; compiled — Depends содержит libc6, libstdc++6 или libgcc-s1; python — Depends содержит python3; other — остальные",
+  "population_sizes": {
+   "compiled": 1123,
+   "interfaces": 386,
+   "other": 729,
+   "python": 149,
+   "vendor": 77
+  },
+  "allocation": {
+   "vendor": 1,
+   "interfaces": 8,
+   "other": 15,
+   "compiled": 23,
+   "python": 3
+  },
+  "seed_text": "ros2-pilot stage 2: jazzy snapshot 2026-11-16 amd64, n=50",
+  "seed": "5a3cddfc8524b10b78e0d93ab42c3d10355592181d71fcb248f702d2329a9323",
+  "method": "random.Random(seed).sample(sorted(names), k) по слоям в алфавитном порядке слоёв"
+ },
  "targets": [
   {
-   "deb": "ros-jazzy-rcpputils",
-   "version": "2.11.4-1noble.20261031.122131",
-   "filename": "pool/main/r/ros-jazzy-rcpputils/ros-jazzy-rcpputils_2.11.4-1noble.20261031.122131_amd64.deb",
-   "sha256": "a5ffdcb8256261707d07a4ab90bb9ce767354fdada251db8dd96729202dca2d9",
-   "size": 55746,
+   "deb": "ros-jazzy-canopen-402-driver",
+   "version": "0.3.4-1noble.20261105.094607",
+   "filename": "pool/main/r/ros-jazzy-canopen-402-driver/ros-jazzy-canopen-402-driver_0.3.4-1noble.20261105.094607_amd64.deb",
+   "sha256": "a478314637330ed5326d6be108bb5797783d5fd9282184f3356ff269ddfbd746",
+   "size": 260826,
    "dbgsym": {
-    "filename": "pool/main/r/ros-jazzy-rcpputils/ros-jazzy-rcpputils-dbgsym_2.11.4-1noble.20261031.122131_amd64.deb",
-    "sha256": "62c8ee6eafa8aa97ccd56acf0bdf26bb4c96e5d615931f04a8aa776f40f0f006",
-    "size": 214336
+    "filename": "pool/main/r/ros-jazzy-canopen-402-driver/ros-jazzy-canopen-402-driver-dbgsym_0.3.4-1noble.20261105.094607_amd64.deb",
+    "sha256": "9ade56009e2b7798c4373f5601fe029ac1a74cc01be7b0a008bbc40da645acd1",
+    "size": 5574336
    },
-   "rosdistro_version": "2.11.4-1",
-   "release_url": "https://github.com/ros2-gbp/rcpputils-release.git",
-   "repo": "rcpputils",
-   "package": "rcpputils",
-   "stratum": "compiled"
+   "rosdistro_version": "0.3.4-1",
+   "release_url": "https://github.com/ros2-gbp/ros2_canopen-release.git",
+   "repo": "ros2_canopen",
+   "package": "canopen_402_driver",
+   "stratum": "compiled",
+   "same_version_at_head": true
   },
   {
-   "deb": "ros-jazzy-launch",
-   "version": "3.4.13-1noble.20261025.200209",
-   "filename": "pool/main/r/ros-jazzy-launch/ros-jazzy-launch_3.4.13-1noble.20261025.200209_amd64.deb",
-   "sha256": "0cdbb14bc669ccaac60f3514dffc73130c8986747aaf846f48dbd17a1cd3b111",
-   "size": 204822,
+   "deb": "ros-jazzy-canopen-inventus-driver",
+   "version": "0.1.3-1noble.20261105.115951",
+   "filename": "pool/main/r/ros-jazzy-canopen-inventus-driver/ros-jazzy-canopen-inventus-driver_0.1.3-1noble.20261105.115951_amd64.deb",
+   "sha256": "b29d41840f00e367c95537862e6d3b5845c828cfe3175afec1231d3049f8c4cd",
+   "size": 305888,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-canopen-inventus-driver/ros-jazzy-canopen-inventus-driver-dbgsym_0.1.3-1noble.20261105.115951_amd64.deb",
+    "sha256": "180e25dd269de2a1af71afbb7d733cb98420c2fb0192d7d9ab2f0695891f5f34",
+    "size": 6763388
+   },
+   "rosdistro_version": "0.1.3-1",
+   "release_url": "https://github.com/clearpath-gbp/canopen_inventus-release.git",
+   "repo": "canopen_inventus",
+   "package": "canopen_inventus_driver",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-cie-sample-application",
+   "version": "1.0.0-1noble.20261105.093257",
+   "filename": "pool/main/r/ros-jazzy-cie-sample-application/ros-jazzy-cie-sample-application_1.0.0-1noble.20261105.093257_amd64.deb",
+   "sha256": "3b47103d9036d10bbd4c4bcea283b312cc9276b0476e2122a7af431ba48fd38e",
+   "size": 164196,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-cie-sample-application/ros-jazzy-cie-sample-application-dbgsym_1.0.0-1noble.20261105.093257_amd64.deb",
+    "sha256": "83b7d2fbec144a0ff2809ec5a45ec215882ff27e6416f4a0f1e2967d8df33a63",
+    "size": 3650390
+   },
+   "rosdistro_version": "1.0.0-1",
+   "release_url": "https://github.com/ros2-gbp/callback_isolated_executor-release.git",
+   "repo": "callback_isolated_executor",
+   "package": "cie_sample_application",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-compass-conversions",
+   "version": "4.0.1-1noble.20261105.111725",
+   "filename": "pool/main/r/ros-jazzy-compass-conversions/ros-jazzy-compass-conversions_4.0.1-1noble.20261105.111725_amd64.deb",
+   "sha256": "2c79cf2a0ec506b56686f77647d0f403b763b9e75ae9919e1913613b3a9593d2",
+   "size": 471788,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-compass-conversions/ros-jazzy-compass-conversions-dbgsym_4.0.1-1noble.20261105.111725_amd64.deb",
+    "sha256": "78bea98367694ec21a3a10d3fdaa5f36ebd87d90904cf78c265c7618a3c9e894",
+    "size": 10751542
+   },
+   "rosdistro_version": "4.0.1-1",
+   "release_url": "https://github.com/ros2-gbp/compass-release.git",
+   "repo": "compass",
+   "package": "compass_conversions",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-cx-config-plugin",
+   "version": "0.1.3-1noble.20261105.125928",
+   "filename": "pool/main/r/ros-jazzy-cx-config-plugin/ros-jazzy-cx-config-plugin_0.1.3-1noble.20261105.125928_amd64.deb",
+   "sha256": "cfa557ca0b4552ea70d4f631235497e9b4349bfd4864f1d34401998ac8593aca",
+   "size": 64236,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-cx-config-plugin/ros-jazzy-cx-config-plugin-dbgsym_0.1.3-1noble.20261105.125928_amd64.deb",
+    "sha256": "2b31cdaf3a0265fe47195f28197934696d214a27e83cad99fd0272f72eab4943",
+    "size": 568174
+   },
+   "rosdistro_version": "0.1.3-1",
+   "release_url": "https://github.com/ros2-gbp/clips_executive-release.git",
+   "repo": "clips_executive",
+   "package": "cx_config_plugin",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-cx-tf2-pose-tracker-plugin",
+   "version": "0.1.3-1noble.20261105.104719",
+   "filename": "pool/main/r/ros-jazzy-cx-tf2-pose-tracker-plugin/ros-jazzy-cx-tf2-pose-tracker-plugin_0.1.3-1noble.20261105.104719_amd64.deb",
+   "sha256": "ab22a9c9e22eb9171b38b8f9a78bb3d416a35f007da0321cbf58f4b4f9478498",
+   "size": 209834,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-cx-tf2-pose-tracker-plugin/ros-jazzy-cx-tf2-pose-tracker-plugin-dbgsym_0.1.3-1noble.20261105.104719_amd64.deb",
+    "sha256": "fe623127f33aee7d1039ec6d2fa47c70fafda0155d48882632f89be3d3825c2e",
+    "size": 3421354
+   },
+   "rosdistro_version": "0.1.3-1",
+   "release_url": "https://github.com/ros2-gbp/clips_executive-release.git",
+   "repo": "clips_executive",
+   "package": "cx_tf2_pose_tracker_plugin",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-examples-rclcpp-minimal-timer",
+   "version": "0.19.7-1noble.20261105.102704",
+   "filename": "pool/main/r/ros-jazzy-examples-rclcpp-minimal-timer/ros-jazzy-examples-rclcpp-minimal-timer_0.19.7-1noble.20261105.102704_amd64.deb",
+   "sha256": "d707456a76c7aa5c69f3b991a74e1de973abb6dc875cee90cfba2293b8fcabe8",
+   "size": 16652,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-examples-rclcpp-minimal-timer/ros-jazzy-examples-rclcpp-minimal-timer-dbgsym_0.19.7-1noble.20261105.102704_amd64.deb",
+    "sha256": "dedf697dc57eab9ccccbbcc4f848a84c2e64f69b66804ab4f6a4cb419229425c",
+    "size": 489694
+   },
+   "rosdistro_version": "0.19.7-1",
+   "release_url": "https://github.com/ros2-gbp/examples-release.git",
+   "repo": "examples",
+   "package": "examples_rclcpp_minimal_timer",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-hardware-interface-testing",
+   "version": "4.50.0-1noble.20261105.140125",
+   "filename": "pool/main/r/ros-jazzy-hardware-interface-testing/ros-jazzy-hardware-interface-testing_4.50.0-1noble.20261105.140125_amd64.deb",
+   "sha256": "97d748de7f563752ec28bce2044a1afff4cadccbadbe4a8eeb38e50fdd5f8973",
+   "size": 54114,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-hardware-interface-testing/ros-jazzy-hardware-interface-testing-dbgsym_4.50.0-1noble.20261105.140125_amd64.deb",
+    "sha256": "f0ec7690e41ece3dae8cc8fc598085044566bea904896c142e4f6ce026e357ff",
+    "size": 1363720
+   },
+   "rosdistro_version": "4.50.0-1",
+   "release_url": "https://github.com/ros2-gbp/ros2_control-release.git",
+   "repo": "ros2_control",
+   "package": "hardware_interface_testing",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-leo-fw",
+   "version": "2.6.1-1noble.20261105.101934",
+   "filename": "pool/main/r/ros-jazzy-leo-fw/ros-jazzy-leo-fw_2.6.1-1noble.20261105.101934_amd64.deb",
+   "sha256": "df983771f21981506f65945818b3d565976140637c2fcbfc7ad8553da075280e",
+   "size": 392286,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-leo-fw/ros-jazzy-leo-fw-dbgsym_2.6.1-1noble.20261105.101934_amd64.deb",
+    "sha256": "508b99d8811cc52ceca30a254626d891bcf9c2d0a8c8ca6d66997e76a2fc19f0",
+    "size": 4727998
+   },
+   "rosdistro_version": "2.6.1-1",
+   "release_url": "https://github.com/ros2-gbp/leo_robot-release.git",
+   "repo": "leo_robot",
+   "package": "leo_fw",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-log-view",
+   "version": "0.4.0-1noble.20261105.090238",
+   "filename": "pool/main/r/ros-jazzy-log-view/ros-jazzy-log-view_0.4.0-1noble.20261105.090238_amd64.deb",
+   "sha256": "3951e35cfcde39031e7debb8ec3f610b086719328e9d537a597a2156432b3d61",
+   "size": 341962,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-log-view/ros-jazzy-log-view-dbgsym_0.4.0-1noble.20261105.090238_amd64.deb",
+    "sha256": "1c6650db7d351b0c1884477b0f6bdd28ce47bd31e0d1a845ed4c44019e89975f",
+    "size": 4420598
+   },
+   "rosdistro_version": "0.4.0-1",
+   "release_url": "https://github.com/ros2-gbp/log_view-release.git",
+   "repo": "log_view",
+   "package": "log_view",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-magnetometer-pipeline",
+   "version": "4.0.1-1noble.20261105.111215",
+   "filename": "pool/main/r/ros-jazzy-magnetometer-pipeline/ros-jazzy-magnetometer-pipeline_4.0.1-1noble.20261105.111215_amd64.deb",
+   "sha256": "c68b06febee6e7ef89dccf85dac783c24c33de656d1d48d1cded13aa790b17d0",
+   "size": 150046,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-magnetometer-pipeline/ros-jazzy-magnetometer-pipeline-dbgsym_4.0.1-1noble.20261105.111215_amd64.deb",
+    "sha256": "eef1c8a8dfff72cca1ed3a3ba70636aefa2c05ca7754587261a25de6b7fad221",
+    "size": 3382022
+   },
+   "rosdistro_version": "4.0.1-1",
+   "release_url": "https://github.com/ros2-gbp/compass-release.git",
+   "repo": "compass",
+   "package": "magnetometer_pipeline",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-nav2-behavior-tree",
+   "version": "1.3.14-1noble.20261109.020950",
+   "filename": "pool/main/r/ros-jazzy-nav2-behavior-tree/ros-jazzy-nav2-behavior-tree_1.3.14-1noble.20261109.020950_amd64.deb",
+   "sha256": "16b9886929222ee9d460894f5344b6764885fbfe471c70bd96f2bad3493de111",
+   "size": 1989612,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-nav2-behavior-tree/ros-jazzy-nav2-behavior-tree-dbgsym_1.3.14-1noble.20261109.020950_amd64.deb",
+    "sha256": "90b8de8680ea86060c75504c772796ef3f9dddbd35a4035b88281a6cab9f2146",
+    "size": 79664220
+   },
+   "rosdistro_version": "1.3.14-1",
+   "release_url": "https://github.com/SteveMacenski/navigation2-release.git",
+   "repo": "navigation2",
+   "package": "nav2_behavior_tree",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-nav2-lifecycle-manager",
+   "version": "1.3.14-1noble.20261105.140635",
+   "filename": "pool/main/r/ros-jazzy-nav2-lifecycle-manager/ros-jazzy-nav2-lifecycle-manager_1.3.14-1noble.20261105.140635_amd64.deb",
+   "sha256": "5589cc614b3c24a3a7b351529cee8b99cb4ac7ff3b3f3f964cfb82fbd84554b8",
+   "size": 91210,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-nav2-lifecycle-manager/ros-jazzy-nav2-lifecycle-manager-dbgsym_1.3.14-1noble.20261105.140635_amd64.deb",
+    "sha256": "8e0be6c83632b922370518d83a763d6790cf8645bcd9e67c079c36ff5002121f",
+    "size": 1762216
+   },
+   "rosdistro_version": "1.3.14-1",
+   "release_url": "https://github.com/SteveMacenski/navigation2-release.git",
+   "repo": "navigation2",
+   "package": "nav2_lifecycle_manager",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-nav2-util",
+   "version": "1.3.14-1noble.20261105.140119",
+   "filename": "pool/main/r/ros-jazzy-nav2-util/ros-jazzy-nav2-util_1.3.14-1noble.20261105.140119_amd64.deb",
+   "sha256": "56c55f7f78c34b40178a9d15be6263362ab2974a8e4217d89360fc4faa9ca174",
+   "size": 171114,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-nav2-util/ros-jazzy-nav2-util-dbgsym_1.3.14-1noble.20261105.140119_amd64.deb",
+    "sha256": "8e9c79dbe91f772551cf39f685413887e601766b0b1ab3569790380e30aaab22",
+    "size": 3403414
+   },
+   "rosdistro_version": "1.3.14-1",
+   "release_url": "https://github.com/SteveMacenski/navigation2-release.git",
+   "repo": "navigation2",
+   "package": "nav2_util",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-opennav-docking-bt",
+   "version": "1.3.14-1noble.20261109.090714",
+   "filename": "pool/main/r/ros-jazzy-opennav-docking-bt/ros-jazzy-opennav-docking-bt_1.3.14-1noble.20261109.090714_amd64.deb",
+   "sha256": "f2a6c76d5284587cb83998348f524d0fe96c601670a0eabe4aca8f3054629d7d",
+   "size": 140740,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-opennav-docking-bt/ros-jazzy-opennav-docking-bt-dbgsym_1.3.14-1noble.20261109.090714_amd64.deb",
+    "sha256": "59378289e48e8fab81d6523afa2884d219a5c9ec74916cfd2cba7670789bc1a0",
+    "size": 2732202
+   },
+   "rosdistro_version": "1.3.14-1",
+   "release_url": "https://github.com/SteveMacenski/navigation2-release.git",
+   "repo": "navigation2",
+   "package": "opennav_docking_bt",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-phidgets-digital-inputs",
+   "version": "2.4.0-1noble.20261105.093613",
+   "filename": "pool/main/r/ros-jazzy-phidgets-digital-inputs/ros-jazzy-phidgets-digital-inputs_2.4.0-1noble.20261105.093613_amd64.deb",
+   "sha256": "e6379a1e7ed0642e84c3f7bcb407fb8a61fd55c2acb211167ebae6b7663fdca4",
+   "size": 59202,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-phidgets-digital-inputs/ros-jazzy-phidgets-digital-inputs-dbgsym_2.4.0-1noble.20261105.093613_amd64.deb",
+    "sha256": "951b6ecb3fb3df949c88dc20d64b472ec16debf580ee7db9eb34d319c9f92d7b",
+    "size": 849060
+   },
+   "rosdistro_version": "2.4.0-1",
+   "release_url": "https://github.com/ros2-gbp/phidgets_drivers-release.git",
+   "repo": "phidgets_drivers",
+   "package": "phidgets_digital_inputs",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-pointcloud-to-laserscan",
+   "version": "2.0.2-3noble.20261105.112224",
+   "filename": "pool/main/r/ros-jazzy-pointcloud-to-laserscan/ros-jazzy-pointcloud-to-laserscan_2.0.2-3noble.20261105.112224_amd64.deb",
+   "sha256": "1c991d78238b79db50508cabd3096c96971b28288eec7b7487d363b2c3dacd62",
+   "size": 263142,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-pointcloud-to-laserscan/ros-jazzy-pointcloud-to-laserscan-dbgsym_2.0.2-3noble.20261105.112224_amd64.deb",
+    "sha256": "b01d6d1b0f428470a9dd4f5de40eea194d706ee1310fc2952f3ed09ebd8ffbf9",
+    "size": 7917134
+   },
+   "rosdistro_version": "2.0.2-3",
+   "release_url": "https://github.com/ros2-gbp/pointcloud_to_laserscan-release.git",
+   "repo": "pointcloud_to_laserscan",
+   "package": "pointcloud_to_laserscan",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-rosbag2-compression",
+   "version": "0.26.11-1noble.20261105.125924",
+   "filename": "pool/main/r/ros-jazzy-rosbag2-compression/ros-jazzy-rosbag2-compression_0.26.11-1noble.20261105.125924_amd64.deb",
+   "sha256": "f2a4d9a825fda985dae12629122a471de5c841345c86f95eb8fff22173f93945",
+   "size": 135074,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-rosbag2-compression/ros-jazzy-rosbag2-compression-dbgsym_0.26.11-1noble.20261105.125924_amd64.deb",
+    "sha256": "281be9fbc11f2f9fd50c5b0b7a63aa86b76eb0c3c1556dd5caae4949bc63f2a2",
+    "size": 1617946
+   },
+   "rosdistro_version": "0.26.11-1",
+   "release_url": "https://github.com/ros2-gbp/rosbag2-release.git",
+   "repo": "rosbag2",
+   "package": "rosbag2_compression",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-so-arm-100-hardware",
+   "version": "0.1.1-1noble.20261105.140148",
+   "filename": "pool/main/r/ros-jazzy-so-arm-100-hardware/ros-jazzy-so-arm-100-hardware_0.1.1-1noble.20261105.140148_amd64.deb",
+   "sha256": "d6fab29411d5022fd83ba5fefa9678ce0f3944caf38aed5df1e407b5ff6b4480",
+   "size": 174872,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-so-arm-100-hardware/ros-jazzy-so-arm-100-hardware-dbgsym_0.1.1-1noble.20261105.140148_amd64.deb",
+    "sha256": "379c659e38e23c1bb792e5b0d33d344931722448ae9c688752b0385a3b6a1973",
+    "size": 2614190
+   },
+   "rosdistro_version": "0.1.1-1",
+   "release_url": "https://github.com/brukg/so_arm_100_hardware-release.git",
+   "repo": "so_arm_100_hardware",
+   "package": "so_arm_100_hardware",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-system-webview",
+   "version": "0.0.3-1noble.20261105.103010",
+   "filename": "pool/main/r/ros-jazzy-system-webview/ros-jazzy-system-webview_0.0.3-1noble.20261105.103010_amd64.deb",
+   "sha256": "900723cb0a6dcae71a4366050458e770adfac1ebeba16c9bab4e29eacdf4f526",
+   "size": 298074,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-system-webview/ros-jazzy-system-webview-dbgsym_0.0.3-1noble.20261105.103010_amd64.deb",
+    "sha256": "30499bf9919eddd21fd50dd71369b8d53959ee6e9e543a70b420f056b06239e6",
+    "size": 1315922
+   },
+   "rosdistro_version": "0.0.3-1",
+   "release_url": "https://github.com/ros2-gbp/system_webview-release.git",
+   "repo": "system_webview",
+   "package": "system_webview",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-tobas-dummy-pkg",
+   "version": "2.16.9-1noble.20261105.102815",
+   "filename": "pool/main/r/ros-jazzy-tobas-dummy-pkg/ros-jazzy-tobas-dummy-pkg_2.16.9-1noble.20261105.102815_amd64.deb",
+   "sha256": "6571f848a0b2747def702a6697b4470d661338b0877c04e0e432f97173f58838",
+   "size": 28052,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-tobas-dummy-pkg/ros-jazzy-tobas-dummy-pkg-dbgsym_2.16.9-1noble.20261105.102815_amd64.deb",
+    "sha256": "fe5effeb621d960463972f0aed87cd233bb96034d49bab61d720f7c264e9c2cc",
+    "size": 874236
+   },
+   "rosdistro_version": "2.16.9-1",
+   "release_url": "https://github.com/ros2-gbp/tobas-release.git",
+   "repo": "tobas",
+   "package": "tobas_dummy_pkg",
+   "stratum": "compiled",
+   "same_version_at_head": false
+  },
+  {
+   "deb": "ros-jazzy-urdf",
+   "version": "2.10.1-2noble.20261031.123217",
+   "filename": "pool/main/r/ros-jazzy-urdf/ros-jazzy-urdf_2.10.1-2noble.20261031.123217_amd64.deb",
+   "sha256": "7bb096b2b9637916816d81c380ac9ad912d75c1a27c17d01dbfa7eefba130c4a",
+   "size": 104686,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-urdf/ros-jazzy-urdf-dbgsym_2.10.1-2noble.20261031.123217_amd64.deb",
+    "sha256": "193ad79aed4dd36b53eeef611b79928dff3f943752f017919d79b7fbd476c6f2",
+    "size": 1184254
+   },
+   "rosdistro_version": "2.10.1-2",
+   "release_url": "https://github.com/ros2-gbp/urdf-release.git",
+   "repo": "urdf",
+   "package": "urdf",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-vision-msgs-rviz-plugins",
+   "version": "4.1.1-3noble.20261105.154233",
+   "filename": "pool/main/r/ros-jazzy-vision-msgs-rviz-plugins/ros-jazzy-vision-msgs-rviz-plugins_4.1.1-3noble.20261105.154233_amd64.deb",
+   "sha256": "21f4a82320887ba73df061a959e0e87e077fce2648f02cbc73ea80481cf3f685",
+   "size": 232556,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-vision-msgs-rviz-plugins/ros-jazzy-vision-msgs-rviz-plugins-dbgsym_4.1.1-3noble.20261105.154233_amd64.deb",
+    "sha256": "d2744b9fbaafee7d0bb7373b3d53622b27a3771c2eea28bf150a5b480c9bc4dc",
+    "size": 8676324
+   },
+   "rosdistro_version": "4.1.1-3",
+   "release_url": "https://github.com/ros2-gbp/vision_msgs-release.git",
+   "repo": "vision_msgs",
+   "package": "vision_msgs_rviz_plugins",
+   "stratum": "compiled",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-autoware-perception-msgs",
+   "version": "1.13.0-1noble.20261105.060030",
+   "filename": "pool/main/r/ros-jazzy-autoware-perception-msgs/ros-jazzy-autoware-perception-msgs_1.13.0-1noble.20261105.060030_amd64.deb",
+   "sha256": "29b2297522204c0493c9a4e42802b5da14f923a86fa1355c7b484d8c90978409",
+   "size": 242754,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-autoware-perception-msgs/ros-jazzy-autoware-perception-msgs-dbgsym_1.13.0-1noble.20261105.060030_amd64.deb",
+    "sha256": "4ac1083c080075ab087b88e8d0a75bcfa5ac3aea1e0b57263cd9b4f31f23c1ab",
+    "size": 2313670
+   },
+   "rosdistro_version": "1.13.0-1",
+   "release_url": "https://github.com/ros2-gbp/autoware_msgs-release.git",
+   "repo": "autoware_msgs",
+   "package": "autoware_perception_msgs",
+   "stratum": "interfaces",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-ds-dbw-msgs",
+   "version": "2.4.0-1noble.20261105.060150",
+   "filename": "pool/main/r/ros-jazzy-ds-dbw-msgs/ros-jazzy-ds-dbw-msgs_2.4.0-1noble.20261105.060150_amd64.deb",
+   "sha256": "478d5abfbdd3949e6d5aa445e80d1bc80e7612a1b5cc28a77d3236e1ece43787",
+   "size": 738874,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-ds-dbw-msgs/ros-jazzy-ds-dbw-msgs-dbgsym_2.4.0-1noble.20261105.060150_amd64.deb",
+    "sha256": "4493ed328e891da451e10887dfc0599b0c5c777c52dbafaee6e51e15f493968a",
+    "size": 6205302
+   },
+   "rosdistro_version": "2.4.0-1",
+   "release_url": "https://github.com/DataspeedInc-release/dbw_ros-release.git",
+   "repo": "dbw_ros",
+   "package": "ds_dbw_msgs",
+   "stratum": "interfaces",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-etsi-its-spatem-ts-msgs",
+   "version": "3.5.0-1noble.20261105.054950",
+   "filename": "pool/main/r/ros-jazzy-etsi-its-spatem-ts-msgs/ros-jazzy-etsi-its-spatem-ts-msgs_3.5.0-1noble.20261105.054950_amd64.deb",
+   "sha256": "ef8ea431811466f2573ae1cc0713fb0564c2e5d8872248365cc4a952b0942aaa",
+   "size": 344568,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-etsi-its-spatem-ts-msgs/ros-jazzy-etsi-its-spatem-ts-msgs-dbgsym_3.5.0-1noble.20261105.054950_amd64.deb",
+    "sha256": "289afdf903fc6dc009c4748fdab3773de61f3af4ceeff01a873e6b67db16714a",
+    "size": 3393128
+   },
+   "rosdistro_version": "3.5.0-1",
+   "release_url": "https://github.com/ros2-gbp/etsi_its_messages-release.git",
+   "repo": "etsi_its_messages",
+   "package": "etsi_its_spatem_ts_msgs",
+   "stratum": "interfaces",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-marker-msgs",
+   "version": "0.0.8-1noble.20261105.060356",
+   "filename": "pool/main/r/ros-jazzy-marker-msgs/ros-jazzy-marker-msgs_0.0.8-1noble.20261105.060356_amd64.deb",
+   "sha256": "abcfe41dccdcbecd6b2b2c1ae4a17203b06f309b5a7f1217cbe54414bab0df4d",
+   "size": 136940,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-marker-msgs/ros-jazzy-marker-msgs-dbgsym_0.0.8-1noble.20261105.060356_amd64.deb",
+    "sha256": "6412dfc82361e179c9a31f49b4e45f90c9d9320c5f9cd9d662b5401ee48c90c4",
+    "size": 1148352
+   },
+   "rosdistro_version": "0.0.8-1",
+   "release_url": "https://github.com/ros2-gbp/marker_msgs-release.git",
+   "repo": "marker_msgs",
+   "package": "marker_msgs",
+   "stratum": "interfaces",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-microstrain-inertial-driver",
+   "version": "4.10.0-2noble.20261105.153220",
+   "filename": "pool/main/r/ros-jazzy-microstrain-inertial-driver/ros-jazzy-microstrain-inertial-driver_4.10.0-2noble.20261105.153220_amd64.deb",
+   "sha256": "50263a8c9ef105c7e03cca7df9b53b1a088bc83f9029bcdb2070e7f372c02ab0",
+   "size": 1296724,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-microstrain-inertial-driver/ros-jazzy-microstrain-inertial-driver-dbgsym_4.10.0-2noble.20261105.153220_amd64.deb",
+    "sha256": "186ce321fa610d8f8c1b551cfceb8f2c50e02fff7b1c5b95cf2da39731867fb0",
+    "size": 37750050
+   },
+   "rosdistro_version": "4.10.0-2",
+   "release_url": "https://github.com/ros2-gbp/microstrain_inertial-release.git",
+   "repo": "microstrain_inertial",
+   "package": "microstrain_inertial_driver",
+   "stratum": "interfaces",
+   "same_version_at_head": false
+  },
+  {
+   "deb": "ros-jazzy-rmw-dds-common",
+   "version": "3.1.1-1noble.20261105.053553",
+   "filename": "pool/main/r/ros-jazzy-rmw-dds-common/ros-jazzy-rmw-dds-common_3.1.1-1noble.20261105.053553_amd64.deb",
+   "sha256": "51a33bfd29aff5f204d31e4367f2c6aab63419109fe169dd1f5abe0565ef9083",
+   "size": 121052,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-rmw-dds-common/ros-jazzy-rmw-dds-common-dbgsym_3.1.1-1noble.20261105.053553_amd64.deb",
+    "sha256": "a789fc7e7a6da128bcbde30f5ed99bf63498b1409b85317e420a91d8b666a22c",
+    "size": 1080204
+   },
+   "rosdistro_version": "3.1.1-1",
+   "release_url": "https://github.com/ros2-gbp/rmw_dds_common-release.git",
+   "repo": "rmw_dds_common",
+   "package": "rmw_dds_common",
+   "stratum": "interfaces",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-robot-localization",
+   "version": "3.8.4-1noble.20261105.105419",
+   "filename": "pool/main/r/ros-jazzy-robot-localization/ros-jazzy-robot-localization_3.8.4-1noble.20261105.105419_amd64.deb",
+   "sha256": "d0ad0c15455b0b0b731955a0a464259450ec012b5a9e3aa29aee0ec0ba06abe4",
+   "size": 914632,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-robot-localization/ros-jazzy-robot-localization-dbgsym_3.8.4-1noble.20261105.105419_amd64.deb",
+    "sha256": "a07e8217f38a8fb9dadf64836e427a38d8ac048c9c6874a64d79aa492606d5b4",
+    "size": 21989228
+   },
+   "rosdistro_version": "3.8.4-1",
+   "release_url": "https://github.com/ros2-gbp/robot_localization-release.git",
+   "repo": "robot_localization",
+   "package": "robot_localization",
+   "stratum": "interfaces",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-theora-image-transport",
+   "version": "4.0.7-1noble.20261105.115751",
+   "filename": "pool/main/r/ros-jazzy-theora-image-transport/ros-jazzy-theora-image-transport_4.0.7-1noble.20261105.115751_amd64.deb",
+   "sha256": "861e2110bc75c672aeff366b3669cc107feea1ff69c6ad7e48ca83a3924100e3",
+   "size": 303718,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-theora-image-transport/ros-jazzy-theora-image-transport-dbgsym_4.0.7-1noble.20261105.115751_amd64.deb",
+    "sha256": "34abd77b08127ccae431fa908b61f185b576315aa2fc2cca10b88ba75a73acb6",
+    "size": 6023984
+   },
+   "rosdistro_version": "4.0.7-1",
+   "release_url": "https://github.com/ros2-gbp/image_transport_plugins-release.git",
+   "repo": "image_transport_plugins",
+   "package": "theora_image_transport",
+   "stratum": "interfaces",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-ament-pclint",
+   "version": "0.17.5-1noble.20260410.080409",
+   "filename": "pool/main/r/ros-jazzy-ament-pclint/ros-jazzy-ament-pclint_0.17.5-1noble.20260410.080409_amd64.deb",
+   "sha256": "a221fc04d1a5d74c4604486da36ae26a3ef6313a2dec839ef367d67250f8f776",
+   "size": 44106,
    "dbgsym": null,
-   "rosdistro_version": "3.4.13-1",
-   "release_url": "https://github.com/ros2-gbp/launch-release.git",
-   "repo": "launch",
-   "package": "launch",
-   "stratum": "python"
+   "rosdistro_version": "0.17.5-1",
+   "release_url": "https://github.com/ros2-gbp/ament_lint-release.git",
+   "repo": "ament_lint",
+   "package": "ament_pclint",
+   "stratum": "other",
+   "same_version_at_head": true
   },
   {
-   "deb": "ros-jazzy-std-msgs",
-   "version": "5.3.8-1noble.20261105.053803",
-   "filename": "pool/main/r/ros-jazzy-std-msgs/ros-jazzy-std-msgs_5.3.8-1noble.20261105.053803_amd64.deb",
-   "sha256": "ed057bc63e045937738df830c6ccdfecf82debb3876070c10248355ae62901f2",
-   "size": 236070,
+   "deb": "ros-jazzy-asio-cmake-module",
+   "version": "1.2.0-4noble.20260225.232707",
+   "filename": "pool/main/r/ros-jazzy-asio-cmake-module/ros-jazzy-asio-cmake-module_1.2.0-4noble.20260225.232707_amd64.deb",
+   "sha256": "bc261fdb32a0d0679a107dc56cadf433dcfd82f393ab98f0b795ab43aca95e7d",
+   "size": 5936,
+   "dbgsym": null,
+   "rosdistro_version": "1.2.0-4",
+   "release_url": "https://github.com/ros2-gbp/transport_drivers-release.git",
+   "repo": "transport_drivers",
+   "package": "asio_cmake_module",
+   "stratum": "other",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-ecl-build",
+   "version": "1.0.3-5noble.20260225.234942",
+   "filename": "pool/main/r/ros-jazzy-ecl-build/ros-jazzy-ecl-build_1.0.3-5noble.20260225.234942_amd64.deb",
+   "sha256": "08a1aae30f1d07ebc3eb16f0084033f9eb924f42115bc250bfb75bbf1c16d8fa",
+   "size": 39338,
+   "dbgsym": null,
+   "rosdistro_version": "1.0.3-5",
+   "release_url": "https://github.com/ros2-gbp/ecl_tools-release.git",
+   "repo": "ecl_tools",
+   "package": "ecl_build",
+   "stratum": "other",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-ecl-mpl",
+   "version": "1.2.1-5noble.20261031.121842",
+   "filename": "pool/main/r/ros-jazzy-ecl-mpl/ros-jazzy-ecl-mpl_1.2.1-5noble.20261031.121842_amd64.deb",
+   "sha256": "bf1901dcfea0cb35e6ea6e5491990fa94e2f44c8b1b5c4241650a90f7c17ac76",
+   "size": 9122,
+   "dbgsym": null,
+   "rosdistro_version": "1.2.1-5",
+   "release_url": "https://github.com/ros2-gbp/ecl_core-release.git",
+   "repo": "ecl_core",
+   "package": "ecl_mpl",
+   "stratum": "other",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-etsi-its-messages",
+   "version": "3.5.0-1noble.20261105.113345",
+   "filename": "pool/main/r/ros-jazzy-etsi-its-messages/ros-jazzy-etsi-its-messages_3.5.0-1noble.20261105.113345_amd64.deb",
+   "sha256": "a6cf29e469b499f2d692b4b2abc786bebd46ad4f14024c53e8c65ddc87b6a265",
+   "size": 5660,
+   "dbgsym": null,
+   "rosdistro_version": "3.5.0-1",
+   "release_url": "https://github.com/ros2-gbp/etsi_its_messages-release.git",
+   "repo": "etsi_its_messages",
+   "package": "etsi_its_messages",
+   "stratum": "other",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-examples-rclpy-executors",
+   "version": "0.19.7-1noble.20261105.091122",
+   "filename": "pool/main/r/ros-jazzy-examples-rclpy-executors/ros-jazzy-examples-rclpy-executors_0.19.7-1noble.20261105.091122_amd64.deb",
+   "sha256": "1532cacae0b046c86efccb6fdd863df879627408de12e9b7b6392d9511a29394",
+   "size": 13336,
+   "dbgsym": null,
+   "rosdistro_version": "0.19.7-1",
+   "release_url": "https://github.com/ros2-gbp/examples-release.git",
+   "repo": "examples",
+   "package": "examples_rclpy_executors",
+   "stratum": "other",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-grid-map-sdf",
+   "version": "2.2.2-2noble.20261025.230515",
+   "filename": "pool/main/r/ros-jazzy-grid-map-sdf/ros-jazzy-grid-map-sdf_2.2.2-2noble.20261025.230515_amd64.deb",
+   "sha256": "4288161befe5ff4611a2d8e1a66b5dfe8c1a1c54c5c2d2d81eeb8fbab99965c0",
+   "size": 20484,
+   "dbgsym": null,
+   "rosdistro_version": "2.2.2-2",
+   "release_url": "https://github.com/ros2-gbp/grid_map-release.git",
+   "repo": "grid_map",
+   "package": "grid_map_sdf",
+   "stratum": "other",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-kuka-external-control-sdk",
+   "version": "2.0.0-1noble.20261031.120933",
+   "filename": "pool/main/r/ros-jazzy-kuka-external-control-sdk/ros-jazzy-kuka-external-control-sdk_2.0.0-1noble.20261031.120933_amd64.deb",
+   "sha256": "9fcc7259bf77bbec96e1971daf0454ffa75632587b5dc535f3f52d86e79a9175",
+   "size": 291350,
+   "dbgsym": null,
+   "rosdistro_version": "2.0.0-1",
+   "release_url": "https://github.com/ros2-gbp/kuka_external_control_sdk-release.git",
+   "repo": "kroshu_external_control_sdk",
+   "package": "kuka_external_control_sdk",
+   "stratum": "other",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-mola-demos",
+   "version": "3.4.0-1noble.20261102.180230",
+   "filename": "pool/main/r/ros-jazzy-mola-demos/ros-jazzy-mola-demos_3.4.0-1noble.20261102.180230_amd64.deb",
+   "sha256": "eb6860c44b60e94f5d7efbb0a2c457a531c3307d87ddb5608d107efd397e6b30",
+   "size": 27674,
+   "dbgsym": null,
+   "rosdistro_version": "3.4.0-1",
+   "release_url": "https://github.com/ros2-gbp/mola-release.git",
+   "repo": "mola",
+   "package": "mola_demos",
+   "stratum": "other",
+   "same_version_at_head": false
+  },
+  {
+   "deb": "ros-jazzy-mrpt-libposes",
+   "version": "2.15.21-1noble.20261012.132356",
+   "filename": "pool/main/r/ros-jazzy-mrpt-libposes/ros-jazzy-mrpt-libposes_2.15.21-1noble.20261012.132356_amd64.deb",
+   "sha256": "bfc02787c3e97fbaae393f4b9b26b6992b73a70ff954e4c9d3d3d3414808bcdc",
+   "size": 460768,
    "dbgsym": {
-    "filename": "pool/main/r/ros-jazzy-std-msgs/ros-jazzy-std-msgs-dbgsym_5.3.8-1noble.20261105.053803_amd64.deb",
-    "sha256": "cc182277802b75b83213e713827af8fc4ca9c93bb80f787b4c34029234ea72b9",
-    "size": 2733450
+    "filename": "pool/main/r/ros-jazzy-mrpt-libposes/ros-jazzy-mrpt-libposes-dbgsym_2.15.21-1noble.20261012.132356_amd64.deb",
+    "sha256": "8cfe5717910d11836ff6b131358d8c4ff3a2fcb2be29fc1b12f1497c7bc16b78",
+    "size": 16439108
    },
-   "rosdistro_version": "5.3.8-1",
-   "release_url": "https://github.com/ros2-gbp/common_interfaces-release.git",
-   "repo": "common_interfaces",
-   "package": "std_msgs",
-   "stratum": "interfaces"
+   "rosdistro_version": "2.15.21-1",
+   "release_url": "https://github.com/ros2-gbp/mrpt_ros-release.git",
+   "repo": "mrpt_ros",
+   "package": "mrpt_libposes",
+   "stratum": "other",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-tobas-kdl-conversions",
+   "version": "2.16.9-1noble.20261105.063551",
+   "filename": "pool/main/r/ros-jazzy-tobas-kdl-conversions/ros-jazzy-tobas-kdl-conversions_2.16.9-1noble.20261105.063551_amd64.deb",
+   "sha256": "66a30017eac7def25be5af641d1f50c9ed8afc2888735dbf25c01474679c2954",
+   "size": 15810,
+   "dbgsym": null,
+   "rosdistro_version": "2.16.9-1",
+   "release_url": "https://github.com/ros2-gbp/tobas-release.git",
+   "repo": "tobas",
+   "package": "tobas_kdl_conversions",
+   "stratum": "other",
+   "same_version_at_head": false
+  },
+  {
+   "deb": "ros-jazzy-tobas-ssh-client",
+   "version": "2.16.9-1noble.20261105.150620",
+   "filename": "pool/main/r/ros-jazzy-tobas-ssh-client/ros-jazzy-tobas-ssh-client_2.16.9-1noble.20261105.150620_amd64.deb",
+   "sha256": "0afa0412acf6ecaa81651065435260789be7da96e1fab96d86ed33dea1b1410e",
+   "size": 91960,
+   "dbgsym": null,
+   "rosdistro_version": "2.16.9-1",
+   "release_url": "https://github.com/ros2-gbp/tobas-release.git",
+   "repo": "tobas",
+   "package": "tobas_ssh_client",
+   "stratum": "other",
+   "same_version_at_head": false
+  },
+  {
+   "deb": "ros-jazzy-topic-monitor",
+   "version": "0.33.11-1noble.20261105.091249",
+   "filename": "pool/main/r/ros-jazzy-topic-monitor/ros-jazzy-topic-monitor_0.33.11-1noble.20261105.091249_amd64.deb",
+   "sha256": "5083023533bae63db01f94e07cc48ff0e0a7e0c1f499f6b1347b58d82432bc3a",
+   "size": 21644,
+   "dbgsym": null,
+   "rosdistro_version": "0.33.11-1",
+   "release_url": "https://github.com/ros2-gbp/demos-release.git",
+   "repo": "demos",
+   "package": "topic_monitor",
+   "stratum": "other",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-tracetools-trace",
+   "version": "8.2.6-1noble.20260603.150725",
+   "filename": "pool/main/r/ros-jazzy-tracetools-trace/ros-jazzy-tracetools-trace_8.2.6-1noble.20260603.150725_amd64.deb",
+   "sha256": "289f4acc48da6677bc65077562ece2660f53b2caf4016ae043f8a323805add53",
+   "size": 30676,
+   "dbgsym": null,
+   "rosdistro_version": "8.2.6-1",
+   "release_url": "https://github.com/ros2-gbp/ros2_tracing-release.git",
+   "repo": "ros2_tracing",
+   "package": "tracetools_trace",
+   "stratum": "other",
+   "same_version_at_head": false
+  },
+  {
+   "deb": "ros-jazzy-ur-simulation-gz",
+   "version": "2.6.0-1noble.20261109.200532",
+   "filename": "pool/main/r/ros-jazzy-ur-simulation-gz/ros-jazzy-ur-simulation-gz_2.6.0-1noble.20261109.200532_amd64.deb",
+   "sha256": "e433d594fd932a609ac774679d1923e40b321095ad140cf9bf6fe0f4c5550ca2",
+   "size": 11504,
+   "dbgsym": null,
+   "rosdistro_version": "2.6.0-1",
+   "release_url": "https://github.com/ros2-gbp/ur_simulation_gz-release.git",
+   "repo": "ur_simulation_gz",
+   "package": "ur_simulation_gz",
+   "stratum": "other",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-ros2ai",
+   "version": "0.1.3-4noble.20261105.124938",
+   "filename": "pool/main/r/ros-jazzy-ros2ai/ros-jazzy-ros2ai_0.1.3-4noble.20261105.124938_amd64.deb",
+   "sha256": "3ca610f8aa427cd971f5bf5507377c4740f1f078664e7aba0e619c816725d5aa",
+   "size": 24276,
+   "dbgsym": null,
+   "rosdistro_version": "0.1.3-4",
+   "release_url": "https://github.com/ros2-gbp/ros2ai-release.git",
+   "repo": "ros2ai",
+   "package": "ros2ai",
+   "stratum": "python",
+   "same_version_at_head": false
+  },
+  {
+   "deb": "ros-jazzy-rosbag2-to-video",
+   "version": "1.0.1-1noble.20261105.164042",
+   "filename": "pool/main/r/ros-jazzy-rosbag2-to-video/ros-jazzy-rosbag2-to-video_1.0.1-1noble.20261105.164042_amd64.deb",
+   "sha256": "5d941e58b0c7ffd25bee687637b0c5bd4614ab833b84e07e0dc0da095c393d25",
+   "size": 14380,
+   "dbgsym": null,
+   "rosdistro_version": "1.0.1-1",
+   "release_url": "https://github.com/ros2-gbp/rosbag2_to_video-release.git",
+   "repo": "rosbag2_to_video",
+   "package": "rosbag2_to_video",
+   "stratum": "python",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-xacro",
+   "version": "2.1.1-1noble.20261025.230251",
+   "filename": "pool/main/r/ros-jazzy-xacro/ros-jazzy-xacro_2.1.1-1noble.20261025.230251_amd64.deb",
+   "sha256": "7eaacfc4d23a39d2ca036717270c00f215d21acfa2e4f72f3566a1857d4a7f14",
+   "size": 29408,
+   "dbgsym": null,
+   "rosdistro_version": "2.1.1-1",
+   "release_url": "https://github.com/ros2-gbp/xacro-release.git",
+   "repo": "xacro",
+   "package": "xacro",
+   "stratum": "python",
+   "same_version_at_head": true
+  },
+  {
+   "deb": "ros-jazzy-tinyxml2-vendor",
+   "version": "0.9.2-1noble.20260225.230621",
+   "filename": "pool/main/r/ros-jazzy-tinyxml2-vendor/ros-jazzy-tinyxml2-vendor_0.9.2-1noble.20260225.230621_amd64.deb",
+   "sha256": "6dd807075762d983214775c2e07f2da3170ed5e6bffee23dace3121c2eedc05b",
+   "size": 6798,
+   "dbgsym": null,
+   "rosdistro_version": "0.9.2-1",
+   "release_url": "https://github.com/ros2-gbp/tinyxml2_vendor-release.git",
+   "repo": "tinyxml2_vendor",
+   "package": "tinyxml2_vendor",
+   "stratum": "vendor",
+   "same_version_at_head": true
   }
  ]
 }

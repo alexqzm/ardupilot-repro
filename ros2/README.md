@@ -109,6 +109,51 @@ ROS 2 Jazzy Jalisco (LTS, поддержка до мая 2029 года), Ubuntu 
    исходников, но и от состояния building на момент сборки. Для этапов 2–3 это значит, что пересобирать
    нужно конкретную сборку (версию с отметкой времени), а не «пакет версии V».
 
+## Этап 2: пересборка
+
+### Метод
+
+`ros2/rebuild/` повторяет задания binarydeb фермы по исходному коду
+[ros_buildfarm](https://github.com/ros-infrastructure/ros_buildfarm) (шаблоны
+`templates/release/deb/binarypkg_create_task.Dockerfile.em` и `binarypkg_task.Dockerfile.em`,
+`binarydeb_job.py`, `scripts/release/create_binarydeb_task_generator.py`):
+
+- **исходники** — пакет исходников той же версии из `repo.ros2.org/ubuntu/building`; если его там уже
+  нет — заново из тега `debian/<пакет>_<версия>_noble` репозитория выпуска (`gbp buildpackage -S`, как
+  задание sourcedeb). В снимках и основном репозитории пакетов исходников нет;
+- **отметка времени** — ферма дописывает в `debian/changelog` запись с версией
+  `<версия>.<ГГГГММДД.ЧЧММСС>` и датой сборки (`append_build_timestamp.py`); здесь дописывается та же
+  запись, взятая из официального пакета (`/usr/share/doc/<пакет>/changelog.Debian.gz`);
+- **окружение** — как у фермы: `ubuntu:noble`, locales, пользователь `buildfarm`, python3, git
+  python3-yaml, dh-python, ccache, `RTI_NC_LICENSE_ACCEPTED=yes`, `apt-src` и Build-Depends из `.dsc` с
+  профилем nocheck без закрепления версий, каталог `/tmp/binarydeb/<пакет>-<версия>`, `TZ=UTC+00`,
+  `dpkg-buildpackage -b -us -uc -Pnocheck`. Отличия: зависимости ROS — из снимка snapshots.ros.org
+  вместо building, пакеты Ubuntu — snapshot.ubuntu.com на момент сборки официального пакета (по отметке
+  времени в версии), базовый образ — последний датированный `ubuntu:noble-ГГГГММДД` не позже этого дня;
+- **сверка** — SHA-256 пакета и его `-dbgsym` с официальными из снимка, расхождения — diffoscope;
+  вторая сборка из нетронутой копии без ccache проверяет детерминизм, а если она разошлась с первой —
+  ещё две с `PYTHONHASHSEED=0`;
+- `installed_ros_built_later` в итогах — сколько пакетов ROS в нашем окружении собраны позже
+  официального пакета: при нуле окружение ROS восстановлено точно (ферма собирала против тех же сборок).
+
+Workflow `ros2-rebuild`: задача матрицы на пакет из `ros2/rebuild/request.json`; итоги — в ветку
+`ros2-data`, каталог `jazzy-rebuild/<имя запроса>-run<прогон>`.
+
+### Пробный прогон (3 пакета, прогон 47185428528)
+
+rcpputils (C++) и launch (Python) пересобраны побитово, включая `-dbgsym` у rcpputils, обе сборки
+совпали. std_msgs (интерфейсы) не совпал: различается `libstd_msgs__rosidl_generator_c.so`, а две наши
+сборки расходятся между собой порядком `#include` в сгенерированных rosidl файлах `__description.c` —
+недетерминизм генератора, окружение при этом восстановлено точно (`installed_ros_built_later` = 0).
+
+### Выборка
+
+Запрос `jazzy-2026-11-16-n50` (`ros2/rebuild/request.json`) зафиксирован до прогона: 50 пакетов из
+2464, выпущенных в rosdistro на теге `jazzy/2026-11-16` (amd64, без `-dbgsym`), стратифицированная
+случайная выборка с пропорциональным размещением (метод наибольших остатков). Слои по полю Depends:
+compiled 1123 → 23, other 729 → 15, interfaces 386 → 8, python 149 → 3, vendor 77 → 1. Зерно —
+SHA-256 строки `ros2-pilot stage 2: jazzy snapshot 2026-11-16 amd64, n=50`.
+
 ## Этапы 2–3 (план)
 
 - Стратифицированная выборка около 50 пакетов: C++ (ament_cmake), Python (ament_python), пакеты
