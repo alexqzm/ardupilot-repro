@@ -1,0 +1,117 @@
+# Пилот ROS 2, этап 2: пересборка официальных пакетов фермы ROS в восстановленном окружении и
+# побитовая сверка (ros2/rebuild/, план — ros2/README.md). Цели — ros2/rebuild/request.json,
+# по задаче матрицы на пакет. Итоги (result.json, отчёты diffoscope, журналы, список установленных
+# пакетов) — коммит в ветку ros2-data, каталог jazzy-rebuild/<имя запроса>-run<прогон>; пакеты .deb —
+# артефакты прогона (90 дней).
+# Запуск: push в ветку ros2-pilot с изменением ros2/rebuild/ или этого файла.
+name: ros2-rebuild
+
+on:
+  push:
+    branches: [ros2-pilot]
+    paths:
+      - ros2/rebuild/**
+      - .github/workflows/ros2-rebuild.yml
+
+permissions:
+  contents: read
+
+jobs:
+  matrix:
+    runs-on: ubuntu-24.04
+    outputs:
+      targets: ${{ steps.m.outputs.targets }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: m
+        run: echo "targets=$(jq -c '[.targets[].deb]' ros2/rebuild/request.json)" >> "$GITHUB_OUTPUT"
+
+  rebuild:
+    needs: matrix
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        deb: ${{ fromJSON(needs.matrix.outputs.targets) }}
+    env:
+      DEB: ${{ matrix.deb }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: diffoscope
+        run: sudo apt-get update -q && sudo apt-get install -q -y --no-install-recommends diffoscope-minimal
+      - name: Пересборка
+        run: |
+          jq --arg d "$DEB" '. as $r | ($r.targets[] | select(.deb == $d))
+            + {snapshot: $r.snapshot, distro: $r.distro, codename: $r.codename, arch: $r.arch, repeat: $r.repeat}' \
+            ros2/rebuild/request.json > "$RUNNER_TEMP/target.json"
+          bash ros2/rebuild/rebuild.sh "$RUNNER_TEMP/target.json" "$RUNNER_TEMP/out/$DEB"
+          cat "$RUNNER_TEMP/out/$DEB/result.json"
+      - name: Журналы при сбое
+        if: failure()
+        run: tail -n 80 "$RUNNER_TEMP/out/$DEB"/*.log || true
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: rebuild-${{ matrix.deb }}
+          path: |
+            ${{ runner.temp }}/out/${{ matrix.deb }}
+            !${{ runner.temp }}/out/${{ matrix.deb }}/work
+          retention-days: 90
+          if-no-files-found: warn
+
+  collect:
+    needs: rebuild
+    if: always()
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write      # только для коммита итогов в ветку ros2-data
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          path: src
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: rebuild-*
+          path: ${{ runner.temp }}/res
+      - name: Итоги — в ветку ros2-data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          NAME=$(jq -r .name src/ros2/rebuild/request.json)
+          DEST="jazzy-rebuild/${NAME}-run${GITHUB_RUN_ID}"
+          git init -q "$RUNNER_TEMP/data"
+          cd "$RUNNER_TEMP/data"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898181+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git fetch -q --depth=1 origin ros2-data
+          git checkout -q -b ros2-data FETCH_HEAD
+          mkdir -p "$DEST"
+          cp "$GITHUB_WORKSPACE/src/ros2/rebuild/request.json" "$DEST/request.json"
+          for d in "$RUNNER_TEMP"/res/rebuild-*; do
+            [ -d "$d" ] || continue
+            pkg=${d##*/rebuild-}
+            mkdir -p "$DEST/$pkg"
+            ( cd "$d" && find . -maxdepth 1 -type f \( -name '*.json' -o -name '*.txt' \) -exec cp {} "$RUNNER_TEMP/data/$DEST/$pkg/" \; )
+            for f in prep.log build.log; do [ -f "$d/$f" ] && gzip -9 -n -c "$d/$f" > "$DEST/$pkg/$f.gz"; done
+            for f in installed.tsv builddeps.txt entry.txt source_from srcdir source.sha256 entry_from build_seconds; do
+              [ -f "$d/io/$f" ] && cp "$d/io/$f" "$DEST/$pkg/"
+            done
+            cp "$d"/io/*.dsc "$DEST/$pkg/" 2>/dev/null || true
+            for r in run1 run2; do [ -d "$d/io/$r" ] && cp "$d"/io/$r/*.buildinfo "$DEST/$pkg/$r.buildinfo" 2>/dev/null || true; done
+          done
+          jq -s '.' "$DEST"/*/result.json > "$DEST/results.json" || echo '[]' > "$DEST/results.json"
+          git add "$DEST"
+          SUMMARY=$(jq -r 'map("\(.deb): \(.status), identical=\(.identical)") | join("\n")' "$DEST/results.json")
+          git commit -q -m "ros2-rebuild: ${NAME}, прогон ${GITHUB_RUN_ID}" -m "$SUMMARY" -m "Сборщик: ${GITHUB_REPOSITORY}@${GITHUB_SHA}"
+          git push -q origin HEAD:refs/heads/ros2-data
+          echo "итоги: ветка ros2-data, каталог ${DEST}"
+          echo "$SUMMARY"

@@ -1,0 +1,59 @@
+{
+ "name": "pilot-3",
+ "created": "2026-12-03",
+ "distro": "jazzy",
+ "codename": "noble",
+ "arch": "amd64",
+ "snapshot": "2026-11-16",
+ "repeat": true,
+ "note": "отладка конвейера: по одному пакету C++, Python и интерфейсов",
+ "targets": [
+  {
+   "deb": "ros-jazzy-rcpputils",
+   "version": "2.11.4-1noble.20261031.122131",
+   "filename": "pool/main/r/ros-jazzy-rcpputils/ros-jazzy-rcpputils_2.11.4-1noble.20261031.122131_amd64.deb",
+   "sha256": "a5ffdcb8256261707d07a4ab90bb9ce767354fdada251db8dd96729202dca2d9",
+   "size": 55746,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-rcpputils/ros-jazzy-rcpputils-dbgsym_2.11.4-1noble.20261031.122131_amd64.deb",
+    "sha256": "62c8ee6eafa8aa97ccd56acf0bdf26bb4c96e5d615931f04a8aa776f40f0f006",
+    "size": 214336
+   },
+   "rosdistro_version": "2.11.4-1",
+   "release_url": "https://github.com/ros2-gbp/rcpputils-release.git",
+   "repo": "rcpputils",
+   "package": "rcpputils",
+   "stratum": "compiled"
+  },
+  {
+   "deb": "ros-jazzy-launch",
+   "version": "3.4.13-1noble.20261025.200209",
+   "filename": "pool/main/r/ros-jazzy-launch/ros-jazzy-launch_3.4.13-1noble.20261025.200209_amd64.deb",
+   "sha256": "0cdbb14bc669ccaac60f3514dffc73130c8986747aaf846f48dbd17a1cd3b111",
+   "size": 204822,
+   "dbgsym": null,
+   "rosdistro_version": "3.4.13-1",
+   "release_url": "https://github.com/ros2-gbp/launch-release.git",
+   "repo": "launch",
+   "package": "launch",
+   "stratum": "python"
+  },
+  {
+   "deb": "ros-jazzy-std-msgs",
+   "version": "5.3.8-1noble.20261105.053803",
+   "filename": "pool/main/r/ros-jazzy-std-msgs/ros-jazzy-std-msgs_5.3.8-1noble.20261105.053803_amd64.deb",
+   "sha256": "ed057bc63e045937738df830c6ccdfecf82debb3876070c10248355ae62901f2",
+   "size": 236070,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-std-msgs/ros-jazzy-std-msgs-dbgsym_5.3.8-1noble.20261105.053803_amd64.deb",
+    "sha256": "cc182277802b75b83213e713827af8fc4ca9c93bb80f787b4c34029234ea72b9",
+    "size": 2733450
+   },
+   "rosdistro_version": "5.3.8-1",
+   "release_url": "https://github.com/ros2-gbp/common_interfaces-release.git",
+   "repo": "common_interfaces",
+   "package": "std_msgs",
+   "stratum": "interfaces"
+  }
+ ]
+}
