@@ -1,8 +1,9 @@
-# Пилот ROS 2, этап 2: пересборка официальных пакетов фермы ROS в восстановленном окружении и
+# Пилот ROS 2, этапы 2–3: пересборка официальных пакетов фермы ROS в восстановленном окружении и
 # побитовая сверка (ros2/rebuild/, план — ros2/README.md). Цели — ros2/rebuild/request.json,
-# по задаче матрицы на пакет. Итоги (result.json, отчёты diffoscope, журналы, список установленных
-# пакетов) — коммит в ветку ros2-data, каталог jazzy-rebuild/<имя запроса>-run<прогон>; пакеты .deb —
-# артефакты прогона (90 дней).
+# по задаче матрицы на пакет (не больше 256 — предел матрицы GitHub Actions). Сводка каждого пакета
+# (result.json, отчёты diffoscope, журналы, список установленных пакетов, .buildinfo) — маленький
+# артефакт meta-<пакет>; из них collect делает коммит в ветку ros2-data, каталог
+# jazzy-rebuild/<имя запроса>-run<прогон>. Полный каталог с пакетами .deb — артефакт rebuild-<пакет> (90 дней).
 # Запуск: push в ветку ros2-pilot с изменением ros2/rebuild/ или этого файла.
 name: ros2-rebuild
 
@@ -26,12 +27,17 @@ jobs:
         with:
           persist-credentials: false
       - id: m
-        run: echo "targets=$(jq -c '[.targets[].deb]' ros2/rebuild/request.json)" >> "$GITHUB_OUTPUT"
+        run: |
+          n=$(jq '.targets | length' ros2/rebuild/request.json)
+          if [ "$n" -gt 256 ]; then echo "в запросе $n целей, а матрица GitHub Actions — не больше 256"; exit 1; fi
+          echo "targets=$(jq -c '[.targets[].deb]' ros2/rebuild/request.json)" >> "$GITHUB_OUTPUT"
 
   rebuild:
     needs: matrix
     runs-on: ubuntu-24.04
-    timeout-minutes: 150
+    # тяжёлые пакеты (gtsam, eigenpy, vendor-пакеты Gazebo) собираются дважды, а при расхождении —
+    # четыре раза; предел задания на раннере GitHub — 6 часов
+    timeout-minutes: 355
     strategy:
       fail-fast: false
       max-parallel: 10
@@ -43,6 +49,13 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - name: Место на диске
+        # сборка идёт в контейнере; Android SDK, .NET, GHC и CodeQL раннера ей не нужны — удаляются в фоне,
+        # чтобы тяжёлым пакетам хватило места; на результат сборки это не влияет
+        run: |
+          df -h / | tail -n 1
+          sudo setsid nohup rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/.ghcup \
+            /opt/hostedtoolcache/CodeQL > /dev/null 2>&1 < /dev/null &
       - name: diffoscope
         run: sudo apt-get update -q && sudo apt-get install -q -y --no-install-recommends diffoscope-minimal
       - name: Пересборка
@@ -55,6 +68,34 @@ jobs:
       - name: Журналы при сбое
         if: failure()
         run: tail -n 80 "$RUNNER_TEMP/out/$DEB"/*.log || true
+      - name: Сводка для ветки ros2-data
+        if: always()
+        run: |
+          d="$RUNNER_TEMP/out/$DEB"; m="$RUNNER_TEMP/meta/$DEB"
+          mkdir -p "$m"
+          if [ -d "$d" ]; then
+            find "$d" -maxdepth 1 -type f \( -name '*.json' -o -name '*.txt' \) -exec cp {} "$m/" \;
+            for f in prep.log uris.log prefetch.log build.log; do
+              if [ -f "$d/$f" ]; then gzip -9 -n -c "$d/$f" > "$m/$f.gz"; fi
+            done
+            for f in installed.tsv builddeps.txt entry.txt source_from srcdir source.sha256 entry_from \
+                     build_seconds env_seconds uris.txt; do
+              if [ -f "$d/io/$f" ]; then cp "$d/io/$f" "$m/"; fi
+            done
+            cp "$d"/io/*.dsc "$m/" 2> /dev/null || true
+            for r in run1 run2; do
+              if [ -d "$d/io/$r" ]; then cp "$d"/io/$r/*.buildinfo "$m/$r.buildinfo" 2> /dev/null || true; fi
+            done
+          fi
+          du -sh "$m"
+          df -h / | tail -n 1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: meta-${{ matrix.deb }}
+          path: ${{ runner.temp }}/meta/${{ matrix.deb }}
+          retention-days: 90
+          if-no-files-found: warn
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
@@ -74,9 +115,10 @@ jobs:
         with:
           persist-credentials: false
           path: src
+      # только сводки: полные артефакты с пакетами .deb при 250 целях — гигабайты
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          pattern: rebuild-*
+          pattern: meta-*
           path: ${{ runner.temp }}/res
       - name: Итоги — в ветку ros2-data
         env:
@@ -94,17 +136,11 @@ jobs:
           git checkout -q -b ros2-data FETCH_HEAD
           mkdir -p "$DEST"
           cp "$GITHUB_WORKSPACE/src/ros2/rebuild/request.json" "$DEST/request.json"
-          for d in "$RUNNER_TEMP"/res/rebuild-*; do
+          for d in "$RUNNER_TEMP"/res/meta-*; do
             [ -d "$d" ] || continue
-            pkg=${d##*/rebuild-}
+            pkg=${d##*/meta-}
             mkdir -p "$DEST/$pkg"
-            ( cd "$d" && find . -maxdepth 1 -type f \( -name '*.json' -o -name '*.txt' \) -exec cp {} "$RUNNER_TEMP/data/$DEST/$pkg/" \; )
-            for f in prep.log uris.log prefetch.log build.log; do [ -f "$d/$f" ] && gzip -9 -n -c "$d/$f" > "$DEST/$pkg/$f.gz"; done
-            for f in installed.tsv builddeps.txt entry.txt source_from srcdir source.sha256 entry_from build_seconds env_seconds uris.txt; do
-              [ -f "$d/io/$f" ] && cp "$d/io/$f" "$DEST/$pkg/"
-            done
-            cp "$d"/io/*.dsc "$DEST/$pkg/" 2>/dev/null || true
-            for r in run1 run2; do [ -d "$d/io/$r" ] && cp "$d"/io/$r/*.buildinfo "$DEST/$pkg/$r.buildinfo" 2>/dev/null || true; done
+            cp -a "$d"/. "$DEST/$pkg/"
           done
           jq -s '.' "$DEST"/*/result.json > "$DEST/results.json" || echo '[]' > "$DEST/results.json"
           git add "$DEST"
