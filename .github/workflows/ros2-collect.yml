@@ -1,0 +1,44 @@
+# Пилот ROS 2, этап 1: сбор данных для сверки архива Jazzy с метаданными выпуска (см. ros2/README.md).
+# Источники: rosdistro (теги синхронизаций), packages.ros.org (main и testing), snapshots.ros.org,
+# теги репозиториев выпуска. Подписи InRelease проверяются gpgv, хеши Packages.gz — по InRelease.
+# Данные — артефакт ros2-archive-jazzy; в репозиторий их переносит автор.
+# Запуск: push в ветку ros2-pilot с изменением сборщика или этого файла (вручную — только с main).
+name: ros2-collect
+
+on:
+  push:
+    branches: [ros2-pilot]
+    paths:
+      - ros2/rosrepro/collect.py
+      - ros2/rosrepro/apt.py
+      - .github/workflows/ros2-collect.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  collect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Установка
+        run: python -m pip install pyyaml==6.0.3
+      - name: Сбор данных Jazzy
+        working-directory: ros2
+        run: |
+          python -m rosrepro.collect --distro jazzy --codename noble --arch amd64 --arch arm64 \
+            --out "$RUNNER_TEMP/ros2-archive"
+          du -sh "$RUNNER_TEMP/ros2-archive"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ros2-archive-jazzy
+          path: ${{ runner.temp }}/ros2-archive
+          retention-days: 90
+          if-no-files-found: error
