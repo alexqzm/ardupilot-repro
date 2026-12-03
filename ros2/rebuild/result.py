@@ -76,6 +76,7 @@ def main():
            "status": a.status, "image": a.image, "image_digest": a.image_digest,
            "ubuntu_snapshot": a.ubuntu_snapshot, "source_from": read(os.path.join(io, "source_from")),
            "entry_from": read(os.path.join(io, "entry_from")), "prep_seconds": a.prep_seconds,
+           "env_seconds": int(read(os.path.join(io, "env_seconds"), "0") or 0),
            "build_seconds": a.build_seconds}
 
     deps = read(os.path.join(io, "builddeps.txt"))

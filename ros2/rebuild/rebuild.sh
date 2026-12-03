@@ -66,17 +66,29 @@ REPEAT='$(j 'if .repeat then 1 else 0 end')'
 EOF
 cp "$TARGET" "$OUT/io/target.json"
 
-run() {   # $1 — сценарий в контейнере, $2 — журнал
-    docker run --rm --network=host -v "$HERE:/rebuild:ro" -v "$OUT/io:/io" -v "$OUT/work:/tmp/binarydeb" \
+APT_DIR="$OUT/apt"
+mkdir -p "$APT_DIR/lists" "$APT_DIR/archives/partial"
+run() {   # $1 — сценарий в контейнере, $2 — журнал, $3 — фаза
+    docker run --rm --network=host -e PHASE="${3:-}" \
+        -v "$HERE:/rebuild:ro" -v "$OUT/io:/io" -v "$OUT/work:/tmp/binarydeb" \
         -v /etc/ssl/certs/ca-certificates.crt:/host-ca.crt:ro \
-        "$IMG" bash "/rebuild/$1" > "$OUT/$2" 2>&1
+        -v "$APT_DIR/lists:/var/lib/apt/lists" -v "$APT_DIR/archives:/var/cache/apt/archives" \
+        "$IMG" bash "/rebuild/$1" 2>&1 | tee "$OUT/$2"
 }
 status=ok
 t0=$(date +%s)
-run prep.sh prep.log || status=prep_failed
+# подготовка — со своим кэшем apt: её пакеты из текущего архива не должны попасть в кэш сборки
+docker run --rm --network=host -v "$HERE:/rebuild:ro" -v "$OUT/io:/io" -v "$OUT/work:/tmp/binarydeb" \
+    "$IMG" bash /rebuild/prep.sh 2>&1 | tee "$OUT/prep.log" || status=prep_failed
 t1=$(date +%s)
-if [ "$status" = ok ]; then run build.sh build.log || status=build_failed; fi
+if [ "$status" = ok ]; then
+    run build.sh uris.log uris && python3 "$HERE/prefetch.py" "$OUT/io/uris.txt" "$APT_DIR/archives" 16 \
+        | tee "$OUT/prefetch.log" || status=env_failed
+fi
 t2=$(date +%s)
+if [ "$status" = ok ]; then run build.sh build.log build || status=build_failed; fi
+t3=$(date +%s)
+echo $((t2 - t1)) > "$OUT/io/env_seconds"
 
 python3 "$HERE/result.py" "$OUT" --status "$status" --image "$IMG" --image-digest "$IMG_DIGEST" \
-    --ubuntu-snapshot "$UBUNTU_SNAPSHOT" --prep-seconds $((t1 - t0)) --build-seconds $((t2 - t1))
+    --ubuntu-snapshot "$UBUNTU_SNAPSHOT" --prep-seconds $((t1 - t0)) --build-seconds $((t3 - t2))

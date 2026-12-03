@@ -5,22 +5,20 @@
 # исходников той же версии из building, а если его там уже нет — заново из тега debian/... репозитория
 # выпуска (как задание sourcedeb: gbp buildpackage -S); вместо debchange в debian/changelog
 # дописывается та же запись, что в официальном пакете (версия с отметкой времени и дата).
-# Окружение: /io/env (переменные), /io/entry.txt (запись changelog), /tmp/binarydeb — каталог сборки.
-set -euxo pipefail
+# Окружение подготовки на двоичный пакет не влияет, поэтому пакеты Ubuntu здесь — из текущего архива.
+# Вход: /io/env (переменные), /io/entry.txt (запись changelog); /tmp/binarydeb — каталог сборки.
+set -euo pipefail
+export PS4='+ $(date -u +%T) '
+set -x
 . /io/env
 export DEBIAN_FRONTEND=noninteractive LC_ALL=C.UTF-8
 
-echo "APT::Snapshot \"$UBUNTU_SNAPSHOT\";" > /etc/apt/apt.conf.d/50snapshot
-echo 'Acquire::Retries "8";' > /etc/apt/apt.conf.d/80retries
-# snapshot.ubuntu.com — только HTTPS, а в базовом образе нет ca-certificates: apt берёт корневые
-# сертификаты хоста (смонтированы в /host-ca.crt), чтобы не ставить пакеты не из снимка
-echo 'Acquire::https::CaInfo "/host-ca.crt";' > /etc/apt/apt.conf.d/81host-ca
-apt-get update -q
-apt-get install -q -y gnupg ca-certificates devscripts dpkg-dev python3 git git-buildpackage curl
+printf 'Acquire::Retries "8";\nAcquire::http::Timeout "60";\n' > /etc/apt/apt.conf.d/80retries
 install -d /etc/apt/keyrings
 install -m 644 /rebuild/keys/ros.gpg /etc/apt/keyrings/ros.gpg
 echo "deb-src [signed-by=/etc/apt/keyrings/ros.gpg] $BUILDING_URL $CODENAME main" > /etc/apt/sources.list.d/building-src.list
 apt-get update -q
+apt-get install -q -y --no-install-recommends dpkg-dev python3
 
 cd /tmp/binarydeb
 if apt-get source --download-only --only-source "$DEB=$SRCVER"; then
@@ -28,6 +26,7 @@ if apt-get source --download-only --only-source "$DEB=$SRCVER"; then
 else
     # пакета исходников этой версии в building уже нет: собрать его заново, как задание sourcedeb фермы
     echo gbp > /io/source_from
+    apt-get install -q -y --no-install-recommends git git-buildpackage ca-certificates
     TAG="debian/${DEB}_${ROSVER}_${CODENAME}"
     git clone --branch "$TAG" --depth 1 --no-single-branch "$RELEASE_URL" /tmp/sources
     cd /tmp/sources

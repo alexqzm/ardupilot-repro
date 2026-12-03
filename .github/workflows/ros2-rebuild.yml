@@ -62,6 +62,7 @@ jobs:
           path: |
             ${{ runner.temp }}/out/${{ matrix.deb }}
             !${{ runner.temp }}/out/${{ matrix.deb }}/work
+            !${{ runner.temp }}/out/${{ matrix.deb }}/apt
           retention-days: 90
           if-no-files-found: warn
 
@@ -101,8 +102,8 @@ jobs:
             pkg=${d##*/rebuild-}
             mkdir -p "$DEST/$pkg"
             ( cd "$d" && find . -maxdepth 1 -type f \( -name '*.json' -o -name '*.txt' \) -exec cp {} "$RUNNER_TEMP/data/$DEST/$pkg/" \; )
-            for f in prep.log build.log; do [ -f "$d/$f" ] && gzip -9 -n -c "$d/$f" > "$DEST/$pkg/$f.gz"; done
-            for f in installed.tsv builddeps.txt entry.txt source_from srcdir source.sha256 entry_from build_seconds; do
+            for f in prep.log uris.log prefetch.log build.log; do [ -f "$d/$f" ] && gzip -9 -n -c "$d/$f" > "$DEST/$pkg/$f.gz"; done
+            for f in installed.tsv builddeps.txt entry.txt source_from srcdir source.sha256 entry_from build_seconds env_seconds uris.txt; do
               [ -f "$d/io/$f" ] && cp "$d/io/$f" "$DEST/$pkg/"
             done
             cp "$d"/io/*.dsc "$DEST/$pkg/" 2>/dev/null || true
