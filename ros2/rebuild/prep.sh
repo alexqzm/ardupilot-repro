@@ -12,6 +12,9 @@ export DEBIAN_FRONTEND=noninteractive LC_ALL=C.UTF-8
 
 echo "APT::Snapshot \"$UBUNTU_SNAPSHOT\";" > /etc/apt/apt.conf.d/50snapshot
 echo 'Acquire::Retries "8";' > /etc/apt/apt.conf.d/80retries
+# snapshot.ubuntu.com — только HTTPS, а в базовом образе нет ca-certificates: apt берёт корневые
+# сертификаты хоста (смонтированы в /host-ca.crt), чтобы не ставить пакеты не из снимка
+echo 'Acquire::https::CaInfo "/host-ca.crt";' > /etc/apt/apt.conf.d/81host-ca
 apt-get update -q
 apt-get install -q -y gnupg ca-certificates devscripts dpkg-dev python3 git git-buildpackage curl
 install -d /etc/apt/keyrings

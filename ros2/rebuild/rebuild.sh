@@ -68,6 +68,7 @@ cp "$TARGET" "$OUT/io/target.json"
 
 run() {   # $1 — сценарий в контейнере, $2 — журнал
     docker run --rm --network=host -v "$HERE:/rebuild:ro" -v "$OUT/io:/io" -v "$OUT/work:/tmp/binarydeb" \
+        -v /etc/ssl/certs/ca-certificates.crt:/host-ca.crt:ro \
         "$IMG" bash "/rebuild/$1" > "$OUT/$2" 2>&1
 }
 status=ok

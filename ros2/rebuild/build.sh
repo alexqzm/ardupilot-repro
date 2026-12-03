@@ -12,6 +12,9 @@ export DEBIAN_FRONTEND=noninteractive
 
 echo "APT::Snapshot \"$UBUNTU_SNAPSHOT\";" > /etc/apt/apt.conf.d/50snapshot
 echo 'Acquire::Retries "8";' > /etc/apt/apt.conf.d/80retries
+# snapshot.ubuntu.com — только HTTPS, а в базовом образе нет ca-certificates: apt берёт корневые
+# сертификаты хоста (смонтированы в /host-ca.crt), чтобы не ставить пакеты не из снимка
+echo 'Acquire::https::CaInfo "/host-ca.crt";' > /etc/apt/apt.conf.d/81host-ca
 apt-get update -q && apt-get install -q -y locales && apt-get clean
 echo "en_US.UTF-8 UTF-8" >> /etc/locale.gen
 locale-gen en_US.UTF-8
