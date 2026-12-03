@@ -1,0 +1,125 @@
+{
+ "tool": "rosrepro 0.0.1",
+ "targets": 50,
+ "outcomes": {
+  "bitwise": 40,
+  "deb_only": 0,
+  "differs": 10,
+  "failed": 0
+ },
+ "bitwise_share": 0.8,
+ "bitwise_wilson95": [
+  0.6696289406777459,
+  0.887562499842239
+ ],
+ "built": 50,
+ "bitwise_share_of_built": 0.8,
+ "bitwise_wilson95_of_built": [
+  0.6696289406777459,
+  0.887562499842239
+ ],
+ "determinism": {
+  "deterministic": 43,
+  "hashseed": 7
+ },
+ "env_exact": 47,
+ "source_from": {
+  "building": 43,
+  "gbp": 7
+ },
+ "by_stratum": {
+  "compiled": {
+   "n": 23,
+   "bitwise": 23,
+   "deb_only": 0,
+   "differs": 0,
+   "failed": 0
+  },
+  "interfaces": {
+   "n": 8,
+   "bitwise": 2,
+   "deb_only": 0,
+   "differs": 6,
+   "failed": 0
+  },
+  "other": {
+   "n": 15,
+   "bitwise": 12,
+   "deb_only": 0,
+   "differs": 3,
+   "failed": 0
+  },
+  "python": {
+   "n": 3,
+   "bitwise": 3,
+   "deb_only": 0,
+   "differs": 0,
+   "failed": 0
+  },
+  "vendor": {
+   "n": 1,
+   "bitwise": 0,
+   "deb_only": 0,
+   "differs": 1,
+   "failed": 0
+  }
+ },
+ "differing_classes": {
+  "elf": 7,
+  "generated_source": 6
+ },
+ "runs": [
+  "jazzy-2026-11-16-n50-run47187593983",
+  "jazzy-2026-11-16-n50-gbp-run47197581716",
+  "jazzy-2026-11-16-n50-gbp2-run47201324031"
+ ],
+ "confirm": [
+  {
+   "deb": "ros-jazzy-asio-cmake-module",
+   "ros_snapshot": "2026-04-13",
+   "outcome": "bitwise",
+   "determinism": "deterministic",
+   "installed_ros_built_later": 0
+  },
+  {
+   "deb": "ros-jazzy-ecl-build",
+   "ros_snapshot": "2026-04-13",
+   "outcome": "bitwise",
+   "determinism": "deterministic",
+   "installed_ros_built_later": 0
+  },
+  {
+   "deb": "ros-jazzy-tinyxml2-vendor",
+   "ros_snapshot": "2026-04-13",
+   "outcome": "bitwise",
+   "determinism": "deterministic",
+   "installed_ros_built_later": 0
+  }
+ ],
+ "causes": {
+  "сдвиг зависимостей ROS (снимок окружения)": [
+   "ros-jazzy-asio-cmake-module",
+   "ros-jazzy-ecl-build",
+   "ros-jazzy-tinyxml2-vendor"
+  ],
+  "rosidl: порядок обхода множества (PYTHONHASHSEED)": [
+   "ros-jazzy-autoware-perception-msgs",
+   "ros-jazzy-ds-dbw-msgs",
+   "ros-jazzy-etsi-its-spatem-ts-msgs",
+   "ros-jazzy-marker-msgs",
+   "ros-jazzy-rmw-dds-common",
+   "ros-jazzy-robot-localization"
+  ],
+  "другое": [
+   "ros-jazzy-mrpt-libposes"
+  ]
+ },
+ "bitwise_with_corrected_environment": {
+  "k": 43,
+  "n": 50,
+  "wilson95": [
+   0.7381380628941446,
+   0.9304916657298371
+  ]
+ }
+}

@@ -154,6 +154,38 @@ rcpputils (C++) и launch (Python) пересобраны побитово, вк
 compiled 1123 → 23, other 729 → 15, interfaces 386 → 8, python 149 → 3, vendor 77 → 1. Зерно —
 SHA-256 строки `ros2-pilot stage 2: jazzy snapshot 2026-11-16 amd64, n=50`.
 
+### Итоги (прогоны 03.12.2026)
+
+Все 50 пакетов выборки собраны; таблицы — [`results/rebuild/2026-12-03/`](results/rebuild/2026-12-03/README.md).
+У семи пакетов пакета исходников этой версии в building уже не было, и его пришлось собирать заново из
+тега. Первые две попытки этих пакетов упали из-за ошибки инструмента: в контейнере подготовки не было
+debhelper, потом dh-python. Повторы — те же цели запроса (`requests/jazzy-2026-11-16-n50-gbp*.json`).
+
+- **Побитово совпали 40 из 50** — 80,0 %, 95-процентный интервал Уилсона 67,0–88,8 %. Все 23 пакета C++ и
+  3 пакета Python совпали, из интерфейсов — 2 из 8.
+- **Исходники.** Все 7 пакетов исходников, собранных заново из тега `debian/…`, дали побитово тот же
+  двоичный пакет: тегов репозитория выпуска для исходников достаточно.
+- **Причины десяти расхождений — три скрытых входа:**
+  1. **Недетерминизм rosidl (6 пакетов, все — интерфейсы).** Шаблон
+     `rosidl_generator_c/resource/full__description.c.em` ветки jazzy собирает `#include` во множество
+     (`includes = set()`) и выводит их в порядке обхода, который зависит от `PYTHONHASHSEED`. С
+     `PYTHONHASHSEED=0` две сборки совпадают. В rolling это исправлено коммитом 95739d5 «Deterministic
+     iteration order for reproducible codegen» (#846, 10.12.2024; `OrderedDict` вместо множества), в
+     kilted и lyrical исправление есть, в jazzy — нет. Ещё один пакет интерфейсов
+     (theora_image_transport) совпал с официальным случайно: две наши сборки различались. В пробном прогоне
+     так же не совпал std_msgs.
+  2. **Сдвиг зависимостей (3 пакета с официальными сборками 25.02.2026).** Различается только время
+     изменения двух хуков окружения, скопированных из ament_cmake_core: в снимке 2026-11-16 он и ещё
+     15 пакетов ROS собраны позже официального пакета. С окружением из снимка 2026-04-13 — первого после
+     сборки, в котором все зависимости старше неё, — все три совпали побитово (запрос
+     `jazzy-drift-confirm`). С поправкой на выбор снимка — 43 из 50 (86,0 %, 73,8–93,0 %).
+  3. **Процессор сборочной машины (1 пакет, mrpt_libposes).** CMake MRPT компилирует с `-mtune=native`,
+     поэтому машинный код библиотек зависит от процессора, на котором шла сборка. Две наши сборки на
+     раннере совпали между собой, но не с официальной.
+- **Отметка времени.** Версию пакета с отметкой времени и дату для SOURCE_DATE_EPOCH ферма дописывает в
+  changelog при сборке (`append_build_timestamp.py`). Вне официального пакета (и журнала Jenkins) эта
+  запись нигде не хранится; без неё побитовое совпадение невозможно.
+
 ## Этапы 2–3 (план)
 
 - Стратифицированная выборка около 50 пакетов: C++ (ament_cmake), Python (ament_python), пакеты
@@ -174,6 +206,14 @@ cd ros2 && python -m rosrepro.collect --distro jazzy --codename noble --arch amd
 # сверка (без сети): данные из ветки ros2-data
 git clone -b ros2-data --single-branch https://github.com/alexqzm/ardupilot-repro /tmp/ros2-data
 python -m rosrepro.check --data /tmp/ros2-data/jazzy/2026-12-03-run47166868238 --out results/archive/2026-12-03
+# итоги этапа 2 (данные — ветка ros2-data, каталог jazzy-rebuild/)
+R=/tmp/ros2-data/jazzy-rebuild
+python -m rosrepro.rebuilds --results $R/jazzy-2026-11-16-n50-run47187593983 \
+    --results $R/jazzy-2026-11-16-n50-gbp-run47197581716 --results $R/jazzy-2026-11-16-n50-gbp2-run47201324031 \
+    --confirm $R/jazzy-drift-confirm-run47197911030 --title "выборка jazzy-2026-11-16-n50" --out results/rebuild/2026-12-03
 # тесты
 python -m pytest -q tests
 ```
+
+Пересборка (нужны docker и сеть; в CI — workflow ros2-rebuild): `ros2/rebuild/rebuild.sh <цель.json> <каталог>`,
+цель — запись запроса из `ros2/rebuild/requests/` с полями `snapshot`, `distro`, `codename`, `arch`, `repeat`.

@@ -1,0 +1,1776 @@
+[
+ {
+  "deb": "ros-jazzy-ament-pclint",
+  "version": "0.17.5-1noble.20260410.080409",
+  "stratum": "other",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260410",
+  "ubuntu_snapshot": "20260410T080409Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "a221fc04d1a5d74c4604486da36ae26a3ef6313a2dec839ef367d67250f8f776",
+   "ours": "a221fc04d1a5d74c4604486da36ae26a3ef6313a2dec839ef367d67250f8f776",
+   "identical": true,
+   "official_size": 44106,
+   "ours_size": 44106
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-asio-cmake-module",
+  "version": "1.2.0-4noble.20260225.232707",
+  "stratum": "other",
+  "outcome": "differs",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 16,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260217",
+  "ubuntu_snapshot": "20260225T232707Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "bc261fdb32a0d0679a107dc56cadf433dcfd82f393ab98f0b795ab43aca95e7d",
+   "ours": "fb31796c6d30c9b19315a8585ac3b0a7735ef4b7f285a19d176c2e3e232577e0",
+   "identical": false,
+   "official_size": 5936,
+   "ours_size": 5926,
+   "diffoscope": "diffoscope-deb.txt"
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": false
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-autoware-perception-msgs",
+  "version": "1.13.0-1noble.20261105.060030",
+  "stratum": "interfaces",
+  "outcome": "differs",
+  "determinism": "hashseed",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [
+   "./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/detected_object__description.c",
+   "./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/detected_object_kinematics__description.c",
+   "./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/detected_objects__description.c",
+   "./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/predicted_object__description.c",
+   "./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/predicted_object_kinematics__description.c",
+   "./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/predicted_objects__description.c",
+   "./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/predicted_path__description.c",
+   "./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/predicted_traffic_light_state__description.c",
+   "./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/shape__description.c",
+   "./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/tracked_object__description.c",
+   "./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/tracked_object_kinematics__description.c",
+   "./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/tracked_objects__description.c",
+   "./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/traffic_light_group__description.c",
+   "./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/traffic_light_group_array__description.c",
+   "./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/traffic_signal_array__description.c",
+   "./opt/ros/jazzy/lib/libautoware_perception_msgs__rosidl_generator_c.so"
+  ],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T060030Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "29b2297522204c0493c9a4e42802b5da14f923a86fa1355c7b484d8c90978409",
+   "ours": "c761facf379f368e52909bdcccacb9b6cf758c6a642c598300555009a1a89830",
+   "identical": false,
+   "official_size": 242754,
+   "ours_size": 242820,
+   "diffoscope": "diffoscope-deb.txt"
+  },
+  "dbgsym": {
+   "official": "4ac1083c080075ab087b88e8d0a75bcfa5ac3aea1e0b57263cd9b4f31f23c1ab",
+   "ours": "234f3764241f9d396f99253d4e8ef1f75a89a1f1f4875544bb6ee5963930c816",
+   "identical": false,
+   "official_size": 2313670,
+   "ours_size": 2314166,
+   "diffoscope": "diffoscope-dbgsym.txt"
+  },
+  "repeat": {
+   "identical_to_run1": false,
+   "identical_to_official": false,
+   "diffoscope": "diffoscope-run1-run2.txt"
+  },
+  "hashseed": {
+   "run3_identical_to_run4": true,
+   "run3_identical_to_official": false
+  }
+ },
+ {
+  "deb": "ros-jazzy-canopen-402-driver",
+  "version": "0.3.4-1noble.20261105.094607",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T094607Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "a478314637330ed5326d6be108bb5797783d5fd9282184f3356ff269ddfbd746",
+   "ours": "a478314637330ed5326d6be108bb5797783d5fd9282184f3356ff269ddfbd746",
+   "identical": true,
+   "official_size": 260826,
+   "ours_size": 260826
+  },
+  "dbgsym": {
+   "official": "9ade56009e2b7798c4373f5601fe029ac1a74cc01be7b0a008bbc40da645acd1",
+   "ours": "9ade56009e2b7798c4373f5601fe029ac1a74cc01be7b0a008bbc40da645acd1",
+   "identical": true,
+   "official_size": 5574336,
+   "ours_size": 5574336
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-canopen-inventus-driver",
+  "version": "0.1.3-1noble.20261105.115951",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T115951Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "b29d41840f00e367c95537862e6d3b5845c828cfe3175afec1231d3049f8c4cd",
+   "ours": "b29d41840f00e367c95537862e6d3b5845c828cfe3175afec1231d3049f8c4cd",
+   "identical": true,
+   "official_size": 305888,
+   "ours_size": 305888
+  },
+  "dbgsym": {
+   "official": "180e25dd269de2a1af71afbb7d733cb98420c2fb0192d7d9ab2f0695891f5f34",
+   "ours": "180e25dd269de2a1af71afbb7d733cb98420c2fb0192d7d9ab2f0695891f5f34",
+   "identical": true,
+   "official_size": 6763388,
+   "ours_size": 6763388
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-cie-sample-application",
+  "version": "1.0.0-1noble.20261105.093257",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T093257Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "3b47103d9036d10bbd4c4bcea283b312cc9276b0476e2122a7af431ba48fd38e",
+   "ours": "3b47103d9036d10bbd4c4bcea283b312cc9276b0476e2122a7af431ba48fd38e",
+   "identical": true,
+   "official_size": 164196,
+   "ours_size": 164196
+  },
+  "dbgsym": {
+   "official": "83b7d2fbec144a0ff2809ec5a45ec215882ff27e6416f4a0f1e2967d8df33a63",
+   "ours": "83b7d2fbec144a0ff2809ec5a45ec215882ff27e6416f4a0f1e2967d8df33a63",
+   "identical": true,
+   "official_size": 3650390,
+   "ours_size": 3650390
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-compass-conversions",
+  "version": "4.0.1-1noble.20261105.111725",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T111725Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "2c79cf2a0ec506b56686f77647d0f403b763b9e75ae9919e1913613b3a9593d2",
+   "ours": "2c79cf2a0ec506b56686f77647d0f403b763b9e75ae9919e1913613b3a9593d2",
+   "identical": true,
+   "official_size": 471788,
+   "ours_size": 471788
+  },
+  "dbgsym": {
+   "official": "78bea98367694ec21a3a10d3fdaa5f36ebd87d90904cf78c265c7618a3c9e894",
+   "ours": "78bea98367694ec21a3a10d3fdaa5f36ebd87d90904cf78c265c7618a3c9e894",
+   "identical": true,
+   "official_size": 10751542,
+   "ours_size": 10751542
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-cx-config-plugin",
+  "version": "0.1.3-1noble.20261105.125928",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T125928Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "cfa557ca0b4552ea70d4f631235497e9b4349bfd4864f1d34401998ac8593aca",
+   "ours": "cfa557ca0b4552ea70d4f631235497e9b4349bfd4864f1d34401998ac8593aca",
+   "identical": true,
+   "official_size": 64236,
+   "ours_size": 64236
+  },
+  "dbgsym": {
+   "official": "2b31cdaf3a0265fe47195f28197934696d214a27e83cad99fd0272f72eab4943",
+   "ours": "2b31cdaf3a0265fe47195f28197934696d214a27e83cad99fd0272f72eab4943",
+   "identical": true,
+   "official_size": 568174,
+   "ours_size": 568174
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-cx-tf2-pose-tracker-plugin",
+  "version": "0.1.3-1noble.20261105.104719",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T104719Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "ab22a9c9e22eb9171b38b8f9a78bb3d416a35f007da0321cbf58f4b4f9478498",
+   "ours": "ab22a9c9e22eb9171b38b8f9a78bb3d416a35f007da0321cbf58f4b4f9478498",
+   "identical": true,
+   "official_size": 209834,
+   "ours_size": 209834
+  },
+  "dbgsym": {
+   "official": "fe623127f33aee7d1039ec6d2fa47c70fafda0155d48882632f89be3d3825c2e",
+   "ours": "fe623127f33aee7d1039ec6d2fa47c70fafda0155d48882632f89be3d3825c2e",
+   "identical": true,
+   "official_size": 3421354,
+   "ours_size": 3421354
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-ds-dbw-msgs",
+  "version": "2.4.0-1noble.20261105.060150",
+  "stratum": "interfaces",
+  "outcome": "differs",
+  "determinism": "hashseed",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/brake_info__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/brake_report__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/drive_mode_cmd__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/drive_mode_report__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/gear_cmd__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/gear_report__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/misc_cmd__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/misc_report__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/monitor_throttle__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/propulsion_info__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/remote_report__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/steering_report__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/system_report__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/throttle_info__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/throttle_offset__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/throttle_report__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/turn_signal_cmd__description.c",
+   "./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/turn_signal_report__description.c",
+   "./opt/ros/jazzy/lib/libds_dbw_msgs__rosidl_generator_c.so"
+  ],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T060150Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "478d5abfbdd3949e6d5aa445e80d1bc80e7612a1b5cc28a77d3236e1ece43787",
+   "ours": "61eced0560ffeb76521c97aee7d94671d36163dd2c82a78a929457fb1c2a9ea8",
+   "identical": false,
+   "official_size": 738874,
+   "ours_size": 738976,
+   "diffoscope": "diffoscope-deb.txt"
+  },
+  "dbgsym": {
+   "official": "4493ed328e891da451e10887dfc0599b0c5c777c52dbafaee6e51e15f493968a",
+   "ours": "a93f6f2267523301e90756214d4f9ec1fa3a97eef582516b36ffe19b5cd868c8",
+   "identical": false,
+   "official_size": 6205302,
+   "ours_size": 6205668,
+   "diffoscope": "diffoscope-dbgsym.txt"
+  },
+  "repeat": {
+   "identical_to_run1": false,
+   "identical_to_official": false,
+   "diffoscope": "diffoscope-run1-run2.txt"
+  },
+  "hashseed": {
+   "run3_identical_to_run4": true,
+   "run3_identical_to_official": false
+  }
+ },
+ {
+  "deb": "ros-jazzy-ecl-build",
+  "version": "1.0.3-5noble.20260225.234942",
+  "stratum": "other",
+  "outcome": "differs",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 16,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260217",
+  "ubuntu_snapshot": "20260225T234942Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "08a1aae30f1d07ebc3eb16f0084033f9eb924f42115bc250bfb75bbf1c16d8fa",
+   "ours": "88777c5748a0866495d1dd1b785f0b8421d029a1fe49f02c62dc75e5942a01cb",
+   "identical": false,
+   "official_size": 39338,
+   "ours_size": 39328,
+   "diffoscope": "diffoscope-deb.txt"
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": false
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-ecl-mpl",
+  "version": "1.2.1-5noble.20261031.121842",
+  "stratum": "other",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261031T121842Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "bf1901dcfea0cb35e6ea6e5491990fa94e2f44c8b1b5c4241650a90f7c17ac76",
+   "ours": "bf1901dcfea0cb35e6ea6e5491990fa94e2f44c8b1b5c4241650a90f7c17ac76",
+   "identical": true,
+   "official_size": 9122,
+   "ours_size": 9122
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-etsi-its-messages",
+  "version": "3.5.0-1noble.20261105.113345",
+  "stratum": "other",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T113345Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "a6cf29e469b499f2d692b4b2abc786bebd46ad4f14024c53e8c65ddc87b6a265",
+   "ours": "a6cf29e469b499f2d692b4b2abc786bebd46ad4f14024c53e8c65ddc87b6a265",
+   "identical": true,
+   "official_size": 5660,
+   "ours_size": 5660
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-etsi-its-spatem-ts-msgs",
+  "version": "3.5.0-1noble.20261105.054950",
+  "stratum": "interfaces",
+  "outcome": "differs",
+  "determinism": "hashseed",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [
+   "./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__description.c",
+   "./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__description.c",
+   "./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/connection_maneuver_assist__description.c",
+   "./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/intersection_reference_id__description.c",
+   "./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/intersection_state__description.c",
+   "./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/intersection_state_list__description.c",
+   "./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/maneuver_assist_list__description.c",
+   "./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/movement_event__description.c",
+   "./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/movement_event_list__description.c",
+   "./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/movement_list__description.c",
+   "./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/movement_state__description.c",
+   "./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/spat__description.c",
+   "./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/spatem__description.c",
+   "./opt/ros/jazzy/lib/libetsi_its_spatem_ts_msgs__rosidl_generator_c.so"
+  ],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T054950Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "ef8ea431811466f2573ae1cc0713fb0564c2e5d8872248365cc4a952b0942aaa",
+   "ours": "3e847eb68c7991e43a261812f11a0d421381527624546b21654f130c9e567437",
+   "identical": false,
+   "official_size": 344568,
+   "ours_size": 344444,
+   "diffoscope": "diffoscope-deb.txt"
+  },
+  "dbgsym": {
+   "official": "289afdf903fc6dc009c4748fdab3773de61f3af4ceeff01a873e6b67db16714a",
+   "ours": "30ab2a773752f474257102d83390865d195d496f83df0de674eece0072c9ea7b",
+   "identical": false,
+   "official_size": 3393128,
+   "ours_size": 3392568,
+   "diffoscope": "diffoscope-dbgsym.txt"
+  },
+  "repeat": {
+   "identical_to_run1": false,
+   "identical_to_official": false,
+   "diffoscope": "diffoscope-run1-run2.txt"
+  },
+  "hashseed": {
+   "run3_identical_to_run4": true,
+   "run3_identical_to_official": false
+  }
+ },
+ {
+  "deb": "ros-jazzy-examples-rclcpp-minimal-timer",
+  "version": "0.19.7-1noble.20261105.102704",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T102704Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "d707456a76c7aa5c69f3b991a74e1de973abb6dc875cee90cfba2293b8fcabe8",
+   "ours": "d707456a76c7aa5c69f3b991a74e1de973abb6dc875cee90cfba2293b8fcabe8",
+   "identical": true,
+   "official_size": 16652,
+   "ours_size": 16652
+  },
+  "dbgsym": {
+   "official": "dedf697dc57eab9ccccbbcc4f848a84c2e64f69b66804ab4f6a4cb419229425c",
+   "ours": "dedf697dc57eab9ccccbbcc4f848a84c2e64f69b66804ab4f6a4cb419229425c",
+   "identical": true,
+   "official_size": 489694,
+   "ours_size": 489694
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-examples-rclpy-executors",
+  "version": "0.19.7-1noble.20261105.091122",
+  "stratum": "other",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T091122Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "1532cacae0b046c86efccb6fdd863df879627408de12e9b7b6392d9511a29394",
+   "ours": "1532cacae0b046c86efccb6fdd863df879627408de12e9b7b6392d9511a29394",
+   "identical": true,
+   "official_size": 13336,
+   "ours_size": 13336
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-grid-map-sdf",
+  "version": "2.2.2-2noble.20261025.230515",
+  "stratum": "other",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261025T230515Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "4288161befe5ff4611a2d8e1a66b5dfe8c1a1c54c5c2d2d81eeb8fbab99965c0",
+   "ours": "4288161befe5ff4611a2d8e1a66b5dfe8c1a1c54c5c2d2d81eeb8fbab99965c0",
+   "identical": true,
+   "official_size": 20484,
+   "ours_size": 20484
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-hardware-interface-testing",
+  "version": "4.50.0-1noble.20261105.140125",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T140125Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "97d748de7f563752ec28bce2044a1afff4cadccbadbe4a8eeb38e50fdd5f8973",
+   "ours": "97d748de7f563752ec28bce2044a1afff4cadccbadbe4a8eeb38e50fdd5f8973",
+   "identical": true,
+   "official_size": 54114,
+   "ours_size": 54114
+  },
+  "dbgsym": {
+   "official": "f0ec7690e41ece3dae8cc8fc598085044566bea904896c142e4f6ce026e357ff",
+   "ours": "f0ec7690e41ece3dae8cc8fc598085044566bea904896c142e4f6ce026e357ff",
+   "identical": true,
+   "official_size": 1363720,
+   "ours_size": 1363720
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-kuka-external-control-sdk",
+  "version": "2.0.0-1noble.20261031.120933",
+  "stratum": "other",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261031T120933Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "9fcc7259bf77bbec96e1971daf0454ffa75632587b5dc535f3f52d86e79a9175",
+   "ours": "9fcc7259bf77bbec96e1971daf0454ffa75632587b5dc535f3f52d86e79a9175",
+   "identical": true,
+   "official_size": 291350,
+   "ours_size": 291350
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-leo-fw",
+  "version": "2.6.1-1noble.20261105.101934",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T101934Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "df983771f21981506f65945818b3d565976140637c2fcbfc7ad8553da075280e",
+   "ours": "df983771f21981506f65945818b3d565976140637c2fcbfc7ad8553da075280e",
+   "identical": true,
+   "official_size": 392286,
+   "ours_size": 392286
+  },
+  "dbgsym": {
+   "official": "508b99d8811cc52ceca30a254626d891bcf9c2d0a8c8ca6d66997e76a2fc19f0",
+   "ours": "508b99d8811cc52ceca30a254626d891bcf9c2d0a8c8ca6d66997e76a2fc19f0",
+   "identical": true,
+   "official_size": 4727998,
+   "ours_size": 4727998
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-log-view",
+  "version": "0.4.0-1noble.20261105.090238",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T090238Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "3951e35cfcde39031e7debb8ec3f610b086719328e9d537a597a2156432b3d61",
+   "ours": "3951e35cfcde39031e7debb8ec3f610b086719328e9d537a597a2156432b3d61",
+   "identical": true,
+   "official_size": 341962,
+   "ours_size": 341962
+  },
+  "dbgsym": {
+   "official": "1c6650db7d351b0c1884477b0f6bdd28ce47bd31e0d1a845ed4c44019e89975f",
+   "ours": "1c6650db7d351b0c1884477b0f6bdd28ce47bd31e0d1a845ed4c44019e89975f",
+   "identical": true,
+   "official_size": 4420598,
+   "ours_size": 4420598
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-magnetometer-pipeline",
+  "version": "4.0.1-1noble.20261105.111215",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T111215Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "c68b06febee6e7ef89dccf85dac783c24c33de656d1d48d1cded13aa790b17d0",
+   "ours": "c68b06febee6e7ef89dccf85dac783c24c33de656d1d48d1cded13aa790b17d0",
+   "identical": true,
+   "official_size": 150046,
+   "ours_size": 150046
+  },
+  "dbgsym": {
+   "official": "eef1c8a8dfff72cca1ed3a3ba70636aefa2c05ca7754587261a25de6b7fad221",
+   "ours": "eef1c8a8dfff72cca1ed3a3ba70636aefa2c05ca7754587261a25de6b7fad221",
+   "identical": true,
+   "official_size": 3382022,
+   "ours_size": 3382022
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-marker-msgs",
+  "version": "0.0.8-1noble.20261105.060356",
+  "stratum": "interfaces",
+  "outcome": "differs",
+  "determinism": "hashseed",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [
+   "./opt/ros/jazzy/include/marker_msgs/marker_msgs/msg/detail/fiducial_detection__description.c",
+   "./opt/ros/jazzy/include/marker_msgs/marker_msgs/msg/detail/marker__description.c",
+   "./opt/ros/jazzy/include/marker_msgs/marker_msgs/msg/detail/marker_detection__description.c",
+   "./opt/ros/jazzy/include/marker_msgs/marker_msgs/msg/detail/marker_stamped__description.c",
+   "./opt/ros/jazzy/include/marker_msgs/marker_msgs/msg/detail/marker_with_covariance__description.c",
+   "./opt/ros/jazzy/include/marker_msgs/marker_msgs/msg/detail/marker_with_covariance_array__description.c",
+   "./opt/ros/jazzy/include/marker_msgs/marker_msgs/msg/detail/marker_with_covariance_stamped__description.c",
+   "./opt/ros/jazzy/lib/libmarker_msgs__rosidl_generator_c.so"
+  ],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T060356Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "abcfe41dccdcbecd6b2b2c1ae4a17203b06f309b5a7f1217cbe54414bab0df4d",
+   "ours": "147378bced86deda5b3c8fa47709285be2049e800ce7f8040f21d81e70e6a701",
+   "identical": false,
+   "official_size": 136940,
+   "ours_size": 136952,
+   "diffoscope": "diffoscope-deb.txt"
+  },
+  "dbgsym": {
+   "official": "6412dfc82361e179c9a31f49b4e45f90c9d9320c5f9cd9d662b5401ee48c90c4",
+   "ours": "4ebf00a4d90a9d44ba0b7df2f9e96cdfdb3242a0d5541c42299ead8fd398706e",
+   "identical": false,
+   "official_size": 1148352,
+   "ours_size": 1148216,
+   "diffoscope": "diffoscope-dbgsym.txt"
+  },
+  "repeat": {
+   "identical_to_run1": false,
+   "identical_to_official": false,
+   "diffoscope": "diffoscope-run1-run2.txt"
+  },
+  "hashseed": {
+   "run3_identical_to_run4": true,
+   "run3_identical_to_official": false
+  }
+ },
+ {
+  "deb": "ros-jazzy-microstrain-inertial-driver",
+  "version": "4.10.0-2noble.20261105.153220",
+  "stratum": "interfaces",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "gbp",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983",
+   "jazzy-2026-11-16-n50-gbp-run47197581716"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T153220Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "50263a8c9ef105c7e03cca7df9b53b1a088bc83f9029bcdb2070e7f372c02ab0",
+   "ours": "50263a8c9ef105c7e03cca7df9b53b1a088bc83f9029bcdb2070e7f372c02ab0",
+   "identical": true,
+   "official_size": 1296724,
+   "ours_size": 1296724
+  },
+  "dbgsym": {
+   "official": "186ce321fa610d8f8c1b551cfceb8f2c50e02fff7b1c5b95cf2da39731867fb0",
+   "ours": "186ce321fa610d8f8c1b551cfceb8f2c50e02fff7b1c5b95cf2da39731867fb0",
+   "identical": true,
+   "official_size": 37750050,
+   "ours_size": 37750050
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-mola-demos",
+  "version": "3.4.0-1noble.20261102.180230",
+  "stratum": "other",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "gbp",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983",
+   "jazzy-2026-11-16-n50-gbp-run47197581716"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261102T180230Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "eb6860c44b60e94f5d7efbb0a2c457a531c3307d87ddb5608d107efd397e6b30",
+   "ours": "eb6860c44b60e94f5d7efbb0a2c457a531c3307d87ddb5608d107efd397e6b30",
+   "identical": true,
+   "official_size": 27674,
+   "ours_size": 27674
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-mrpt-libposes",
+  "version": "2.15.21-1noble.20261012.132356",
+  "stratum": "other",
+  "outcome": "differs",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [
+   "./opt/ros/jazzy/lib/libmrpt-bayes.so.2.15.21",
+   "./opt/ros/jazzy/lib/libmrpt-poses.so.2.15.21"
+  ],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261012T132356Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "bfc02787c3e97fbaae393f4b9b26b6992b73a70ff954e4c9d3d3d3414808bcdc",
+   "ours": "fe4e05771b9d8452376d38fabee67386a8a17ab29af78822da08311ba34865ba",
+   "identical": false,
+   "official_size": 460768,
+   "ours_size": 460976,
+   "diffoscope": "diffoscope-deb.txt"
+  },
+  "dbgsym": {
+   "official": "8cfe5717910d11836ff6b131358d8c4ff3a2fcb2be29fc1b12f1497c7bc16b78",
+   "ours": "9ee5e41a49a1fc3d63b1bdb50dd760ee77578958ed70dfb8c5a455e902a207f8",
+   "identical": false,
+   "official_size": 16439108,
+   "ours_size": 16433356,
+   "diffoscope": "diffoscope-dbgsym.txt"
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": false
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-nav2-behavior-tree",
+  "version": "1.3.14-1noble.20261109.020950",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261109T020950Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "16b9886929222ee9d460894f5344b6764885fbfe471c70bd96f2bad3493de111",
+   "ours": "16b9886929222ee9d460894f5344b6764885fbfe471c70bd96f2bad3493de111",
+   "identical": true,
+   "official_size": 1989612,
+   "ours_size": 1989612
+  },
+  "dbgsym": {
+   "official": "90b8de8680ea86060c75504c772796ef3f9dddbd35a4035b88281a6cab9f2146",
+   "ours": "90b8de8680ea86060c75504c772796ef3f9dddbd35a4035b88281a6cab9f2146",
+   "identical": true,
+   "official_size": 79664220,
+   "ours_size": 79664220
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-nav2-lifecycle-manager",
+  "version": "1.3.14-1noble.20261105.140635",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T140635Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "5589cc614b3c24a3a7b351529cee8b99cb4ac7ff3b3f3f964cfb82fbd84554b8",
+   "ours": "5589cc614b3c24a3a7b351529cee8b99cb4ac7ff3b3f3f964cfb82fbd84554b8",
+   "identical": true,
+   "official_size": 91210,
+   "ours_size": 91210
+  },
+  "dbgsym": {
+   "official": "8e0be6c83632b922370518d83a763d6790cf8645bcd9e67c079c36ff5002121f",
+   "ours": "8e0be6c83632b922370518d83a763d6790cf8645bcd9e67c079c36ff5002121f",
+   "identical": true,
+   "official_size": 1762216,
+   "ours_size": 1762216
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-nav2-util",
+  "version": "1.3.14-1noble.20261105.140119",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T140119Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "56c55f7f78c34b40178a9d15be6263362ab2974a8e4217d89360fc4faa9ca174",
+   "ours": "56c55f7f78c34b40178a9d15be6263362ab2974a8e4217d89360fc4faa9ca174",
+   "identical": true,
+   "official_size": 171114,
+   "ours_size": 171114
+  },
+  "dbgsym": {
+   "official": "8e9c79dbe91f772551cf39f685413887e601766b0b1ab3569790380e30aaab22",
+   "ours": "8e9c79dbe91f772551cf39f685413887e601766b0b1ab3569790380e30aaab22",
+   "identical": true,
+   "official_size": 3403414,
+   "ours_size": 3403414
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-opennav-docking-bt",
+  "version": "1.3.14-1noble.20261109.090714",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261109T090714Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "f2a6c76d5284587cb83998348f524d0fe96c601670a0eabe4aca8f3054629d7d",
+   "ours": "f2a6c76d5284587cb83998348f524d0fe96c601670a0eabe4aca8f3054629d7d",
+   "identical": true,
+   "official_size": 140740,
+   "ours_size": 140740
+  },
+  "dbgsym": {
+   "official": "59378289e48e8fab81d6523afa2884d219a5c9ec74916cfd2cba7670789bc1a0",
+   "ours": "59378289e48e8fab81d6523afa2884d219a5c9ec74916cfd2cba7670789bc1a0",
+   "identical": true,
+   "official_size": 2732202,
+   "ours_size": 2732202
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-phidgets-digital-inputs",
+  "version": "2.4.0-1noble.20261105.093613",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T093613Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "e6379a1e7ed0642e84c3f7bcb407fb8a61fd55c2acb211167ebae6b7663fdca4",
+   "ours": "e6379a1e7ed0642e84c3f7bcb407fb8a61fd55c2acb211167ebae6b7663fdca4",
+   "identical": true,
+   "official_size": 59202,
+   "ours_size": 59202
+  },
+  "dbgsym": {
+   "official": "951b6ecb3fb3df949c88dc20d64b472ec16debf580ee7db9eb34d319c9f92d7b",
+   "ours": "951b6ecb3fb3df949c88dc20d64b472ec16debf580ee7db9eb34d319c9f92d7b",
+   "identical": true,
+   "official_size": 849060,
+   "ours_size": 849060
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-pointcloud-to-laserscan",
+  "version": "2.0.2-3noble.20261105.112224",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T112224Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "1c991d78238b79db50508cabd3096c96971b28288eec7b7487d363b2c3dacd62",
+   "ours": "1c991d78238b79db50508cabd3096c96971b28288eec7b7487d363b2c3dacd62",
+   "identical": true,
+   "official_size": 263142,
+   "ours_size": 263142
+  },
+  "dbgsym": {
+   "official": "b01d6d1b0f428470a9dd4f5de40eea194d706ee1310fc2952f3ed09ebd8ffbf9",
+   "ours": "b01d6d1b0f428470a9dd4f5de40eea194d706ee1310fc2952f3ed09ebd8ffbf9",
+   "identical": true,
+   "official_size": 7917134,
+   "ours_size": 7917134
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-rmw-dds-common",
+  "version": "3.1.1-1noble.20261105.053553",
+  "stratum": "interfaces",
+  "outcome": "differs",
+  "determinism": "hashseed",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [
+   "./opt/ros/jazzy/include/rmw_dds_common/rmw_dds_common/msg/detail/participant_entities_info__description.c",
+   "./opt/ros/jazzy/lib/librmw_dds_common__rosidl_generator_c.so"
+  ],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T053553Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "51a33bfd29aff5f204d31e4367f2c6aab63419109fe169dd1f5abe0565ef9083",
+   "ours": "fe5da3a0a05433a194ce413f1d6b7183bffdbe6689756893aca9910bcad4a48f",
+   "identical": false,
+   "official_size": 121052,
+   "ours_size": 121054,
+   "diffoscope": "diffoscope-deb.txt"
+  },
+  "dbgsym": {
+   "official": "a789fc7e7a6da128bcbde30f5ed99bf63498b1409b85317e420a91d8b666a22c",
+   "ours": "2802e109b4fa86f4a223b18f1e0fa408b6e7a330c5906b170ccc740ffa4bc10c",
+   "identical": false,
+   "official_size": 1080204,
+   "ours_size": 1079914,
+   "diffoscope": "diffoscope-dbgsym.txt"
+  },
+  "repeat": {
+   "identical_to_run1": false,
+   "identical_to_official": false,
+   "diffoscope": "diffoscope-run1-run2.txt"
+  },
+  "hashseed": {
+   "run3_identical_to_run4": true,
+   "run3_identical_to_official": false
+  }
+ },
+ {
+  "deb": "ros-jazzy-robot-localization",
+  "version": "3.8.4-1noble.20261105.105419",
+  "stratum": "interfaces",
+  "outcome": "differs",
+  "determinism": "hashseed",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [
+   "./opt/ros/jazzy/include/robot_localization/robot_localization/srv/detail/from_ll__description.c",
+   "./opt/ros/jazzy/include/robot_localization/robot_localization/srv/detail/from_ll_array__description.c",
+   "./opt/ros/jazzy/include/robot_localization/robot_localization/srv/detail/get_state__description.c",
+   "./opt/ros/jazzy/include/robot_localization/robot_localization/srv/detail/set_datum__description.c",
+   "./opt/ros/jazzy/include/robot_localization/robot_localization/srv/detail/set_pose__description.c",
+   "./opt/ros/jazzy/include/robot_localization/robot_localization/srv/detail/set_utm_zone__description.c",
+   "./opt/ros/jazzy/include/robot_localization/robot_localization/srv/detail/to_ll__description.c",
+   "./opt/ros/jazzy/include/robot_localization/robot_localization/srv/detail/to_ll_array__description.c",
+   "./opt/ros/jazzy/include/robot_localization/robot_localization/srv/detail/toggle_filter_processing__description.c",
+   "./opt/ros/jazzy/lib/librobot_localization__rosidl_generator_c.so"
+  ],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T105419Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "d0ad0c15455b0b0b731955a0a464259450ec012b5a9e3aa29aee0ec0ba06abe4",
+   "ours": "e26f17c7f7033c56688ab28b308c57f848723524c86692694d70e3217af2b8fe",
+   "identical": false,
+   "official_size": 914632,
+   "ours_size": 914606,
+   "diffoscope": "diffoscope-deb.txt"
+  },
+  "dbgsym": {
+   "official": "a07e8217f38a8fb9dadf64836e427a38d8ac048c9c6874a64d79aa492606d5b4",
+   "ours": "5b94b173a4b440e7f2a1d2b792d569544fe64254fd9ac903776fc6020ad23519",
+   "identical": false,
+   "official_size": 21989228,
+   "ours_size": 21987706,
+   "diffoscope": "diffoscope-dbgsym.txt"
+  },
+  "repeat": {
+   "identical_to_run1": false,
+   "identical_to_official": false,
+   "diffoscope": "diffoscope-run1-run2.txt"
+  },
+  "hashseed": {
+   "run3_identical_to_run4": true,
+   "run3_identical_to_official": false
+  }
+ },
+ {
+  "deb": "ros-jazzy-ros2ai",
+  "version": "0.1.3-4noble.20261105.124938",
+  "stratum": "python",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "gbp",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983",
+   "jazzy-2026-11-16-n50-gbp-run47197581716",
+   "jazzy-2026-11-16-n50-gbp2-run47201324031"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T124938Z",
+  "ros_snapshot": "2026-11-16",
+  "main": {
+   "official": "3ca610f8aa427cd971f5bf5507377c4740f1f078664e7aba0e619c816725d5aa",
+   "ours": "3ca610f8aa427cd971f5bf5507377c4740f1f078664e7aba0e619c816725d5aa",
+   "identical": true,
+   "official_size": 24276,
+   "ours_size": 24276
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-rosbag2-compression",
+  "version": "0.26.11-1noble.20261105.125924",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T125924Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "f2a4d9a825fda985dae12629122a471de5c841345c86f95eb8fff22173f93945",
+   "ours": "f2a4d9a825fda985dae12629122a471de5c841345c86f95eb8fff22173f93945",
+   "identical": true,
+   "official_size": 135074,
+   "ours_size": 135074
+  },
+  "dbgsym": {
+   "official": "281be9fbc11f2f9fd50c5b0b7a63aa86b76eb0c3c1556dd5caae4949bc63f2a2",
+   "ours": "281be9fbc11f2f9fd50c5b0b7a63aa86b76eb0c3c1556dd5caae4949bc63f2a2",
+   "identical": true,
+   "official_size": 1617946,
+   "ours_size": 1617946
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-rosbag2-to-video",
+  "version": "1.0.1-1noble.20261105.164042",
+  "stratum": "python",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T164042Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "5d941e58b0c7ffd25bee687637b0c5bd4614ab833b84e07e0dc0da095c393d25",
+   "ours": "5d941e58b0c7ffd25bee687637b0c5bd4614ab833b84e07e0dc0da095c393d25",
+   "identical": true,
+   "official_size": 14380,
+   "ours_size": 14380
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-so-arm-100-hardware",
+  "version": "0.1.1-1noble.20261105.140148",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T140148Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "d6fab29411d5022fd83ba5fefa9678ce0f3944caf38aed5df1e407b5ff6b4480",
+   "ours": "d6fab29411d5022fd83ba5fefa9678ce0f3944caf38aed5df1e407b5ff6b4480",
+   "identical": true,
+   "official_size": 174872,
+   "ours_size": 174872
+  },
+  "dbgsym": {
+   "official": "379c659e38e23c1bb792e5b0d33d344931722448ae9c688752b0385a3b6a1973",
+   "ours": "379c659e38e23c1bb792e5b0d33d344931722448ae9c688752b0385a3b6a1973",
+   "identical": true,
+   "official_size": 2614190,
+   "ours_size": 2614190
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-system-webview",
+  "version": "0.0.3-1noble.20261105.103010",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T103010Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "900723cb0a6dcae71a4366050458e770adfac1ebeba16c9bab4e29eacdf4f526",
+   "ours": "900723cb0a6dcae71a4366050458e770adfac1ebeba16c9bab4e29eacdf4f526",
+   "identical": true,
+   "official_size": 298074,
+   "ours_size": 298074
+  },
+  "dbgsym": {
+   "official": "30499bf9919eddd21fd50dd71369b8d53959ee6e9e543a70b420f056b06239e6",
+   "ours": "30499bf9919eddd21fd50dd71369b8d53959ee6e9e543a70b420f056b06239e6",
+   "identical": true,
+   "official_size": 1315922,
+   "ours_size": 1315922
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-theora-image-transport",
+  "version": "4.0.7-1noble.20261105.115751",
+  "stratum": "interfaces",
+  "outcome": "bitwise",
+  "determinism": "hashseed",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T115751Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "861e2110bc75c672aeff366b3669cc107feea1ff69c6ad7e48ca83a3924100e3",
+   "ours": "861e2110bc75c672aeff366b3669cc107feea1ff69c6ad7e48ca83a3924100e3",
+   "identical": true,
+   "official_size": 303718,
+   "ours_size": 303718
+  },
+  "dbgsym": {
+   "official": "34abd77b08127ccae431fa908b61f185b576315aa2fc2cca10b88ba75a73acb6",
+   "ours": "34abd77b08127ccae431fa908b61f185b576315aa2fc2cca10b88ba75a73acb6",
+   "identical": true,
+   "official_size": 6023984,
+   "ours_size": 6023984
+  },
+  "repeat": {
+   "identical_to_run1": false,
+   "identical_to_official": false,
+   "diffoscope": "diffoscope-run1-run2.txt"
+  },
+  "hashseed": {
+   "run3_identical_to_run4": true,
+   "run3_identical_to_official": true
+  }
+ },
+ {
+  "deb": "ros-jazzy-tinyxml2-vendor",
+  "version": "0.9.2-1noble.20260225.230621",
+  "stratum": "vendor",
+  "outcome": "differs",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 16,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260217",
+  "ubuntu_snapshot": "20260225T230621Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "6dd807075762d983214775c2e07f2da3170ed5e6bffee23dace3121c2eedc05b",
+   "ours": "499e66f12b4190d148907e51d88b0a1e455117cdc79333cd761b215a3329ff01",
+   "identical": false,
+   "official_size": 6798,
+   "ours_size": 6786,
+   "diffoscope": "diffoscope-deb.txt"
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": false
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-tobas-dummy-pkg",
+  "version": "2.16.9-1noble.20261105.102815",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "gbp",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983",
+   "jazzy-2026-11-16-n50-gbp-run47197581716"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T102815Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "6571f848a0b2747def702a6697b4470d661338b0877c04e0e432f97173f58838",
+   "ours": "6571f848a0b2747def702a6697b4470d661338b0877c04e0e432f97173f58838",
+   "identical": true,
+   "official_size": 28052,
+   "ours_size": 28052
+  },
+  "dbgsym": {
+   "official": "fe5effeb621d960463972f0aed87cd233bb96034d49bab61d720f7c264e9c2cc",
+   "ours": "fe5effeb621d960463972f0aed87cd233bb96034d49bab61d720f7c264e9c2cc",
+   "identical": true,
+   "official_size": 874236,
+   "ours_size": 874236
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-tobas-kdl-conversions",
+  "version": "2.16.9-1noble.20261105.063551",
+  "stratum": "other",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "gbp",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983",
+   "jazzy-2026-11-16-n50-gbp-run47197581716"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T063551Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "66a30017eac7def25be5af641d1f50c9ed8afc2888735dbf25c01474679c2954",
+   "ours": "66a30017eac7def25be5af641d1f50c9ed8afc2888735dbf25c01474679c2954",
+   "identical": true,
+   "official_size": 15810,
+   "ours_size": 15810
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-tobas-ssh-client",
+  "version": "2.16.9-1noble.20261105.150620",
+  "stratum": "other",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "gbp",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983",
+   "jazzy-2026-11-16-n50-gbp-run47197581716"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T150620Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "0afa0412acf6ecaa81651065435260789be7da96e1fab96d86ed33dea1b1410e",
+   "ours": "0afa0412acf6ecaa81651065435260789be7da96e1fab96d86ed33dea1b1410e",
+   "identical": true,
+   "official_size": 91960,
+   "ours_size": 91960
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-topic-monitor",
+  "version": "0.33.11-1noble.20261105.091249",
+  "stratum": "other",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T091249Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "5083023533bae63db01f94e07cc48ff0e0a7e0c1f499f6b1347b58d82432bc3a",
+   "ours": "5083023533bae63db01f94e07cc48ff0e0a7e0c1f499f6b1347b58d82432bc3a",
+   "identical": true,
+   "official_size": 21644,
+   "ours_size": 21644
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-tracetools-trace",
+  "version": "8.2.6-1noble.20260603.150725",
+  "stratum": "other",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "gbp",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983",
+   "jazzy-2026-11-16-n50-gbp-run47197581716",
+   "jazzy-2026-11-16-n50-gbp2-run47201324031"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260410",
+  "ubuntu_snapshot": "20260603T150725Z",
+  "ros_snapshot": "2026-11-16",
+  "main": {
+   "official": "289f4acc48da6677bc65077562ece2660f53b2caf4016ae043f8a323805add53",
+   "ours": "289f4acc48da6677bc65077562ece2660f53b2caf4016ae043f8a323805add53",
+   "identical": true,
+   "official_size": 30676,
+   "ours_size": 30676
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-ur-simulation-gz",
+  "version": "2.6.0-1noble.20261109.200532",
+  "stratum": "other",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261109T200532Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "e433d594fd932a609ac774679d1923e40b321095ad140cf9bf6fe0f4c5550ca2",
+   "ours": "e433d594fd932a609ac774679d1923e40b321095ad140cf9bf6fe0f4c5550ca2",
+   "identical": true,
+   "official_size": 11504,
+   "ours_size": 11504
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-urdf",
+  "version": "2.10.1-2noble.20261031.123217",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261031T123217Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "7bb096b2b9637916816d81c380ac9ad912d75c1a27c17d01dbfa7eefba130c4a",
+   "ours": "7bb096b2b9637916816d81c380ac9ad912d75c1a27c17d01dbfa7eefba130c4a",
+   "identical": true,
+   "official_size": 104686,
+   "ours_size": 104686
+  },
+  "dbgsym": {
+   "official": "193ad79aed4dd36b53eeef611b79928dff3f943752f017919d79b7fbd476c6f2",
+   "ours": "193ad79aed4dd36b53eeef611b79928dff3f943752f017919d79b7fbd476c6f2",
+   "identical": true,
+   "official_size": 1184254,
+   "ours_size": 1184254
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-vision-msgs-rviz-plugins",
+  "version": "4.1.1-3noble.20261105.154233",
+  "stratum": "compiled",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261105T154233Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "21f4a82320887ba73df061a959e0e87e077fce2648f02cbc73ea80481cf3f685",
+   "ours": "21f4a82320887ba73df061a959e0e87e077fce2648f02cbc73ea80481cf3f685",
+   "identical": true,
+   "official_size": 232556,
+   "ours_size": 232556
+  },
+  "dbgsym": {
+   "official": "d2744b9fbaafee7d0bb7373b3d53622b27a3771c2eea28bf150a5b480c9bc4dc",
+   "ours": "d2744b9fbaafee7d0bb7373b3d53622b27a3771c2eea28bf150a5b480c9bc4dc",
+   "identical": true,
+   "official_size": 8676324,
+   "ours_size": 8676324
+  },
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ },
+ {
+  "deb": "ros-jazzy-xacro",
+  "version": "2.1.1-1noble.20261025.230251",
+  "stratum": "python",
+  "outcome": "bitwise",
+  "determinism": "deterministic",
+  "source_from": "building",
+  "installed_ros_built_later": 0,
+  "attempts": [
+   "jazzy-2026-11-16-n50-run47187593983"
+  ],
+  "differing_files": [],
+  "image": "ubuntu:noble-20260917",
+  "ubuntu_snapshot": "20261025T230251Z",
+  "ros_snapshot": null,
+  "main": {
+   "official": "7eaacfc4d23a39d2ca036717270c00f215d21acfa2e4f72f3566a1857d4a7f14",
+   "ours": "7eaacfc4d23a39d2ca036717270c00f215d21acfa2e4f72f3566a1857d4a7f14",
+   "identical": true,
+   "official_size": 29408,
+   "ours_size": 29408
+  },
+  "dbgsym": null,
+  "repeat": {
+   "identical_to_run1": true,
+   "identical_to_official": true
+  },
+  "hashseed": null
+ }
+]

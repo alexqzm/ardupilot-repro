@@ -97,8 +97,25 @@ def load(results_dir: str) -> list[dict]:
                     files = differing_files(f.read())
         r["differing_files"] = files
         r["differing_classes"] = sorted({file_class(x) for x in files})
+        r["run"] = os.path.basename(os.path.normpath(results_dir))
         rows.append(r)
     return rows
+
+
+def combine(dirs: list[str]) -> list[dict]:
+    """Итог по каждому пакету из нескольких прогонов: первый прогон, где пакет собран (status ok);
+    если нигде не собран — последняя попытка. В attempts — все прогоны пакета по порядку."""
+    best: dict = {}
+    for d in dirs:
+        for r in load(d):
+            prev = best.get(r["deb"])
+            attempts = (prev["attempts"] if prev else []) + [r["run"]]
+            if prev is None or (prev["status"] != "ok"):
+                r["attempts"] = attempts
+                best[r["deb"]] = r
+            else:
+                prev["attempts"] = attempts
+    return [best[k] for k in sorted(best)]
 
 
 def summary(rows: list[dict]) -> dict:
@@ -124,11 +141,13 @@ def _pct(x: float) -> str:
     return "—" if x != x else f"{100 * x:.1f}".replace(".", ",")
 
 
-def readme(rows: list[dict], s: dict, title: str) -> str:
+def readme(rows: list[dict], s: dict, title: str, runs: list[str] = (), confirm: list[dict] = ()) -> str:
     lo, hi = s["bitwise_wilson95"]
     names = {"bitwise": "побитово", "deb_only": "только пакет", "differs": "не совпал", "failed": "не собран"}
     lines = [f"# Этап 2: пересборка пакетов фермы ROS — {title}", "",
-             f"Итоги посчитаны `python -m rosrepro.rebuilds` ({s['tool']}).", "", "## Итоги", "",
+             f"Итоги посчитаны `python -m rosrepro.rebuilds` ({s['tool']}). Прогоны (ветка `ros2-data`, "
+             f"`jazzy-rebuild/`): {', '.join(runs) or title}; итог пакета — из первого прогона, где он собран.",
+             "", "## Итоги", "",
              f"- Пакетов: {s['targets']}; " + ", ".join(f"{names[o]} — {s['outcomes'][o]}" for o in OUTCOMES) + ".",
              f"- Доля побитово воспроизводимых: {_pct(s['bitwise_share'])} %, 95-процентный интервал Уилсона "
              f"{_pct(lo)} % … {_pct(hi)} %; среди собранных ({s['built']}) — {_pct(s['bitwise_share_of_built'])} %.",
@@ -138,26 +157,58 @@ def readme(rows: list[dict], s: dict, title: str) -> str:
              "", "## По слоям", "", "| Слой | Пакетов | Побитово | Только пакет | Не совпал | Не собран |", "|---|---|---|---|---|---|"]
     for k, v in s["by_stratum"].items():
         lines.append(f"| {k} | {v['n']} | {v['bitwise']} | {v['deb_only']} | {v['differs']} | {v['failed']} |")
-    lines += ["", "## Пакеты", "", "| Пакет | Слой | Итог | Две сборки | ROS позже | Различаются |", "|---|---|---|---|---|---|"]
+    lines += ["", "## Пакеты", "", "| Пакет | Слой | Итог | Две сборки | ROS позже | Исходники | Прогон | Различаются |",
+              "|---|---|---|---|---|---|---|---|"]
     for r in sorted(rows, key=lambda r: (OUTCOMES.index(r["outcome"]), r["deb"])):
-        diff = ", ".join(r["differing_files"][:3]) + (" …" if len(r["differing_files"]) > 3 else "")
+        diff = ", ".join(f"`{x}`" for x in r["differing_files"][:2]) + (" …" if len(r["differing_files"]) > 2 else "")
         lines.append(f"| {r['deb']} | {r.get('stratum')} | {names[r['outcome']]} | {r['determinism'] or '—'} | "
-                     f"{r.get('installed_ros_built_later', '—')} | {diff or '—'} |")
+                     f"{r.get('installed_ros_built_later', '—')} | {r.get('source_from') or '—'} | "
+                     f"{' → '.join(x.rsplit('-run', 1)[-1] for x in r.get('attempts', [r.get('run', '')]))} | {diff or '—'} |")
+    if confirm:
+        lines += ["", "## Проверка сдвига зависимостей", "",
+                  "| Пакет | Снимок ROS для окружения | ROS позже | Итог | Две сборки |", "|---|---|---|---|---|"]
+        for r in confirm:
+            lines.append(f"| {r['deb']} | {r.get('ros_snapshot')} | {r.get('installed_ros_built_later', '—')} | "
+                         f"{names[r['outcome']]} | {r['determinism'] or '—'} |")
     return "\n".join(lines) + "\n"
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="python -m rosrepro.rebuilds", description=__doc__.splitlines()[0])
-    ap.add_argument("--results", required=True)
+    ap.add_argument("--results", action="append", required=True,
+                    help="каталог прогона; можно несколько: основной, затем повторы")
+    ap.add_argument("--confirm", action="append", default=[], help="каталог проверочного прогона")
+    ap.add_argument("--title", default=None)
     ap.add_argument("--out", required=True)
     a = ap.parse_args(argv)
-    rows = load(a.results)
+    rows = combine(a.results)
+    confirm = [r for d in a.confirm for r in load(d)]
     s = summary(rows)
+    s["runs"] = [os.path.basename(os.path.normpath(d)) for d in a.results]
+    s["confirm"] = [{k: r.get(k) for k in ("deb", "ros_snapshot", "outcome", "determinism", "installed_ros_built_later")}
+                    for r in confirm]
+    s["causes"] = {}
+    for r in rows:
+        if r["outcome"] == "differs":
+            if r["determinism"] == "hashseed":
+                c = "rosidl: порядок обхода множества (PYTHONHASHSEED)"
+            elif (r.get("installed_ros_built_later") or 0) > 0:
+                c = "сдвиг зависимостей ROS (снимок окружения)"
+            else:
+                c = "другое"
+            s["causes"].setdefault(c, []).append(r["deb"])
+    k = s["outcomes"]["bitwise"] + sum(1 for r in confirm if r["outcome"] == "bitwise")
+    s["bitwise_with_corrected_environment"] = {"k": k, "n": s["targets"], "wilson95": wilson(k, s["targets"])}
     os.makedirs(a.out, exist_ok=True)
     with open(os.path.join(a.out, "summary.json"), "w", encoding="utf-8") as f:
         json.dump(s, f, ensure_ascii=False, indent=1)
     with open(os.path.join(a.out, "README.md"), "w", encoding="utf-8") as f:
-        f.write(readme(rows, s, os.path.basename(os.path.normpath(a.results))))
+        f.write(readme(rows, s, a.title or s["runs"][0], s["runs"], confirm))
+    with open(os.path.join(a.out, "packages.json"), "w", encoding="utf-8") as f:
+        json.dump([{k: r.get(k) for k in ("deb", "version", "stratum", "outcome", "determinism", "source_from",
+                                          "installed_ros_built_later", "attempts", "differing_files", "image",
+                                          "ubuntu_snapshot", "ros_snapshot", "main", "dbgsym", "repeat", "hashseed")}
+                   for r in rows], f, ensure_ascii=False, indent=1)
     return 0
 
 
