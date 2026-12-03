@@ -15,7 +15,10 @@ j() { jq -r "$1" "$TARGET"; }
 
 DEB=$(j .deb); VER=$(j .version); SNAP=$(j .snapshot); ARCH=$(j .arch)
 DISTRO=$(j .distro); CODENAME=$(j .codename); ROSVER=$(j .rosdistro_version); RELEASE_URL=$(j .release_url)
-ROS_SNAPSHOT_URL="http://snapshots.ros.org/$DISTRO/$SNAP/ubuntu"
+# снимок ROS для окружения: по умолчанию снимок запроса; ros_snapshot в цели — другой снимок с той же
+# сборкой пакета (для проверки, что расхождение дал сдвиг зависимостей)
+ENV_SNAP=$(j '.ros_snapshot // .snapshot')
+ROS_SNAPSHOT_URL="http://snapshots.ros.org/$DISTRO/$ENV_SNAP/ubuntu"
 STAMP=${VER##*"$CODENAME".}                 # 20261031.122131 — когда ферма собрала пакет
 SRCVER=${VER%."$STAMP"}                     # 2.11.4-1noble — версия пакета исходников
 UBUNTU_SNAPSHOT="${STAMP/./T}Z"             # 20261031T122131Z

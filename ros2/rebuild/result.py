@@ -73,7 +73,8 @@ def main():
     deb, ver, arch, codename = t["deb"], t["version"], t["arch"], t["codename"]
     stamp = ver.rsplit(codename + ".", 1)[1]
 
-    res = {"deb": deb, "version": ver, "snapshot": t["snapshot"], "arch": arch, "stratum": t.get("stratum"),
+    res = {"deb": deb, "version": ver, "snapshot": t["snapshot"], "ros_snapshot": t.get("ros_snapshot", t["snapshot"]),
+           "arch": arch, "stratum": t.get("stratum"),
            "status": a.status, "image": a.image, "image_digest": a.image_digest,
            "ubuntu_snapshot": a.ubuntu_snapshot, "source_from": read(os.path.join(io, "source_from")),
            "entry_from": read(os.path.join(io, "entry_from")), "prep_seconds": a.prep_seconds,
