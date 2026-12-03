@@ -6,6 +6,7 @@
   aprepro run PLAN --group ID [--board B ...] пересобрать платы группы и сверить с официальными
   aprepro report PLAN [--md FILE] [--check]   сводка результатов
   aprepro attest [--results DIR]              перевыпустить аттестации из результатов, без пересборки
+  aprepro archive --manifest FILE [--release R ...]  сверить коммиты прошивок в архиве с тегами выпусков
   aprepro show FILE.apj                       метаданные и дайджесты прошивки
   aprepro compare OFFICIAL.apj REBUILT.apj    сверить две прошивки
 """
@@ -117,6 +118,21 @@ def cmd_attest(args) -> int:
     return 0 if done else 1
 
 
+def cmd_archive(args) -> int:
+    from .archive import check, table
+    from .manifest import Manifest
+    from .plan import tag_commits
+    m = Manifest.load(args.manifest)
+    if args.manifest_meta:
+        m.meta.update(rjson(args.manifest_meta))
+    releases = [_split(r) for r in (args.release or DEFAULT_GROUPS)]
+    rows = check(m, releases, tag_commits([f"{v}-{ver}" for v, ver in releases]))
+    if args.json:
+        wjson(args.json, {"tool": f"aprepro {__version__}", "manifest": m.meta, "releases": rows})
+    print(table(rows), end="")
+    return 1 if args.check and not all(r["consistent"] for r in rows) else 0
+
+
 def cmd_show(args) -> int:
     from .apj import parse
     a = parse(Path(args.file).read_bytes())
@@ -175,6 +191,13 @@ def main(argv=None) -> int:
     p = sub.add_parser("attest", help="перевыпустить аттестации из сохранённых результатов, без пересборки")
     p.add_argument("--results", default="results")
     p.set_defaults(func=cmd_attest)
+    p = sub.add_parser("archive", help="сверить коммиты прошивок в архиве сервера с тегами выпусков")
+    p.add_argument("--manifest", required=True)
+    p.add_argument("--manifest-meta", help="JSON с url и датой загрузки манифеста")
+    p.add_argument("--release", action="append", help="Изделие-версия; по умолчанию группы исследования")
+    p.add_argument("--json", help="записать результат в JSON")
+    p.add_argument("--check", action="store_true", help="код возврата 1, если есть несогласованный выпуск")
+    p.set_defaults(func=cmd_archive)
     p = sub.add_parser("show", help="метаданные прошивки .apj")
     p.add_argument("file")
     p.set_defaults(func=cmd_show)

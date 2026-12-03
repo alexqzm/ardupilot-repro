@@ -3,6 +3,19 @@
 Формат — [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/),
 версии — [SemVer](https://semver.org/lang/ru/). До 1.0 форматы плана и результатов могут меняться.
 
+## [Unreleased]
+
+### Добавлено
+- Команда `aprepro archive`: сверяет коммиты файлов `.apj` стабильных выпусков в манифесте с
+  коммитами тегов выпусков.
+- Снимок манифеста от 03.12.2026 (`data/manifest-2026-12-03.json.gz`) и сверка архива с тегами для
+  снимков 06.11.2026 и 03.12.2026 (`results/archive-tags`): из выпусков исследования расходится
+  только Copter-4.6.3, выпуск 4.7.3 согласован с тегами у Copter, Plane и Rover. О находках
+  исследования сообщено разработчикам ArduPilot: issues
+  [#35525](https://github.com/ArduPilot/ardupilot/issues/35525) (zlib),
+  [#35526](https://github.com/ArduPilot/ardupilot/issues/35526) (архив Copter 4.6.3),
+  [#35527](https://github.com/ArduPilot/ardupilot/issues/35527) (пути у SPRacingH7).
+
 ## [0.1.2] — 2026-12-02
 
 Архив выпуска на Zenodo — [doi:10.5281/zenodo.24742169](https://doi.org/10.5281/zenodo.24742169).

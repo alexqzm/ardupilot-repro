@@ -8,6 +8,7 @@ import pytest
 
 from aprepro import report
 from aprepro.apj import ApjError, parse
+from aprepro.archive import check as archive_check, table as archive_table
 from aprepro.attest import PREDICATE_TYPE, statement
 from aprepro.compare import compare, regions
 from aprepro.manifest import Manifest
@@ -108,6 +109,19 @@ def test_manifest_filters(tmp_path):
     assert m.stable_versions("Copter") == ["4.6.3", "4.7.2"]
     boards = m.apj("Copter", "4.7.2")
     assert "CubeOrange-heli" not in boards and len(boards) == 7
+
+
+def test_archive_against_tags(tmp_path):
+    m = manifest(tmp_path)
+    tags = {"Copter-4.7.2": "f" * 40, "Copter-4.6.3": "9" * 40}
+    rows = archive_check(m, [("Copter", "4.7.2"), ("Copter", "4.6.3"), ("Copter", "9.9.9")], tags)
+    new, stale, missing = rows
+    assert new["apj_files"] == 8 and new["from_tag_commit"] == 8 and new["consistent"]   # с вертолётной
+    assert stale["apj_files"] == 1 and stale["from_tag_commit"] == 0 and not stale["consistent"]
+    assert stale["git_sha"] == {"3" * 40: 1}
+    assert missing["tag_commit"] is None and missing["apj_files"] == 0 and not missing["consistent"]
+    md = archive_table(rows)
+    assert "| Copter-4.6.3 | `99999999` | 1 | 0 | `33333333` — 1 | нет |" in md
 
 
 def test_plan_is_deterministic(tmp_path):

@@ -1,0 +1,134 @@
+{
+ "manifest": {
+  "file": "data/manifest-2026-11-06.json.gz",
+  "format_version": "1.0.0",
+  "last_modified": "Fri, 06 Nov 2026 17:14:26 GMT",
+  "retrieved": "2026-11-06T18:00:57Z",
+  "sha256": "ca5c3a1cc65baa5d8412babfb3a1be4a933bdb32d152e4565285a8d6b8b94b6a",
+  "size": 2021383,
+  "url": "https://firmware.ardupilot.org/manifest.json.gz"
+ },
+ "releases": [
+  {
+   "apj_files": 304,
+   "consistent": true,
+   "from_tag_commit": 304,
+   "git_sha": {
+    "db53a28f321dc8233ee49d3cc6b395b5835c768b": 304
+   },
+   "release": "Copter-4.4.4",
+   "tag_commit": "db53a28f321dc8233ee49d3cc6b395b5835c768b"
+  },
+  {
+   "apj_files": 371,
+   "consistent": true,
+   "from_tag_commit": 371,
+   "git_sha": {
+    "2a3dc4b7bf2507120f7378a7b2fde73185e0c325": 371
+   },
+   "release": "Copter-4.5.7",
+   "tag_commit": "2a3dc4b7bf2507120f7378a7b2fde73185e0c325"
+  },
+  {
+   "apj_files": 469,
+   "consistent": false,
+   "from_tag_commit": 0,
+   "git_sha": {
+    "3fc7011a7d3dc047cbb17d8bd98ee94577d144c6": 469
+   },
+   "release": "Copter-4.6.3",
+   "tag_commit": "92b0cd788ec29406f26c6f9c31d5ceedbd1cc538"
+  },
+  {
+   "apj_files": 586,
+   "consistent": true,
+   "from_tag_commit": 586,
+   "git_sha": {
+    "fb773567896014da007bca58358704d4a0d8516f": 586
+   },
+   "release": "Copter-4.7.2",
+   "tag_commit": "fb773567896014da007bca58358704d4a0d8516f"
+  },
+  {
+   "apj_files": 143,
+   "consistent": true,
+   "from_tag_commit": 143,
+   "git_sha": {
+    "16b783822905668b160b0eb1ef5599ce0d3a0231": 143
+   },
+   "release": "Plane-4.4.4",
+   "tag_commit": "16b783822905668b160b0eb1ef5599ce0d3a0231"
+  },
+  {
+   "apj_files": 180,
+   "consistent": true,
+   "from_tag_commit": 180,
+   "git_sha": {
+    "0358a9c210bc6c965006f5d6029239b7033616df": 180
+   },
+   "release": "Plane-4.5.7",
+   "tag_commit": "0358a9c210bc6c965006f5d6029239b7033616df"
+  },
+  {
+   "apj_files": 225,
+   "consistent": true,
+   "from_tag_commit": 225,
+   "git_sha": {
+    "3fc7011a7d3dc047cbb17d8bd98ee94577d144c6": 225
+   },
+   "release": "Plane-4.6.3",
+   "tag_commit": "3fc7011a7d3dc047cbb17d8bd98ee94577d144c6"
+  },
+  {
+   "apj_files": 285,
+   "consistent": true,
+   "from_tag_commit": 285,
+   "git_sha": {
+    "fb773567896014da007bca58358704d4a0d8516f": 285
+   },
+   "release": "Plane-4.7.2",
+   "tag_commit": "fb773567896014da007bca58358704d4a0d8516f"
+  },
+  {
+   "apj_files": 140,
+   "consistent": true,
+   "from_tag_commit": 140,
+   "git_sha": {
+    "9279df6191a772c098b2e4797c95ac954f258d88": 140
+   },
+   "release": "Rover-4.4.0",
+   "tag_commit": "9279df6191a772c098b2e4797c95ac954f258d88"
+  },
+  {
+   "apj_files": 177,
+   "consistent": true,
+   "from_tag_commit": 177,
+   "git_sha": {
+    "52bed8d542003c4767fea21b0f5a78fe864a377f": 177
+   },
+   "release": "Rover-4.5.7",
+   "tag_commit": "52bed8d542003c4767fea21b0f5a78fe864a377f"
+  },
+  {
+   "apj_files": 224,
+   "consistent": true,
+   "from_tag_commit": 224,
+   "git_sha": {
+    "3fc7011a7d3dc047cbb17d8bd98ee94577d144c6": 224
+   },
+   "release": "Rover-4.6.3",
+   "tag_commit": "3fc7011a7d3dc047cbb17d8bd98ee94577d144c6"
+  },
+  {
+   "apj_files": 282,
+   "consistent": true,
+   "from_tag_commit": 282,
+   "git_sha": {
+    "fb773567896014da007bca58358704d4a0d8516f": 282
+   },
+   "release": "Rover-4.7.2",
+   "tag_commit": "fb773567896014da007bca58358704d4a0d8516f"
+  }
+ ],
+ "tool": "aprepro 0.1.2"
+}
