@@ -1,0 +1,1103 @@
+{
+ "tool": "rosrepro 0.0.1",
+ "data": "2026-12-03-run47166868238",
+ "collected": "2026-12-03T17:50:11Z",
+ "run_id": "47166868238",
+ "distro": "jazzy",
+ "codename": "noble",
+ "arches": [
+  "amd64",
+  "arm64"
+ ],
+ "rosdistro_head": "4158d040456914e5b41170dd48b949a68a91a722",
+ "last_tag": "2026-11-16",
+ "signatures": {
+  "all_ok": true,
+  "count": 22,
+  "hashes_all_ok": true,
+  "keys": {
+   "ros": [
+    {
+     "fingerprint": "C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654",
+     "expires": "2030-06-01T12:39:34Z"
+    }
+   ],
+   "snapshots": [
+    {
+     "fingerprint": "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA",
+     "expires": "2027-06-01T16:09:48Z"
+    }
+   ]
+  },
+  "main_date": "Mon, 30 Nov 2026 22:40:40 UTC",
+  "testing_date": "Thu, 03 Dec 2026 09:11:24 UTC"
+ },
+ "compare": [
+  {
+   "source": "snapshot:2024-05-23",
+   "ref": "2024-05-23",
+   "arch": "amd64",
+   "released": 1151,
+   "match": 1081,
+   "older": 0,
+   "newer": 0,
+   "absent": 70,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 93.92
+  },
+  {
+   "source": "snapshot:2024-05-23",
+   "ref": "2024-05-23",
+   "arch": "arm64",
+   "released": 1151,
+   "match": 1078,
+   "older": 0,
+   "newer": 0,
+   "absent": 73,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 93.66
+  },
+  {
+   "source": "snapshot:2024-06-18",
+   "ref": "2024-06-18",
+   "arch": "amd64",
+   "released": 1199,
+   "match": 1125,
+   "older": 0,
+   "newer": 0,
+   "absent": 74,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 93.83
+  },
+  {
+   "source": "snapshot:2024-06-18",
+   "ref": "2024-06-18",
+   "arch": "arm64",
+   "released": 1199,
+   "match": 1122,
+   "older": 0,
+   "newer": 0,
+   "absent": 77,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 93.58
+  },
+  {
+   "source": "snapshot:2024-07-05",
+   "ref": "2024-07-05",
+   "arch": "amd64",
+   "released": 1264,
+   "match": 1191,
+   "older": 1,
+   "newer": 0,
+   "absent": 72,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 94.22
+  },
+  {
+   "source": "snapshot:2024-07-05",
+   "ref": "2024-07-05",
+   "arch": "arm64",
+   "released": 1264,
+   "match": 1188,
+   "older": 1,
+   "newer": 0,
+   "absent": 75,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 93.99
+  },
+  {
+   "source": "snapshot:2024-07-23",
+   "ref": "2024-07-23",
+   "arch": "amd64",
+   "released": 1288,
+   "match": 1232,
+   "older": 0,
+   "newer": 0,
+   "absent": 56,
+   "unparsed": 0,
+   "extra": 1,
+   "match_pct": 95.65
+  },
+  {
+   "source": "snapshot:2024-07-23",
+   "ref": "2024-07-23",
+   "arch": "arm64",
+   "released": 1288,
+   "match": 1229,
+   "older": 0,
+   "newer": 0,
+   "absent": 59,
+   "unparsed": 0,
+   "extra": 1,
+   "match_pct": 95.42
+  },
+  {
+   "source": "snapshot:2024-08-26",
+   "ref": "2024-08-26",
+   "arch": "amd64",
+   "released": 1336,
+   "match": 1299,
+   "older": 0,
+   "newer": 0,
+   "absent": 37,
+   "unparsed": 0,
+   "extra": 2,
+   "match_pct": 97.23
+  },
+  {
+   "source": "snapshot:2024-08-26",
+   "ref": "2024-08-26",
+   "arch": "arm64",
+   "released": 1336,
+   "match": 1299,
+   "older": 0,
+   "newer": 0,
+   "absent": 37,
+   "unparsed": 0,
+   "extra": 2,
+   "match_pct": 97.23
+  },
+  {
+   "source": "snapshot:2024-09-19",
+   "ref": "2024-09-19",
+   "arch": "amd64",
+   "released": 1367,
+   "match": 1326,
+   "older": 0,
+   "newer": 0,
+   "absent": 41,
+   "unparsed": 0,
+   "extra": 1,
+   "match_pct": 97.0
+  },
+  {
+   "source": "snapshot:2024-09-19",
+   "ref": "2024-09-19",
+   "arch": "arm64",
+   "released": 1367,
+   "match": 1325,
+   "older": 0,
+   "newer": 0,
+   "absent": 42,
+   "unparsed": 0,
+   "extra": 1,
+   "match_pct": 96.93
+  },
+  {
+   "source": "snapshot:2024-10-18",
+   "ref": "2024-10-18",
+   "arch": "amd64",
+   "released": 1409,
+   "match": 1369,
+   "older": 0,
+   "newer": 0,
+   "absent": 40,
+   "unparsed": 0,
+   "extra": 1,
+   "match_pct": 97.16
+  },
+  {
+   "source": "snapshot:2024-10-18",
+   "ref": "2024-10-18",
+   "arch": "arm64",
+   "released": 1409,
+   "match": 1364,
+   "older": 0,
+   "newer": 0,
+   "absent": 45,
+   "unparsed": 0,
+   "extra": 1,
+   "match_pct": 96.81
+  },
+  {
+   "source": "snapshot:2024-11-21",
+   "ref": "2024-11-21",
+   "arch": "amd64",
+   "released": 1433,
+   "match": 1394,
+   "older": 0,
+   "newer": 0,
+   "absent": 39,
+   "unparsed": 0,
+   "extra": 1,
+   "match_pct": 97.28
+  },
+  {
+   "source": "snapshot:2024-11-21",
+   "ref": "2024-11-21",
+   "arch": "arm64",
+   "released": 1433,
+   "match": 1390,
+   "older": 0,
+   "newer": 0,
+   "absent": 43,
+   "unparsed": 0,
+   "extra": 1,
+   "match_pct": 97.0
+  },
+  {
+   "source": "snapshot:2024-12-23",
+   "ref": "2024-12-23",
+   "arch": "amd64",
+   "released": 1486,
+   "match": 1456,
+   "older": 0,
+   "newer": 0,
+   "absent": 30,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 97.98
+  },
+  {
+   "source": "snapshot:2024-12-23",
+   "ref": "2024-12-23",
+   "arch": "arm64",
+   "released": 1486,
+   "match": 1452,
+   "older": 0,
+   "newer": 0,
+   "absent": 34,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 97.71
+  },
+  {
+   "source": "snapshot:2025-01-20",
+   "ref": "2025-01-20",
+   "arch": "amd64",
+   "released": 1514,
+   "match": 1488,
+   "older": 0,
+   "newer": 0,
+   "absent": 26,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 98.28
+  },
+  {
+   "source": "snapshot:2025-01-20",
+   "ref": "2025-01-20",
+   "arch": "arm64",
+   "released": 1514,
+   "match": 1484,
+   "older": 0,
+   "newer": 0,
+   "absent": 30,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 98.02
+  },
+  {
+   "source": "snapshot:2025-04-30",
+   "ref": "2025-04-30",
+   "arch": "amd64",
+   "released": 1594,
+   "match": 1565,
+   "older": 0,
+   "newer": 0,
+   "absent": 29,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 98.18
+  },
+  {
+   "source": "snapshot:2025-04-30",
+   "ref": "2025-04-30",
+   "arch": "arm64",
+   "released": 1594,
+   "match": 1546,
+   "older": 13,
+   "newer": 2,
+   "absent": 33,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 96.99
+  },
+  {
+   "source": "snapshot:2025-05-23",
+   "ref": "2025-05-23",
+   "arch": "amd64",
+   "released": 1631,
+   "match": 1599,
+   "older": 0,
+   "newer": 0,
+   "absent": 32,
+   "unparsed": 0,
+   "extra": 1,
+   "match_pct": 98.04
+  },
+  {
+   "source": "snapshot:2025-05-23",
+   "ref": "2025-05-23",
+   "arch": "arm64",
+   "released": 1631,
+   "match": 1595,
+   "older": 0,
+   "newer": 0,
+   "absent": 36,
+   "unparsed": 0,
+   "extra": 1,
+   "match_pct": 97.79
+  },
+  {
+   "source": "snapshot:2025-08-20",
+   "ref": "2025-08-20",
+   "arch": "amd64",
+   "released": 1704,
+   "match": 1678,
+   "older": 0,
+   "newer": 0,
+   "absent": 26,
+   "unparsed": 0,
+   "extra": 2,
+   "match_pct": 98.47
+  },
+  {
+   "source": "snapshot:2025-08-20",
+   "ref": "2025-08-20",
+   "arch": "arm64",
+   "released": 1704,
+   "match": 1674,
+   "older": 0,
+   "newer": 0,
+   "absent": 30,
+   "unparsed": 0,
+   "extra": 2,
+   "match_pct": 98.24
+  },
+  {
+   "source": "snapshot:2025-11-19",
+   "ref": "2025-11-19",
+   "arch": "amd64",
+   "released": 1778,
+   "match": 1753,
+   "older": 0,
+   "newer": 0,
+   "absent": 25,
+   "unparsed": 0,
+   "extra": 2,
+   "match_pct": 98.59
+  },
+  {
+   "source": "snapshot:2025-11-19",
+   "ref": "2025-11-19",
+   "arch": "arm64",
+   "released": 1778,
+   "match": 1742,
+   "older": 7,
+   "newer": 0,
+   "absent": 29,
+   "unparsed": 0,
+   "extra": 2,
+   "match_pct": 97.98
+  },
+  {
+   "source": "snapshot:2026-01-28",
+   "ref": "2026-01-28",
+   "arch": "amd64",
+   "released": 1847,
+   "match": 1821,
+   "older": 0,
+   "newer": 0,
+   "absent": 26,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 98.59
+  },
+  {
+   "source": "snapshot:2026-01-28",
+   "ref": "2026-01-28",
+   "arch": "arm64",
+   "released": 1847,
+   "match": 1808,
+   "older": 8,
+   "newer": 0,
+   "absent": 31,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 97.89
+  },
+  {
+   "source": "snapshot:2026-04-13",
+   "ref": "2026-04-13",
+   "arch": "amd64",
+   "released": 2003,
+   "match": 1970,
+   "older": 0,
+   "newer": 0,
+   "absent": 33,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 98.35
+  },
+  {
+   "source": "snapshot:2026-04-13",
+   "ref": "2026-04-13",
+   "arch": "arm64",
+   "released": 2003,
+   "match": 1966,
+   "older": 0,
+   "newer": 0,
+   "absent": 37,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 98.15
+  },
+  {
+   "source": "snapshot:2026-06-18",
+   "ref": "2026-06-18",
+   "arch": "amd64",
+   "released": 2152,
+   "match": 2067,
+   "older": 0,
+   "newer": 0,
+   "absent": 85,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 96.05
+  },
+  {
+   "source": "snapshot:2026-06-18",
+   "ref": "2026-06-18",
+   "arch": "arm64",
+   "released": 2152,
+   "match": 2062,
+   "older": 0,
+   "newer": 0,
+   "absent": 90,
+   "unparsed": 0,
+   "extra": 0,
+   "match_pct": 95.82
+  },
+  {
+   "source": "snapshot:2026-09-11",
+   "ref": "2026-09-11",
+   "arch": "amd64",
+   "released": 2281,
+   "match": 2244,
+   "older": 0,
+   "newer": 0,
+   "absent": 37,
+   "unparsed": 0,
+   "extra": 2,
+   "match_pct": 98.38
+  },
+  {
+   "source": "snapshot:2026-09-11",
+   "ref": "2026-09-11",
+   "arch": "arm64",
+   "released": 2281,
+   "match": 2241,
+   "older": 0,
+   "newer": 0,
+   "absent": 40,
+   "unparsed": 0,
+   "extra": 2,
+   "match_pct": 98.25
+  },
+  {
+   "source": "snapshot:2026-10-05",
+   "ref": "2026-10-05",
+   "arch": "amd64",
+   "released": 2469,
+   "match": 2434,
+   "older": 0,
+   "newer": 0,
+   "absent": 35,
+   "unparsed": 0,
+   "extra": 2,
+   "match_pct": 98.58
+  },
+  {
+   "source": "snapshot:2026-10-05",
+   "ref": "2026-10-05",
+   "arch": "arm64",
+   "released": 2469,
+   "match": 2431,
+   "older": 0,
+   "newer": 0,
+   "absent": 38,
+   "unparsed": 0,
+   "extra": 2,
+   "match_pct": 98.46
+  },
+  {
+   "source": "snapshot:2026-11-16",
+   "ref": "2026-11-16",
+   "arch": "amd64",
+   "released": 2485,
+   "match": 2464,
+   "older": 0,
+   "newer": 0,
+   "absent": 21,
+   "unparsed": 0,
+   "extra": 13,
+   "match_pct": 99.15
+  },
+  {
+   "source": "snapshot:2026-11-16",
+   "ref": "2026-11-16",
+   "arch": "arm64",
+   "released": 2485,
+   "match": 2461,
+   "older": 0,
+   "newer": 0,
+   "absent": 24,
+   "unparsed": 0,
+   "extra": 13,
+   "match_pct": 99.03
+  },
+  {
+   "source": "main",
+   "ref": "2026-11-16",
+   "arch": "amd64",
+   "released": 2485,
+   "match": 2464,
+   "older": 0,
+   "newer": 0,
+   "absent": 21,
+   "unparsed": 0,
+   "extra": 13,
+   "match_pct": 99.15
+  },
+  {
+   "source": "main",
+   "ref": "2026-11-16",
+   "arch": "arm64",
+   "released": 2485,
+   "match": 2461,
+   "older": 0,
+   "newer": 0,
+   "absent": 24,
+   "unparsed": 0,
+   "extra": 13,
+   "match_pct": 99.03
+  },
+  {
+   "source": "main",
+   "ref": "HEAD",
+   "arch": "amd64",
+   "released": 2547,
+   "match": 1986,
+   "older": 478,
+   "newer": 0,
+   "absent": 83,
+   "unparsed": 0,
+   "extra": 13,
+   "match_pct": 77.97
+  },
+  {
+   "source": "main",
+   "ref": "HEAD",
+   "arch": "arm64",
+   "released": 2547,
+   "match": 1983,
+   "older": 478,
+   "newer": 0,
+   "absent": 86,
+   "unparsed": 0,
+   "extra": 13,
+   "match_pct": 77.86
+  },
+  {
+   "source": "testing",
+   "ref": "HEAD",
+   "arch": "amd64",
+   "released": 2547,
+   "match": 2526,
+   "older": 0,
+   "newer": 0,
+   "absent": 21,
+   "unparsed": 0,
+   "extra": 2,
+   "match_pct": 99.18
+  },
+  {
+   "source": "testing",
+   "ref": "HEAD",
+   "arch": "arm64",
+   "released": 2547,
+   "match": 2523,
+   "older": 0,
+   "newer": 0,
+   "absent": 24,
+   "unparsed": 0,
+   "extra": 2,
+   "match_pct": 99.06
+  }
+ ],
+ "snapshot_vs_tag": {
+  "match_pct_min": 93.58,
+  "match_pct_max": 99.15,
+  "snapshots_with_older_or_newer": [
+   "2024-07-05",
+   "2025-04-30",
+   "2025-11-19",
+   "2026-01-28"
+  ],
+  "snapshots_with_extra": [
+   "2024-07-23",
+   "2024-08-26",
+   "2024-09-19",
+   "2024-10-18",
+   "2024-11-21",
+   "2025-05-23",
+   "2025-08-20",
+   "2025-11-19",
+   "2026-09-11",
+   "2026-10-05",
+   "2026-11-16"
+  ],
+  "absent_min": 21,
+  "absent_max": 90
+ },
+ "coverage": {
+  "tags": 27,
+  "snapshots": 20,
+  "both": [
+   "2024-05-23",
+   "2024-06-18",
+   "2024-07-05",
+   "2024-07-23",
+   "2024-08-26",
+   "2024-09-19",
+   "2024-10-18",
+   "2024-11-21",
+   "2024-12-23",
+   "2025-01-20",
+   "2025-04-30",
+   "2025-05-23",
+   "2025-08-20",
+   "2025-11-19",
+   "2026-01-28",
+   "2026-04-13",
+   "2026-06-18",
+   "2026-09-11",
+   "2026-10-05",
+   "2026-11-16"
+  ],
+  "tag_only": [
+   "2024-08-09",
+   "2025-02-10",
+   "2025-03-10",
+   "2025-04-07",
+   "2025-06-29",
+   "2025-09-19",
+   "2025-10-14"
+  ],
+  "snapshot_only": []
+ },
+ "main_vs_last_snapshot": {
+  "snapshot": "2026-11-16",
+  "amd64": {
+   "main": 2477,
+   "snapshot": 2477,
+   "only_main": 0,
+   "only_snapshot": 0
+  },
+  "arm64": {
+   "main": 2474,
+   "snapshot": 2474,
+   "only_main": 0,
+   "only_snapshot": 0
+  }
+ },
+ "version_files": {
+  "triples": 54763,
+  "with_several_files": 0,
+  "examples": []
+ },
+ "source_builds": {
+  "triples": 21172,
+  "single_build": 11482,
+  "several_builds": 9690,
+  "max_builds": 21,
+  "max_examples": [
+   [
+    "ros-jazzy-desktop-full",
+    "0.11.0-1"
+   ],
+   [
+    "ros-jazzy-dynamixel-hardware",
+    "0.5.0-1"
+   ],
+   [
+    "ros-jazzy-robotiq-controllers",
+    "0.0.1-3"
+   ],
+   [
+    "ros-jazzy-simulation",
+    "0.11.0-1"
+   ]
+  ],
+  "distribution": {
+   "1": 11482,
+   "2": 3876,
+   "3": 1218,
+   "4": 1511,
+   "5": 818,
+   "6": 529,
+   "7": 302,
+   "8": 303,
+   "9": 252,
+   "10": 156,
+   "11": 153,
+   "12": 74,
+   "13": 90,
+   "14": 178,
+   "15": 31,
+   "16": 63,
+   "17": 60,
+   "18": 21,
+   "19": 11,
+   "20": 36,
+   "21": 8
+  }
+ },
+ "rebuilds": [
+  {
+   "from": "2024-05-23",
+   "to": "2024-06-18",
+   "arch": "amd64",
+   "same_source": 971,
+   "rebuilt": 187,
+   "rebuilt_pct": 19.3
+  },
+  {
+   "from": "2024-05-23",
+   "to": "2024-06-18",
+   "arch": "arm64",
+   "same_source": 968,
+   "rebuilt": 184,
+   "rebuilt_pct": 19.0
+  },
+  {
+   "from": "2024-06-18",
+   "to": "2024-07-05",
+   "arch": "amd64",
+   "same_source": 836,
+   "rebuilt": 835,
+   "rebuilt_pct": 99.9
+  },
+  {
+   "from": "2024-06-18",
+   "to": "2024-07-05",
+   "arch": "arm64",
+   "same_source": 833,
+   "rebuilt": 832,
+   "rebuilt_pct": 99.9
+  },
+  {
+   "from": "2024-07-05",
+   "to": "2024-07-23",
+   "arch": "amd64",
+   "same_source": 1089,
+   "rebuilt": 570,
+   "rebuilt_pct": 52.3
+  },
+  {
+   "from": "2024-07-05",
+   "to": "2024-07-23",
+   "arch": "arm64",
+   "same_source": 1086,
+   "rebuilt": 567,
+   "rebuilt_pct": 52.2
+  },
+  {
+   "from": "2024-07-23",
+   "to": "2024-08-26",
+   "arch": "amd64",
+   "same_source": 1062,
+   "rebuilt": 254,
+   "rebuilt_pct": 23.9
+  },
+  {
+   "from": "2024-07-23",
+   "to": "2024-08-26",
+   "arch": "arm64",
+   "same_source": 1062,
+   "rebuilt": 254,
+   "rebuilt_pct": 23.9
+  },
+  {
+   "from": "2024-08-26",
+   "to": "2024-09-19",
+   "arch": "amd64",
+   "same_source": 1008,
+   "rebuilt": 723,
+   "rebuilt_pct": 71.7
+  },
+  {
+   "from": "2024-08-26",
+   "to": "2024-09-19",
+   "arch": "arm64",
+   "same_source": 1008,
+   "rebuilt": 723,
+   "rebuilt_pct": 71.7
+  },
+  {
+   "from": "2024-09-19",
+   "to": "2024-10-18",
+   "arch": "amd64",
+   "same_source": 1116,
+   "rebuilt": 94,
+   "rebuilt_pct": 8.4
+  },
+  {
+   "from": "2024-09-19",
+   "to": "2024-10-18",
+   "arch": "arm64",
+   "same_source": 1115,
+   "rebuilt": 94,
+   "rebuilt_pct": 8.4
+  },
+  {
+   "from": "2024-10-18",
+   "to": "2024-11-21",
+   "arch": "amd64",
+   "same_source": 1164,
+   "rebuilt": 611,
+   "rebuilt_pct": 52.5
+  },
+  {
+   "from": "2024-10-18",
+   "to": "2024-11-21",
+   "arch": "arm64",
+   "same_source": 1160,
+   "rebuilt": 607,
+   "rebuilt_pct": 52.3
+  },
+  {
+   "from": "2024-11-21",
+   "to": "2024-12-23",
+   "arch": "amd64",
+   "same_source": 937,
+   "rebuilt": 936,
+   "rebuilt_pct": 99.9
+  },
+  {
+   "from": "2024-11-21",
+   "to": "2024-12-23",
+   "arch": "arm64",
+   "same_source": 937,
+   "rebuilt": 936,
+   "rebuilt_pct": 99.9
+  },
+  {
+   "from": "2024-12-23",
+   "to": "2025-01-20",
+   "arch": "amd64",
+   "same_source": 1312,
+   "rebuilt": 321,
+   "rebuilt_pct": 24.5
+  },
+  {
+   "from": "2024-12-23",
+   "to": "2025-01-20",
+   "arch": "arm64",
+   "same_source": 1308,
+   "rebuilt": 317,
+   "rebuilt_pct": 24.2
+  },
+  {
+   "from": "2025-01-20",
+   "to": "2025-04-30",
+   "arch": "amd64",
+   "same_source": 835,
+   "rebuilt": 835,
+   "rebuilt_pct": 100.0
+  },
+  {
+   "from": "2025-01-20",
+   "to": "2025-04-30",
+   "arch": "arm64",
+   "same_source": 835,
+   "rebuilt": 835,
+   "rebuilt_pct": 100.0
+  },
+  {
+   "from": "2025-04-30",
+   "to": "2025-05-23",
+   "arch": "amd64",
+   "same_source": 1316,
+   "rebuilt": 378,
+   "rebuilt_pct": 28.7
+  },
+  {
+   "from": "2025-04-30",
+   "to": "2025-05-23",
+   "arch": "arm64",
+   "same_source": 1305,
+   "rebuilt": 728,
+   "rebuilt_pct": 55.8
+  },
+  {
+   "from": "2025-05-23",
+   "to": "2025-08-20",
+   "arch": "amd64",
+   "same_source": 895,
+   "rebuilt": 672,
+   "rebuilt_pct": 75.1
+  },
+  {
+   "from": "2025-05-23",
+   "to": "2025-08-20",
+   "arch": "arm64",
+   "same_source": 895,
+   "rebuilt": 672,
+   "rebuilt_pct": 75.1
+  },
+  {
+   "from": "2025-08-20",
+   "to": "2025-11-19",
+   "arch": "amd64",
+   "same_source": 1092,
+   "rebuilt": 812,
+   "rebuilt_pct": 74.4
+  },
+  {
+   "from": "2025-08-20",
+   "to": "2025-11-19",
+   "arch": "arm64",
+   "same_source": 1092,
+   "rebuilt": 812,
+   "rebuilt_pct": 74.4
+  },
+  {
+   "from": "2025-11-19",
+   "to": "2026-01-28",
+   "arch": "amd64",
+   "same_source": 1236,
+   "rebuilt": 1236,
+   "rebuilt_pct": 100.0
+  },
+  {
+   "from": "2025-11-19",
+   "to": "2026-01-28",
+   "arch": "arm64",
+   "same_source": 1244,
+   "rebuilt": 1244,
+   "rebuilt_pct": 100.0
+  },
+  {
+   "from": "2026-01-28",
+   "to": "2026-04-13",
+   "arch": "amd64",
+   "same_source": 1280,
+   "rebuilt": 1279,
+   "rebuilt_pct": 99.9
+  },
+  {
+   "from": "2026-01-28",
+   "to": "2026-04-13",
+   "arch": "arm64",
+   "same_source": 1273,
+   "rebuilt": 1272,
+   "rebuilt_pct": 99.9
+  },
+  {
+   "from": "2026-04-13",
+   "to": "2026-06-18",
+   "arch": "amd64",
+   "same_source": 1362,
+   "rebuilt": 1117,
+   "rebuilt_pct": 82.0
+  },
+  {
+   "from": "2026-04-13",
+   "to": "2026-06-18",
+   "arch": "arm64",
+   "same_source": 1362,
+   "rebuilt": 1117,
+   "rebuilt_pct": 82.0
+  },
+  {
+   "from": "2026-06-18",
+   "to": "2026-09-11",
+   "arch": "amd64",
+   "same_source": 1368,
+   "rebuilt": 1053,
+   "rebuilt_pct": 77.0
+  },
+  {
+   "from": "2026-06-18",
+   "to": "2026-09-11",
+   "arch": "arm64",
+   "same_source": 1367,
+   "rebuilt": 1052,
+   "rebuilt_pct": 77.0
+  },
+  {
+   "from": "2026-09-11",
+   "to": "2026-10-05",
+   "arch": "amd64",
+   "same_source": 1934,
+   "rebuilt": 1586,
+   "rebuilt_pct": 82.0
+  },
+  {
+   "from": "2026-09-11",
+   "to": "2026-10-05",
+   "arch": "arm64",
+   "same_source": 1931,
+   "rebuilt": 1586,
+   "rebuilt_pct": 82.1
+  },
+  {
+   "from": "2026-10-05",
+   "to": "2026-11-16",
+   "arch": "amd64",
+   "same_source": 1709,
+   "rebuilt": 1486,
+   "rebuilt_pct": 87.0
+  },
+  {
+   "from": "2026-10-05",
+   "to": "2026-11-16",
+   "arch": "arm64",
+   "same_source": 1706,
+   "rebuilt": 1606,
+   "rebuilt_pct": 94.1
+  }
+ ],
+ "arch_divergence": {
+  "2024-05-23": 0,
+  "2024-06-18": 0,
+  "2024-07-05": 0,
+  "2024-07-23": 0,
+  "2024-08-26": 0,
+  "2024-09-19": 0,
+  "2024-10-18": 0,
+  "2024-11-21": 0,
+  "2024-12-23": 0,
+  "2025-01-20": 0,
+  "2025-04-30": 15,
+  "2025-05-23": 0,
+  "2025-08-20": 0,
+  "2025-11-19": 7,
+  "2026-01-28": 8,
+  "2026-04-13": 0,
+  "2026-06-18": 0,
+  "2026-09-11": 0,
+  "2026-10-05": 0,
+  "2026-11-16": 0
+ },
+ "release_tags": {
+  "pairs": 11886,
+  "status": {
+   "ok": 11794,
+   "no_debian_tag": 70,
+   "no_release_tag": 22
+  },
+  "missing_with_binaries": 19,
+  "missing_with_binaries_repos": [
+   "mola"
+  ]
+ }
+}
