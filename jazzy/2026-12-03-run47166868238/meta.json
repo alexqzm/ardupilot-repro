@@ -1,0 +1,1938 @@
+{
+ "tool": "rosrepro 0.0.1",
+ "started": "2026-12-03T17:50:11Z",
+ "distro": "jazzy",
+ "codename": "noble",
+ "arches": [
+  "amd64",
+  "arm64"
+ ],
+ "github": {
+  "GITHUB_REPOSITORY": "alexqzm/ardupilot-repro",
+  "GITHUB_SHA": "5f6b5631c692dbaa80aaf4f047a9581e29742015",
+  "GITHUB_RUN_ID": "47166868238",
+  "GITHUB_RUN_ATTEMPT": "1",
+  "RUNNER_OS": "Linux",
+  "RUNNER_ARCH": "X64"
+ },
+ "rosdistro": {
+  "url": "https://github.com/ros/rosdistro",
+  "head": "4158d040456914e5b41170dd48b949a68a91a722",
+  "head_date": "2026-12-03T08:07:32-08:00",
+  "tags": [
+   {
+    "tag": "jazzy/2024-05-23",
+    "object": "fc10b119d25935347a1edfc844a6bed4b7a8d69b",
+    "type": "commit",
+    "commit": "fc10b119d25935347a1edfc844a6bed4b7a8d69b",
+    "commit_date": "2024-05-23T15:43:04+02:00"
+   },
+   {
+    "tag": "jazzy/2024-06-18",
+    "object": "1b1e7993a48dbc3e06758ed3212593c438936e87",
+    "type": "commit",
+    "commit": "1b1e7993a48dbc3e06758ed3212593c438936e87",
+    "commit_date": "2024-06-17T14:40:21-04:00"
+   },
+   {
+    "tag": "jazzy/2024-07-05",
+    "object": "b135fc6522778e7c1d030bebed35d902a89c62ca",
+    "type": "commit",
+    "commit": "b135fc6522778e7c1d030bebed35d902a89c62ca",
+    "commit_date": "2024-07-05T15:22:53+02:00"
+   },
+   {
+    "tag": "jazzy/2024-07-23",
+    "object": "9ff35a88017c940c88d680d89842c006b9e3f495",
+    "type": "commit",
+    "commit": "9ff35a88017c940c88d680d89842c006b9e3f495",
+    "commit_date": "2024-07-22T17:34:23-07:00"
+   },
+   {
+    "tag": "jazzy/2024-08-09",
+    "object": "97e2f1b6bca70ce51c7bac91629522168b10d5a0",
+    "type": "commit",
+    "commit": "97e2f1b6bca70ce51c7bac91629522168b10d5a0",
+    "commit_date": "2024-08-08T17:52:45+08:00"
+   },
+   {
+    "tag": "jazzy/2024-08-26",
+    "object": "bab0a532400c16d89606a8c7fb450f26e6028745",
+    "type": "commit",
+    "commit": "bab0a532400c16d89606a8c7fb450f26e6028745",
+    "commit_date": "2024-08-25T09:57:51-07:00"
+   },
+   {
+    "tag": "jazzy/2024-09-19",
+    "object": "34b5bbb38b6cd747e14d29ea13d456063cf9b1bf",
+    "type": "commit",
+    "commit": "34b5bbb38b6cd747e14d29ea13d456063cf9b1bf",
+    "commit_date": "2024-09-23T09:49:42-07:00"
+   },
+   {
+    "tag": "jazzy/2024-10-18",
+    "object": "dab07387efac7e6409dfcb8a9c59e59405468f92",
+    "type": "commit",
+    "commit": "dab07387efac7e6409dfcb8a9c59e59405468f92",
+    "commit_date": "2024-10-17T16:17:19-07:00"
+   },
+   {
+    "tag": "jazzy/2024-11-21",
+    "object": "ffa9b38dbb20d7a89bc3d99254daf91b9d0083d0",
+    "type": "commit",
+    "commit": "ffa9b38dbb20d7a89bc3d99254daf91b9d0083d0",
+    "commit_date": "2024-11-21T13:41:56-06:00"
+   },
+   {
+    "tag": "jazzy/2024-12-23",
+    "object": "c948c6879a4677182f39d102a81bd05cc598d3d2",
+    "type": "commit",
+    "commit": "c948c6879a4677182f39d102a81bd05cc598d3d2",
+    "commit_date": "2024-12-30T08:31:44-06:00"
+   },
+   {
+    "tag": "jazzy/2025-01-20",
+    "object": "0d9a6f9eea5073fc27bdaf0f5e242b9d0c1b8d4a",
+    "type": "commit",
+    "commit": "0d9a6f9eea5073fc27bdaf0f5e242b9d0c1b8d4a",
+    "commit_date": "2025-01-17T11:00:31-08:00"
+   },
+   {
+    "tag": "jazzy/2025-02-10",
+    "object": "4192c8177acaafccf8d7040b066085db79dc11bc",
+    "type": "commit",
+    "commit": "4192c8177acaafccf8d7040b066085db79dc11bc",
+    "commit_date": "2025-02-10T08:28:07+08:00"
+   },
+   {
+    "tag": "jazzy/2025-03-10",
+    "object": "bff28f4f9aea715b6c158e751aa31897c3db8212",
+    "type": "commit",
+    "commit": "bff28f4f9aea715b6c158e751aa31897c3db8212",
+    "commit_date": "2025-03-07T22:31:18+01:00"
+   },
+   {
+    "tag": "jazzy/2025-04-07",
+    "object": "6cc35b114bd37808066620e6da27506fa314563d",
+    "type": "commit",
+    "commit": "6cc35b114bd37808066620e6da27506fa314563d",
+    "commit_date": "2025-04-07T18:46:00-07:00"
+   },
+   {
+    "tag": "jazzy/2025-04-30",
+    "object": "cb57fd9b03ff433bb65614b7f58c544ac90240b8",
+    "type": "commit",
+    "commit": "cb57fd9b03ff433bb65614b7f58c544ac90240b8",
+    "commit_date": "2025-04-29T16:55:18-07:00"
+   },
+   {
+    "tag": "jazzy/2025-05-23",
+    "object": "40e9a19365064a7791d77cd5f1aaf6aba6104684",
+    "type": "commit",
+    "commit": "40e9a19365064a7791d77cd5f1aaf6aba6104684",
+    "commit_date": "2025-05-23T14:46:51+08:00"
+   },
+   {
+    "tag": "jazzy/2025-06-29",
+    "object": "9a75797c0cc1e4d1a57621f0e21a8505a7ae3b0e",
+    "type": "commit",
+    "commit": "9a75797c0cc1e4d1a57621f0e21a8505a7ae3b0e",
+    "commit_date": "2025-06-29T19:51:27+08:00"
+   },
+   {
+    "tag": "jazzy/2025-08-20",
+    "object": "76411b71a540fca944856506d9595e506d6c32a7",
+    "type": "commit",
+    "commit": "76411b71a540fca944856506d9595e506d6c32a7",
+    "commit_date": "2025-08-19T08:01:35-05:00"
+   },
+   {
+    "tag": "jazzy/2025-09-19",
+    "object": "4ab73d90f9defb594d95e7d8c11a3ae6694d6538",
+    "type": "commit",
+    "commit": "4ab73d90f9defb594d95e7d8c11a3ae6694d6538",
+    "commit_date": "2025-09-16T11:50:29-07:00"
+   },
+   {
+    "tag": "jazzy/2025-10-14",
+    "object": "78119b5887b14ddd796d2fba455389916c04db5f",
+    "type": "commit",
+    "commit": "78119b5887b14ddd796d2fba455389916c04db5f",
+    "commit_date": "2025-10-14T05:25:57+08:00"
+   },
+   {
+    "tag": "jazzy/2025-11-19",
+    "object": "2da5d8a2161f2f5ba7c9435c7459d269257a1772",
+    "type": "commit",
+    "commit": "2da5d8a2161f2f5ba7c9435c7459d269257a1772",
+    "commit_date": "2025-11-19T11:41:14+01:00"
+   },
+   {
+    "tag": "jazzy/2026-01-28",
+    "object": "4b893978e06534d6897950334305fa99b74b29c0",
+    "type": "commit",
+    "commit": "4b893978e06534d6897950334305fa99b74b29c0",
+    "commit_date": "2026-01-27T09:57:27-08:00"
+   },
+   {
+    "tag": "jazzy/2026-04-13",
+    "object": "d124a7698aafdf19e1920436b4ec2d3b76e3fec2",
+    "type": "commit",
+    "commit": "d124a7698aafdf19e1920436b4ec2d3b76e3fec2",
+    "commit_date": "2026-04-13T18:32:53+02:00"
+   },
+   {
+    "tag": "jazzy/2026-06-18",
+    "object": "9f76014b84955f757306270d6860fa3bc1c30b57",
+    "type": "commit",
+    "commit": "9f76014b84955f757306270d6860fa3bc1c30b57",
+    "commit_date": "2026-06-18T09:09:35+02:00"
+   },
+   {
+    "tag": "jazzy/2026-09-11",
+    "object": "97730114d0f57525397050f93f67785df41b8fe1",
+    "type": "commit",
+    "commit": "97730114d0f57525397050f93f67785df41b8fe1",
+    "commit_date": "2026-09-11T09:26:39+08:00"
+   },
+   {
+    "tag": "jazzy/2026-10-05",
+    "object": "104a74bbe6f9c8145d47dc81a582516ec2316621",
+    "type": "commit",
+    "commit": "104a74bbe6f9c8145d47dc81a582516ec2316621",
+    "commit_date": "2026-10-06T11:21:19+08:00"
+   },
+   {
+    "tag": "jazzy/2026-11-16",
+    "object": "386bdf62a5c50ffb593ba019483d029bf1305f87",
+    "type": "commit",
+    "commit": "386bdf62a5c50ffb593ba019483d029bf1305f87",
+    "commit_date": "2026-11-16T10:35:54+01:00"
+   }
+  ],
+  "files": {
+   "HEAD": {
+    "commit": "4158d040456914e5b41170dd48b949a68a91a722",
+    "path": "rosdistro/jazzy/HEAD.yaml.gz",
+    "sha256": "e87e7bb36620292b27b42ad923bf9fa34dffcc6a5ebbbb5d893e0050e08b79fb",
+    "size": 418867
+   },
+   "2024-05-23": {
+    "commit": "fc10b119d25935347a1edfc844a6bed4b7a8d69b",
+    "path": "rosdistro/jazzy/2024-05-23.yaml.gz",
+    "sha256": "0aed58d9d8d09022ecb32dcc370e09622f2b121ac2c1e96cdbefe708b465c757",
+    "size": 228779
+   },
+   "2024-06-18": {
+    "commit": "1b1e7993a48dbc3e06758ed3212593c438936e87",
+    "path": "rosdistro/jazzy/2024-06-18.yaml.gz",
+    "sha256": "8632e573d5afbe0fef603047793ee5064ffcd16364827d11ea9d7f4e5478da83",
+    "size": 234819
+   },
+   "2024-07-05": {
+    "commit": "b135fc6522778e7c1d030bebed35d902a89c62ca",
+    "path": "rosdistro/jazzy/2024-07-05.yaml.gz",
+    "sha256": "b1b596e6be82a7f6733adb06168b630dfcdd9f46923fe947c697f5ca01623149",
+    "size": 239043
+   },
+   "2024-07-23": {
+    "commit": "9ff35a88017c940c88d680d89842c006b9e3f495",
+    "path": "rosdistro/jazzy/2024-07-23.yaml.gz",
+    "sha256": "bc45c3f3a94ca58d2df74fb40fc87af961d75b101806aa5612f10c44b6eb6f04",
+    "size": 243196
+   },
+   "2024-08-09": {
+    "commit": "97e2f1b6bca70ce51c7bac91629522168b10d5a0",
+    "path": "rosdistro/jazzy/2024-08-09.yaml.gz",
+    "sha256": "44fc46d5a0c3a11e1e9081d86d4c0efe3fa06a3b4e05147c4ca2eab1ccca9eee",
+    "size": 247388
+   },
+   "2024-08-26": {
+    "commit": "bab0a532400c16d89606a8c7fb450f26e6028745",
+    "path": "rosdistro/jazzy/2024-08-26.yaml.gz",
+    "sha256": "7de589d261786b0e3a18e735da1598a9173b7efcc955a020b6ad7de513a363c4",
+    "size": 249217
+   },
+   "2024-09-19": {
+    "commit": "34b5bbb38b6cd747e14d29ea13d456063cf9b1bf",
+    "path": "rosdistro/jazzy/2024-09-19.yaml.gz",
+    "sha256": "70cd24274db1c01008b8ac3e0267f9438efe5233bf1205555195559005391ded",
+    "size": 254584
+   },
+   "2024-10-18": {
+    "commit": "dab07387efac7e6409dfcb8a9c59e59405468f92",
+    "path": "rosdistro/jazzy/2024-10-18.yaml.gz",
+    "sha256": "1ceedf866019b59aa8ee5d15804531298aea3aa840b9f6ce2cd53b4c85cba58e",
+    "size": 261274
+   },
+   "2024-11-21": {
+    "commit": "ffa9b38dbb20d7a89bc3d99254daf91b9d0083d0",
+    "path": "rosdistro/jazzy/2024-11-21.yaml.gz",
+    "sha256": "77aaf7495887c306951c764561f7b5ee293013c6203b933f98cd515563248f05",
+    "size": 266011
+   },
+   "2024-12-23": {
+    "commit": "c948c6879a4677182f39d102a81bd05cc598d3d2",
+    "path": "rosdistro/jazzy/2024-12-23.yaml.gz",
+    "sha256": "8b6b3c54c8f796603a956bb952a5462e09bd0d040d0d0783fa20a5e104e7d26b",
+    "size": 275287
+   },
+   "2025-01-20": {
+    "commit": "0d9a6f9eea5073fc27bdaf0f5e242b9d0c1b8d4a",
+    "path": "rosdistro/jazzy/2025-01-20.yaml.gz",
+    "sha256": "b60abd07a4843d33510c44c4be07fcd6f2f304d4383df5bcb80e51f7faec7fbb",
+    "size": 280978
+   },
+   "2025-02-10": {
+    "commit": "4192c8177acaafccf8d7040b066085db79dc11bc",
+    "path": "rosdistro/jazzy/2025-02-10.yaml.gz",
+    "sha256": "1533aeea3ce8a730aa4528defc7d351e7f324fec6cd58e0bc58d1374cda979fe",
+    "size": 283879
+   },
+   "2025-03-10": {
+    "commit": "bff28f4f9aea715b6c158e751aa31897c3db8212",
+    "path": "rosdistro/jazzy/2025-03-10.yaml.gz",
+    "sha256": "3f058cf1cc5769713f04f039ce432157fca3991a1c3cfd0e57c2349ab1c7f5da",
+    "size": 287834
+   },
+   "2025-04-07": {
+    "commit": "6cc35b114bd37808066620e6da27506fa314563d",
+    "path": "rosdistro/jazzy/2025-04-07.yaml.gz",
+    "sha256": "d69eadd48b0dcd305404c8017753d4c3b7229ecf1494e4af1dc9361ff0a31efa",
+    "size": 293731
+   },
+   "2025-04-30": {
+    "commit": "cb57fd9b03ff433bb65614b7f58c544ac90240b8",
+    "path": "rosdistro/jazzy/2025-04-30.yaml.gz",
+    "sha256": "8a490fbe1fb09547687c6f8f76a651f14a40b2501d137fd4cfb0066bd2e7f270",
+    "size": 298314
+   },
+   "2025-05-23": {
+    "commit": "40e9a19365064a7791d77cd5f1aaf6aba6104684",
+    "path": "rosdistro/jazzy/2025-05-23.yaml.gz",
+    "sha256": "abfd6e295c602b6fc5c72459f1b1d2104c9440d17b4d1c5b5289cc788a50ecd7",
+    "size": 303637
+   },
+   "2025-06-29": {
+    "commit": "9a75797c0cc1e4d1a57621f0e21a8505a7ae3b0e",
+    "path": "rosdistro/jazzy/2025-06-29.yaml.gz",
+    "sha256": "d431cd3302eb609a2e2a8a70151ae75045950587b43e99c7b2bce99892beac7a",
+    "size": 310701
+   },
+   "2025-08-20": {
+    "commit": "76411b71a540fca944856506d9595e506d6c32a7",
+    "path": "rosdistro/jazzy/2025-08-20.yaml.gz",
+    "sha256": "8cc9173e1ed7931ad8c715d227a15cef1691f23d265a2d5d7f72758282823bce",
+    "size": 315407
+   },
+   "2025-09-19": {
+    "commit": "4ab73d90f9defb594d95e7d8c11a3ae6694d6538",
+    "path": "rosdistro/jazzy/2025-09-19.yaml.gz",
+    "sha256": "a169d4151a2a43567345086e69d32bc9ce7d1721cddda7009d86d8597b942113",
+    "size": 319020
+   },
+   "2025-10-14": {
+    "commit": "78119b5887b14ddd796d2fba455389916c04db5f",
+    "path": "rosdistro/jazzy/2025-10-14.yaml.gz",
+    "sha256": "a684bad75dc5eacba47d98bb64140a0a3eac2021e9b79090d967d27ae163df5f",
+    "size": 323290
+   },
+   "2025-11-19": {
+    "commit": "2da5d8a2161f2f5ba7c9435c7459d269257a1772",
+    "path": "rosdistro/jazzy/2025-11-19.yaml.gz",
+    "sha256": "aadabfeb5aa26dc8accfe330e704aa3a2e20be47eaf6e30c5cee18bc2deb47eb",
+    "size": 329663
+   },
+   "2026-01-28": {
+    "commit": "4b893978e06534d6897950334305fa99b74b29c0",
+    "path": "rosdistro/jazzy/2026-01-28.yaml.gz",
+    "sha256": "180d271e714580b535742d7012b45bd1fd0be1afc2327702e0718130b11ddf9b",
+    "size": 341479
+   },
+   "2026-04-13": {
+    "commit": "d124a7698aafdf19e1920436b4ec2d3b76e3fec2",
+    "path": "rosdistro/jazzy/2026-04-13.yaml.gz",
+    "sha256": "eb900f626eaee4399fcddf7491094ee3964ec8da2bbb75ec400559f7d99b2beb",
+    "size": 360939
+   },
+   "2026-06-18": {
+    "commit": "9f76014b84955f757306270d6860fa3bc1c30b57",
+    "path": "rosdistro/jazzy/2026-06-18.yaml.gz",
+    "sha256": "511218802d454260229b9ad7b0dd9eb992184490dfee1db45cb533b307719d76",
+    "size": 372126
+   },
+   "2026-09-11": {
+    "commit": "97730114d0f57525397050f93f67785df41b8fe1",
+    "path": "rosdistro/jazzy/2026-09-11.yaml.gz",
+    "sha256": "974981a9d4921a81ab1944497e51c31e109de3630b162bd96c886986d5c5bdf8",
+    "size": 394829
+   },
+   "2026-10-05": {
+    "commit": "104a74bbe6f9c8145d47dc81a582516ec2316621",
+    "path": "rosdistro/jazzy/2026-10-05.yaml.gz",
+    "sha256": "999c49d81d49a80715cfa1f1f6d45a02cff6d3b3fe9d0a5a73e1d1d50be1b093",
+    "size": 402383
+   },
+   "2026-11-16": {
+    "commit": "386bdf62a5c50ffb593ba019483d029bf1305f87",
+    "path": "rosdistro/jazzy/2026-11-16.yaml.gz",
+    "sha256": "b2b64a68b02ed56163aa89c66b550eed6033d496dbdee6d0e5b9ad51d36e3bee",
+    "size": 408874
+   }
+  }
+ },
+ "keys": {
+  "ros": {
+   "source": "https://github.com/ros/rosdistro/blob/4158d040456914e5b41170dd48b949a68a91a722/ros.key",
+   "keys": [
+    {
+     "fingerprint": "C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654",
+     "expires": "2030-06-01T12:39:34Z",
+     "uids": [
+      "Open Robotics <info@osrfoundation.org>"
+     ]
+    }
+   ]
+  },
+  "snapshots": {
+   "source": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA",
+   "fetch": {
+    "url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA",
+    "final_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA",
+    "status": 200,
+    "last_modified": null,
+    "fetched": "2026-12-03T17:50:19Z",
+    "size": 8752,
+    "sha256": "6d2ff4af9d56b304213de7664551f6986174a68bae76476b7ad21469b27a28c4"
+   },
+   "keys": [
+    {
+     "fingerprint": "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA",
+     "expires": "2027-06-01T16:09:48Z",
+     "uids": [
+      "ROS Spanshot builder <rosbuild@ros.org>",
+      "ROS Snapshot builder <rosbuild@ros.org>"
+     ]
+    }
+   ],
+   "expected_fingerprint": "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA",
+   "fingerprint_ok": true
+  }
+ },
+ "apt": {
+  "main": {
+   "base": "http://packages.ros.org/ros2/ubuntu",
+   "inrelease": {
+    "url": "http://packages.ros.org/ros2/ubuntu/dists/noble/InRelease",
+    "final_url": "http://packages.ros.org/ros2/ubuntu/dists/noble/InRelease",
+    "status": 200,
+    "last_modified": "Mon, 30 Nov 2026 22:40:40 GMT",
+    "fetched": "2026-12-03T17:50:17Z",
+    "size": 4679,
+    "sha256": "9b7e17b1b1374ada73ccf2719096be874daef6b863c3a28f0de5e30248f828d7"
+   },
+   "signature": {
+    "ok": true,
+    "returncode": 0,
+    "validsig": [
+     "C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654"
+    ],
+    "status": [
+     "NEWSIG",
+     "KEY_CONSIDERED C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654 0",
+     "SIG_ID 2VWETCVfWgATV01tm4arUbJptEk 2026-11-30 1796078440",
+     "GOODSIG F42ED6FBAB17C654 Open Robotics <info@osrfoundation.org>",
+     "VALIDSIG C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654 2026-11-30 1796078440 0 4 0 1 8 01 C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654"
+    ],
+    "stderr": [
+     "gpgv: Signature made Mon Nov 30 22:40:40 2026 UTC",
+     "gpgv:                using RSA key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654",
+     "gpgv: Good signature from \"Open Robotics <info@osrfoundation.org>\""
+    ]
+   },
+   "date": "Mon, 30 Nov 2026 22:40:40 UTC",
+   "valid_until": null,
+   "suite": "noble",
+   "codename": "noble",
+   "architectures": "i386 amd64 arm64 armhf",
+   "indexes": {
+    "amd64": {
+     "url": "http://packages.ros.org/ros2/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+     "final_url": "http://packages.ros.org/ros2/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+     "status": 200,
+     "last_modified": "Mon, 30 Nov 2026 22:39:04 GMT",
+     "fetched": "2026-12-03T17:50:17Z",
+     "size": 2154467,
+     "sha256": "0380fa399c34cc95752f040b3a7deb359f22e090102796ec29583fb9f135b173",
+     "expected": {
+      "size": 2154467,
+      "sha256": "0380fa399c34cc95752f040b3a7deb359f22e090102796ec29583fb9f135b173"
+     },
+     "hash_ok": true
+    },
+    "arm64": {
+     "url": "http://packages.ros.org/ros2/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+     "final_url": "http://packages.ros.org/ros2/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+     "status": 200,
+     "last_modified": "Mon, 30 Nov 2026 22:40:19 GMT",
+     "fetched": "2026-12-03T17:50:18Z",
+     "size": 2149521,
+     "sha256": "3bbd5242fe9e8cb71fabbd34b1ebf5cdb8387206697ca646344b79611c26ef16",
+     "expected": {
+      "size": 2149521,
+      "sha256": "3bbd5242fe9e8cb71fabbd34b1ebf5cdb8387206697ca646344b79611c26ef16"
+     },
+     "hash_ok": true
+    }
+   }
+  },
+  "testing": {
+   "base": "http://packages.ros.org/ros2-testing/ubuntu",
+   "inrelease": {
+    "url": "http://packages.ros.org/ros2-testing/ubuntu/dists/noble/InRelease",
+    "final_url": "http://packages.ros.org/ros2-testing/ubuntu/dists/noble/InRelease",
+    "status": 200,
+    "last_modified": "Thu, 03 Dec 2026 09:11:24 GMT",
+    "fetched": "2026-12-03T17:50:18Z",
+    "size": 4679,
+    "sha256": "0af1ce8d336bbe1ac74a2978cead57160f4d43d07fe2d99eef3fed25dba1577e"
+   },
+   "signature": {
+    "ok": true,
+    "returncode": 0,
+    "validsig": [
+     "C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654"
+    ],
+    "status": [
+     "NEWSIG",
+     "KEY_CONSIDERED C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654 0",
+     "SIG_ID jZUeo0gtwRwPNojNdIkfe9G0+fw 2026-12-03 1796289084",
+     "GOODSIG F42ED6FBAB17C654 Open Robotics <info@osrfoundation.org>",
+     "VALIDSIG C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654 2026-12-03 1796289084 0 4 0 1 8 01 C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654"
+    ],
+    "stderr": [
+     "gpgv: Signature made Thu Dec  3 09:11:24 2026 UTC",
+     "gpgv:                using RSA key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654",
+     "gpgv: Good signature from \"Open Robotics <info@osrfoundation.org>\""
+    ]
+   },
+   "date": "Thu, 03 Dec 2026 09:11:24 UTC",
+   "valid_until": null,
+   "suite": "noble",
+   "codename": "noble",
+   "architectures": "i386 amd64 arm64 armhf",
+   "indexes": {
+    "amd64": {
+     "url": "http://packages.ros.org/ros2-testing/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+     "final_url": "http://packages.ros.org/ros2-testing/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+     "status": 200,
+     "last_modified": "Thu, 03 Dec 2026 09:11:24 GMT",
+     "fetched": "2026-12-03T17:50:18Z",
+     "size": 2193109,
+     "sha256": "66f4e6afba596d96b747d4822769bcc30c9131cbaf138517b024a4d660fc5f11",
+     "expected": {
+      "size": 2193109,
+      "sha256": "66f4e6afba596d96b747d4822769bcc30c9131cbaf138517b024a4d660fc5f11"
+     },
+     "hash_ok": true
+    },
+    "arm64": {
+     "url": "http://packages.ros.org/ros2-testing/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+     "final_url": "http://packages.ros.org/ros2-testing/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+     "status": 200,
+     "last_modified": "Thu, 03 Dec 2026 04:03:07 GMT",
+     "fetched": "2026-12-03T17:50:19Z",
+     "size": 2187566,
+     "sha256": "1fbd5bf28ff928304c8112fb1054923e7f9645df06f158b54c5f6a0a4a3b97a6",
+     "expected": {
+      "size": 2187566,
+      "sha256": "1fbd5bf28ff928304c8112fb1054923e7f9645df06f158b54c5f6a0a4a3b97a6"
+     },
+     "hash_ok": true
+    }
+   }
+  }
+ },
+ "snapshots": {
+  "index": {
+   "url": "http://snapshots.ros.org/jazzy/",
+   "final_url": "http://snapshots.ros.org/jazzy/",
+   "status": 200,
+   "last_modified": null,
+   "fetched": "2026-12-03T17:50:19Z",
+   "size": 2467,
+   "sha256": "34b64476070ab3f208e63cc16a34bdfed39105b74d8e9f5143c4ba32f1bdfc65"
+  },
+  "names": [
+   "2024-05-23",
+   "2024-06-18",
+   "2024-07-05",
+   "2024-07-23",
+   "2024-08-26",
+   "2024-09-19",
+   "2024-10-18",
+   "2024-11-21",
+   "2024-12-23",
+   "2025-01-20",
+   "2025-04-30",
+   "2025-05-23",
+   "2025-08-20",
+   "2025-11-19",
+   "2026-01-28",
+   "2026-04-13",
+   "2026-06-18",
+   "2026-09-11",
+   "2026-10-05",
+   "2026-11-16"
+  ],
+  "repos": {
+   "2024-05-23": {
+    "base": "http://snapshots.ros.org/jazzy/2024-05-23/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2024-05-23/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2024-05-23/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Fri, 24 May 2024 17:42:37 GMT",
+     "fetched": "2026-12-03T17:50:19Z",
+     "size": 13774,
+     "sha256": "2792f2fe8d46247742a2a8873e815ce2220e6a3cc5bc11b27a4d52179fdfea0b"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID mAE24MdkpyURVCEbo4Iqy26tzmE 2024-05-24 1716572557",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2024-05-24 1716572557 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Fri May 24 17:42:37 2024 UTC",
+      "gpgv:                using RSA key AD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Fri, 24 May 2024 17:42:37 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-05-23/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-05-23/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 24 May 2024 17:42:37 GMT",
+      "fetched": "2026-12-03T17:50:19Z",
+      "size": 528787,
+      "sha256": "ff1d61d2e1aa9bd107ec1ebbe830e3ac52e5223411b29cbbb65d9bd220c8a5b7",
+      "expected": {
+       "size": 528787,
+       "sha256": "ff1d61d2e1aa9bd107ec1ebbe830e3ac52e5223411b29cbbb65d9bd220c8a5b7"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-05-23/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-05-23/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 24 May 2024 17:42:37 GMT",
+      "fetched": "2026-12-03T17:50:19Z",
+      "size": 526327,
+      "sha256": "0c3b20da223e90e7aa1d1decfbc088950ba0231ade3d2b9020b2427b0d62e63b",
+      "expected": {
+       "size": 526327,
+       "sha256": "0c3b20da223e90e7aa1d1decfbc088950ba0231ade3d2b9020b2427b0d62e63b"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2024-06-18": {
+    "base": "http://snapshots.ros.org/jazzy/2024-06-18/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2024-06-18/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2024-06-18/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Tue, 18 Jun 2024 15:24:53 GMT",
+     "fetched": "2026-12-03T17:50:19Z",
+     "size": 13774,
+     "sha256": "9216339f89654760083107eac2ce293f7ab3d590d4b65945e795c8387388eee0"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID Cv/5wfHYWtTvjNHbFLNQUt9mIKk 2024-06-18 1718724293",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2024-06-18 1718724293 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Tue Jun 18 15:24:53 2024 UTC",
+      "gpgv:                using RSA key AD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Tue, 18 Jun 2024 15:24:53 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-06-18/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-06-18/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Tue, 18 Jun 2024 15:24:53 GMT",
+      "fetched": "2026-12-03T17:50:19Z",
+      "size": 551515,
+      "sha256": "cb5778e23321ed6cda1f4164c5f183f5773413869b767958a2f08e2b77820420",
+      "expected": {
+       "size": 551515,
+       "sha256": "cb5778e23321ed6cda1f4164c5f183f5773413869b767958a2f08e2b77820420"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-06-18/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-06-18/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Tue, 18 Jun 2024 15:24:53 GMT",
+      "fetched": "2026-12-03T17:50:19Z",
+      "size": 549262,
+      "sha256": "1efb801b18c387b3951c951f5cbc5c5776e4dc3a79983b1981559fccf6a63dab",
+      "expected": {
+       "size": 549262,
+       "sha256": "1efb801b18c387b3951c951f5cbc5c5776e4dc3a79983b1981559fccf6a63dab"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2024-07-05": {
+    "base": "http://snapshots.ros.org/jazzy/2024-07-05/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2024-07-05/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2024-07-05/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Mon, 08 Jul 2024 17:53:44 GMT",
+     "fetched": "2026-12-03T17:50:19Z",
+     "size": 13773,
+     "sha256": "a0adb2dd0a57c4aa18bd784827d6eae2219dfd609c3c04ee66a93983d39d91a2"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID 67mAzmfnPfLYR/9gh/H/DtJlKjo 2024-07-08 1720461224",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2024-07-08 1720461224 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Mon Jul  8 17:53:44 2024 UTC",
+      "gpgv:                using RSA key AD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Mon, 8 Jul 2024 17:53:44 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-07-05/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-07-05/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Mon, 08 Jul 2024 17:53:44 GMT",
+      "fetched": "2026-12-03T17:50:19Z",
+      "size": 588653,
+      "sha256": "2d0f1c375f07779d32e582c3098cb590faffe6c9daaf12ca567457168d115f12",
+      "expected": {
+       "size": 588653,
+       "sha256": "2d0f1c375f07779d32e582c3098cb590faffe6c9daaf12ca567457168d115f12"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-07-05/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-07-05/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Mon, 08 Jul 2024 17:53:43 GMT",
+      "fetched": "2026-12-03T17:50:19Z",
+      "size": 586249,
+      "sha256": "a5aebfadd2a67a233c52817c4687c70ff753d4b375b416d9ab575f807ff1cdd2",
+      "expected": {
+       "size": 586249,
+       "sha256": "a5aebfadd2a67a233c52817c4687c70ff753d4b375b416d9ab575f807ff1cdd2"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2024-07-23": {
+    "base": "http://snapshots.ros.org/jazzy/2024-07-23/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2024-07-23/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2024-07-23/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Tue, 23 Jul 2024 15:17:54 GMT",
+     "fetched": "2026-12-03T17:50:19Z",
+     "size": 13774,
+     "sha256": "0499ee9c74fd194eacecd05d42b30431dcff7f07a264a75de32dd32e78c76db7"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID RpVTSFykblraZbovvyE/xlO5Aic 2024-07-23 1721747874",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2024-07-23 1721747874 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Tue Jul 23 15:17:54 2024 UTC",
+      "gpgv:                using RSA key AD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Tue, 23 Jul 2024 15:17:54 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-07-23/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-07-23/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Tue, 23 Jul 2024 15:17:53 GMT",
+      "fetched": "2026-12-03T17:50:19Z",
+      "size": 609060,
+      "sha256": "da8d2d35930a34ff9c0971a1af06cb8e410d5204dc1c625b32cef05206b181a3",
+      "expected": {
+       "size": 609060,
+       "sha256": "da8d2d35930a34ff9c0971a1af06cb8e410d5204dc1c625b32cef05206b181a3"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-07-23/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-07-23/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Tue, 23 Jul 2024 15:17:53 GMT",
+      "fetched": "2026-12-03T17:50:19Z",
+      "size": 606671,
+      "sha256": "5d304a88e8155efeae6f61d8924ff5c5c360f85233b66554e28df4c8d18edd3d",
+      "expected": {
+       "size": 606671,
+       "sha256": "5d304a88e8155efeae6f61d8924ff5c5c360f85233b66554e28df4c8d18edd3d"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2024-08-26": {
+    "base": "http://snapshots.ros.org/jazzy/2024-08-26/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2024-08-26/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2024-08-26/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Fri, 30 Aug 2024 02:05:19 GMT",
+     "fetched": "2026-12-03T17:50:19Z",
+     "size": 13774,
+     "sha256": "cb327d390340ea5a480b513ffbe2971afb17ea42ce698d1040d30643215123cd"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID kZKU55dUBECgpc72rUjeU3u9LPs 2024-08-30 1724983519",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2024-08-30 1724983519 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Fri Aug 30 02:05:19 2024 UTC",
+      "gpgv:                using RSA key AD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Fri, 30 Aug 2024 02:05:18 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-08-26/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-08-26/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 30 Aug 2024 02:05:18 GMT",
+      "fetched": "2026-12-03T17:50:19Z",
+      "size": 642256,
+      "sha256": "93c7c3865c3b6e31b756b9f41d8448163416d87794f94052b6ccf462c9760496",
+      "expected": {
+       "size": 642256,
+       "sha256": "93c7c3865c3b6e31b756b9f41d8448163416d87794f94052b6ccf462c9760496"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-08-26/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-08-26/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 30 Aug 2024 02:05:18 GMT",
+      "fetched": "2026-12-03T17:50:19Z",
+      "size": 642317,
+      "sha256": "5fb0b4396cf630560e6829c388d1f91aa6147dd3348b939d2303b1f1ff57ecc1",
+      "expected": {
+       "size": 642317,
+       "sha256": "5fb0b4396cf630560e6829c388d1f91aa6147dd3348b939d2303b1f1ff57ecc1"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2024-09-19": {
+    "base": "http://snapshots.ros.org/jazzy/2024-09-19/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2024-09-19/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2024-09-19/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Fri, 27 Sep 2024 18:06:19 GMT",
+     "fetched": "2026-12-03T17:50:19Z",
+     "size": 13774,
+     "sha256": "35edf5f238af091425ebc7ca3283b085b2bcb7a0b9614445902642c9622be1de"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID /biwG2lxQMcgFnQ0ktZRI9tnT+4 2024-09-27 1727460379",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2024-09-27 1727460379 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Fri Sep 27 18:06:19 2024 UTC",
+      "gpgv:                using RSA key AD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Fri, 27 Sep 2024 18:06:19 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-09-19/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-09-19/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 27 Sep 2024 18:06:19 GMT",
+      "fetched": "2026-12-03T17:50:19Z",
+      "size": 651139,
+      "sha256": "97f89318c817248a3fe52b8cb3d5809946f7bbeba63d1388ee76216b60f78a9d",
+      "expected": {
+       "size": 651139,
+       "sha256": "97f89318c817248a3fe52b8cb3d5809946f7bbeba63d1388ee76216b60f78a9d"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-09-19/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-09-19/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 27 Sep 2024 18:06:18 GMT",
+      "fetched": "2026-12-03T17:50:19Z",
+      "size": 650222,
+      "sha256": "93cf1ff695238cac8e35b4dbb53dac218e9264528f3a2c1d45b3dca0df9116c0",
+      "expected": {
+       "size": 650222,
+       "sha256": "93cf1ff695238cac8e35b4dbb53dac218e9264528f3a2c1d45b3dca0df9116c0"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2024-10-18": {
+    "base": "http://snapshots.ros.org/jazzy/2024-10-18/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2024-10-18/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2024-10-18/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Wed, 06 Nov 2024 18:12:16 GMT",
+     "fetched": "2026-12-03T17:50:19Z",
+     "size": 13773,
+     "sha256": "e5fe38ab4c430f6031fe17e2f6a7bade2a4feff55af743845db67541a62e01b7"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID WeITjktda9IuYwwXRSUDRDCrE6M 2024-11-06 1730916736",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2024-11-06 1730916736 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Wed Nov  6 18:12:16 2024 UTC",
+      "gpgv:                using RSA key AD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Wed, 6 Nov 2024 18:12:16 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-10-18/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-10-18/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Wed, 06 Nov 2024 18:12:16 GMT",
+      "fetched": "2026-12-03T17:50:19Z",
+      "size": 672250,
+      "sha256": "5d1b9dad3068ff6a996b64f0280953e63f81e10d9823ce60c4582488bf42ba4f",
+      "expected": {
+       "size": 672250,
+       "sha256": "5d1b9dad3068ff6a996b64f0280953e63f81e10d9823ce60c4582488bf42ba4f"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-10-18/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-10-18/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Wed, 06 Nov 2024 18:12:16 GMT",
+      "fetched": "2026-12-03T17:50:19Z",
+      "size": 668717,
+      "sha256": "13d004076ff36b8f2bfaaafcbb13690715e49e08a5b407edfeb5d56edc571e04",
+      "expected": {
+       "size": 668717,
+       "sha256": "13d004076ff36b8f2bfaaafcbb13690715e49e08a5b407edfeb5d56edc571e04"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2024-11-21": {
+    "base": "http://snapshots.ros.org/jazzy/2024-11-21/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2024-11-21/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2024-11-21/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Mon, 09 Dec 2024 19:10:30 GMT",
+     "fetched": "2026-12-03T17:50:19Z",
+     "size": 13773,
+     "sha256": "7a77e47e170eee6231bdf67ba2adf7a35c13d255dfa69d687095aee068fa3348"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID ul4vmWOC++O2saXnqbpPzkRFf2w 2024-12-09 1733771430",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2024-12-09 1733771430 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Mon Dec  9 19:10:30 2024 UTC",
+      "gpgv:                using RSA key AD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Mon, 9 Dec 2024 19:10:30 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-11-21/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-11-21/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Mon, 09 Dec 2024 19:10:29 GMT",
+      "fetched": "2026-12-03T17:50:19Z",
+      "size": 685375,
+      "sha256": "38e040612dd1c967e643570cbff682f93e5d75fb91d6be6d5445824e810b071f",
+      "expected": {
+       "size": 685375,
+       "sha256": "38e040612dd1c967e643570cbff682f93e5d75fb91d6be6d5445824e810b071f"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-11-21/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-11-21/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Mon, 09 Dec 2024 19:10:30 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 682520,
+      "sha256": "1b19ab0885580c8a3c65d1e708eabf4dae00a6ffb46fcc5f24bc75238aaa8bf4",
+      "expected": {
+       "size": 682520,
+       "sha256": "1b19ab0885580c8a3c65d1e708eabf4dae00a6ffb46fcc5f24bc75238aaa8bf4"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2024-12-23": {
+    "base": "http://snapshots.ros.org/jazzy/2024-12-23/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2024-12-23/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2024-12-23/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Fri, 17 Jan 2025 19:47:53 GMT",
+     "fetched": "2026-12-03T17:50:20Z",
+     "size": 13774,
+     "sha256": "6d9e27d5bfa58718e887022e78f0d14b5042d87184431035a9a8fa16d33d0782"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID 7AGVvKSIJx7mw1UxC6SrOFWNPrE 2025-01-17 1737143273",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2025-01-17 1737143273 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Fri Jan 17 19:47:53 2025 UTC",
+      "gpgv:                using RSA key AD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Fri, 17 Jan 2025 19:47:53 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-12-23/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-12-23/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 17 Jan 2025 19:47:53 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 715429,
+      "sha256": "f4384cf504fc5b129e46b2d563b574f2df2d3b1b7754559d9b68fdda97e6090d",
+      "expected": {
+       "size": 715429,
+       "sha256": "f4384cf504fc5b129e46b2d563b574f2df2d3b1b7754559d9b68fdda97e6090d"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2024-12-23/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2024-12-23/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 17 Jan 2025 19:47:53 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 712148,
+      "sha256": "0a77d0fdba57e82dda5400083bc79f1d7c651abd3d3a3258487956e7be78d059",
+      "expected": {
+       "size": 712148,
+       "sha256": "0a77d0fdba57e82dda5400083bc79f1d7c651abd3d3a3258487956e7be78d059"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2025-01-20": {
+    "base": "http://snapshots.ros.org/jazzy/2025-01-20/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2025-01-20/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2025-01-20/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Fri, 31 Jan 2025 17:25:10 GMT",
+     "fetched": "2026-12-03T17:50:20Z",
+     "size": 13774,
+     "sha256": "cf17c4941aed2bc9e5efef6024616cb2df0fda06d1f05b0f466b4f0a79241227"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID SKTSVKmqJ53On0NF4GYyiqXXejE 2025-01-31 1738344310",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2025-01-31 1738344310 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Fri Jan 31 17:25:10 2025 UTC",
+      "gpgv:                using RSA key AD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Fri, 31 Jan 2025 17:25:10 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2025-01-20/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2025-01-20/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 31 Jan 2025 17:25:10 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 727656,
+      "sha256": "78f099865a23bf79c03fe4927d6676b84721487e42fe7621ba88b09a30bded8b",
+      "expected": {
+       "size": 727656,
+       "sha256": "78f099865a23bf79c03fe4927d6676b84721487e42fe7621ba88b09a30bded8b"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2025-01-20/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2025-01-20/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 31 Jan 2025 17:25:10 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 724868,
+      "sha256": "e644f7cf6008385ac5f0a3fa66be849bfe9261e0d2726bef00817da6fee7d29d",
+      "expected": {
+       "size": 724868,
+       "sha256": "e644f7cf6008385ac5f0a3fa66be849bfe9261e0d2726bef00817da6fee7d29d"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2025-04-30": {
+    "base": "http://snapshots.ros.org/jazzy/2025-04-30/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2025-04-30/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2025-04-30/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Fri, 09 May 2025 18:07:03 GMT",
+     "fetched": "2026-12-03T17:50:20Z",
+     "size": 13773,
+     "sha256": "40c2ce120796f1b98a967f55e3c9c4d6afea3c6b3ff38149bf5b64b9f9266769"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID gxQLtqePdhLHb6avOZSeRAyp6V0 2025-05-09 1746814023",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2025-05-09 1746814023 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Fri May  9 18:07:03 2025 UTC",
+      "gpgv:                using RSA key AD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Fri, 9 May 2025 18:07:03 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2025-04-30/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2025-04-30/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 09 May 2025 18:07:03 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 763983,
+      "sha256": "f9bd061c43adc8f8e12dea6ae7db9c0827eb099d787a0d58d5c19a4b0c26bf1e",
+      "expected": {
+       "size": 763983,
+       "sha256": "f9bd061c43adc8f8e12dea6ae7db9c0827eb099d787a0d58d5c19a4b0c26bf1e"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2025-04-30/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2025-04-30/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 09 May 2025 18:07:03 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 760715,
+      "sha256": "b77bfd51aaae11ad985a34532f44e32de3934fed88ec141ce8c0f532f2e6b588",
+      "expected": {
+       "size": 760715,
+       "sha256": "b77bfd51aaae11ad985a34532f44e32de3934fed88ec141ce8c0f532f2e6b588"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2025-05-23": {
+    "base": "http://snapshots.ros.org/jazzy/2025-05-23/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2025-05-23/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2025-05-23/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Fri, 06 Jun 2025 17:58:50 GMT",
+     "fetched": "2026-12-03T17:50:20Z",
+     "size": 13773,
+     "sha256": "5505c1cb90399d524a489a0a156d20c6c827d0ab56101c2ae638fc4f69ee9758"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID +cqzFp0P4COSlnk6Png5ioZKzDE 2025-06-06 1749232730",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2025-06-06 1749232730 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Fri Jun  6 17:58:50 2025 UTC",
+      "gpgv:                using RSA key AD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Fri, 6 Jun 2025 17:58:50 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2025-05-23/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2025-05-23/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 06 Jun 2025 17:58:49 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 779376,
+      "sha256": "f4f80eace10510721aee1ef4634898f91800be3839c92acd7615a1015b6e18cd",
+      "expected": {
+       "size": 779376,
+       "sha256": "f4f80eace10510721aee1ef4634898f91800be3839c92acd7615a1015b6e18cd"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2025-05-23/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2025-05-23/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 06 Jun 2025 17:58:50 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 776474,
+      "sha256": "9e9da71d78090ceccc30ae6f997e8e0e07e6e3603a0d543cbfe6b9275cb49083",
+      "expected": {
+       "size": 776474,
+       "sha256": "9e9da71d78090ceccc30ae6f997e8e0e07e6e3603a0d543cbfe6b9275cb49083"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2025-08-20": {
+    "base": "http://snapshots.ros.org/jazzy/2025-08-20/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2025-08-20/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2025-08-20/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Wed, 10 Sep 2025 18:31:10 GMT",
+     "fetched": "2026-12-03T17:50:20Z",
+     "size": 13774,
+     "sha256": "2d2c9a23207805454904f4f1d64c894e4f79a127f39af5055304365baf2c71c7"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID 5gZNVoeju81cDmceWH66ngxShtE 2025-09-10 1757529070",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2025-09-10 1757529070 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Wed Sep 10 18:31:10 2025 UTC",
+      "gpgv:                using RSA key AD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Wed, 10 Sep 2025 18:31:10 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2025-08-20/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2025-08-20/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Wed, 10 Sep 2025 18:31:10 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 817733,
+      "sha256": "498cae8511aa2d0a2b5a33e3367e6506569f4a282d67a59621b26670cb1b8dc5",
+      "expected": {
+       "size": 817733,
+       "sha256": "498cae8511aa2d0a2b5a33e3367e6506569f4a282d67a59621b26670cb1b8dc5"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2025-08-20/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2025-08-20/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Wed, 10 Sep 2025 18:31:10 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 815962,
+      "sha256": "d727fdbaadefa1810df5dae7940edad463f16987228cc8a337cd51799ea379d8",
+      "expected": {
+       "size": 815962,
+       "sha256": "d727fdbaadefa1810df5dae7940edad463f16987228cc8a337cd51799ea379d8"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2025-11-19": {
+    "base": "http://snapshots.ros.org/jazzy/2025-11-19/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2025-11-19/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2025-11-19/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Fri, 09 Jan 2026 03:39:17 GMT",
+     "fetched": "2026-12-03T17:50:20Z",
+     "size": 13802,
+     "sha256": "21b179dfb90b5c17c06e37387c0f36b858c61db2a84f830c3512d05cedeb7bb6"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID UehUdszBBK/mjL/bjHXRGzNXbbE 2026-01-09 1767929957",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2026-01-09 1767929957 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Fri Jan  9 03:39:17 2026 UTC",
+      "gpgv:                using RSA key 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Fri, 9 Jan 2026 03:39:17 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2025-11-19/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2025-11-19/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 09 Jan 2026 03:39:16 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 895883,
+      "sha256": "3681fd6061193261c18aa74366795c8a4f0486e336bee6b119db3cbc0f93daa4",
+      "expected": {
+       "size": 895883,
+       "sha256": "3681fd6061193261c18aa74366795c8a4f0486e336bee6b119db3cbc0f93daa4"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2025-11-19/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2025-11-19/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 09 Jan 2026 03:39:15 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 893160,
+      "sha256": "0275992305f0dcb12db5bb6539572aa32af2b78eb6e6350a77559036634e9b01",
+      "expected": {
+       "size": 893160,
+       "sha256": "0275992305f0dcb12db5bb6539572aa32af2b78eb6e6350a77559036634e9b01"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2026-01-28": {
+    "base": "http://snapshots.ros.org/jazzy/2026-01-28/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2026-01-28/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2026-01-28/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Tue, 03 Feb 2026 19:35:32 GMT",
+     "fetched": "2026-12-03T17:50:20Z",
+     "size": 13802,
+     "sha256": "e60dfda1f790afd8d8e856900ebc1a887b9eeb506d537ca73806cb27ee892bb0"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID swDU0RzpwXJ1EMpoDyYKLy2ZocU 2026-02-03 1770147332",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2026-02-03 1770147332 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Tue Feb  3 19:35:32 2026 UTC",
+      "gpgv:                using RSA key 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Tue, 3 Feb 2026 19:35:32 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2026-01-28/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2026-01-28/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Tue, 03 Feb 2026 19:35:32 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 925754,
+      "sha256": "4904ec29f1943c4acaf2184dd4d70937c3fc8f8a195b576234c6d6aa6e206ffb",
+      "expected": {
+       "size": 925754,
+       "sha256": "4904ec29f1943c4acaf2184dd4d70937c3fc8f8a195b576234c6d6aa6e206ffb"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2026-01-28/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2026-01-28/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Tue, 03 Feb 2026 19:35:30 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 922480,
+      "sha256": "010f0fb38e329ab12d8e49c0e5924cdf4199e9f53827a08f3644a7d81ab44f4c",
+      "expected": {
+       "size": 922480,
+       "sha256": "010f0fb38e329ab12d8e49c0e5924cdf4199e9f53827a08f3644a7d81ab44f4c"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2026-04-13": {
+    "base": "http://snapshots.ros.org/jazzy/2026-04-13/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2026-04-13/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2026-04-13/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Tue, 05 May 2026 18:00:12 GMT",
+     "fetched": "2026-12-03T17:50:20Z",
+     "size": 13802,
+     "sha256": "c8066fdf63d2e6d428f01491a6dd1dc6d0172b9dbd00efe2199a38f580ae5d53"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID gzYJdY2CqR4dmRPhu+qJ/e4CePY 2026-05-05 1778004012",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2026-05-05 1778004012 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Tue May  5 18:00:12 2026 UTC",
+      "gpgv:                using RSA key 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Tue, 5 May 2026 18:00:12 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2026-04-13/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2026-04-13/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Tue, 05 May 2026 18:00:10 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 1007005,
+      "sha256": "a36ea9b75877c702437a9229618d242018ea946f5aa3282c552bf0f3e624f6fe",
+      "expected": {
+       "size": 1007005,
+       "sha256": "a36ea9b75877c702437a9229618d242018ea946f5aa3282c552bf0f3e624f6fe"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2026-04-13/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2026-04-13/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Tue, 05 May 2026 18:00:11 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 1005106,
+      "sha256": "7a00cfa8ec565a40f40c8f600464242055c3b0b022f47a7c6ae6e266ca220387",
+      "expected": {
+       "size": 1005106,
+       "sha256": "7a00cfa8ec565a40f40c8f600464242055c3b0b022f47a7c6ae6e266ca220387"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2026-06-18": {
+    "base": "http://snapshots.ros.org/jazzy/2026-06-18/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2026-06-18/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2026-06-18/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Fri, 10 Jul 2026 15:37:28 GMT",
+     "fetched": "2026-12-03T17:50:20Z",
+     "size": 13803,
+     "sha256": "84e8249e7dd2151ae9a85e5bc9f5054999460fd143717ff066d8b9310835735f"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID Rt0QwrXj44QdNPFngflodQ7wOPM 2026-07-10 1783697848",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2026-07-10 1783697848 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Fri Jul 10 15:37:28 2026 UTC",
+      "gpgv:                using RSA key 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Fri, 10 Jul 2026 15:37:28 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2026-06-18/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2026-06-18/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 10 Jul 2026 15:37:25 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 1061520,
+      "sha256": "94a21d593dd1e1aa66ce7eed3f8f00c2b34644255c6922bdf60f3d901eaa53cc",
+      "expected": {
+       "size": 1061520,
+       "sha256": "94a21d593dd1e1aa66ce7eed3f8f00c2b34644255c6922bdf60f3d901eaa53cc"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2026-06-18/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2026-06-18/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 10 Jul 2026 15:37:27 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 1057644,
+      "sha256": "87a48be29ae97335ffb2d3408c5b7aedc846af34cdf2376db9ebcbc1917c6a74",
+      "expected": {
+       "size": 1057644,
+       "sha256": "87a48be29ae97335ffb2d3408c5b7aedc846af34cdf2376db9ebcbc1917c6a74"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2026-09-11": {
+    "base": "http://snapshots.ros.org/jazzy/2026-09-11/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2026-09-11/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2026-09-11/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Fri, 11 Sep 2026 18:21:46 GMT",
+     "fetched": "2026-12-03T17:50:20Z",
+     "size": 13803,
+     "sha256": "03f52f8b2f9d9e46d8233f6d1dedf822177e67b12933cba8af0026198c97cf57"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID ShB1V7UMKToDyTLSml2WTbbxMGM 2026-09-11 1789150906",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2026-09-11 1789150906 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Fri Sep 11 18:21:46 2026 UTC",
+      "gpgv:                using RSA key 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Fri, 11 Sep 2026 18:21:46 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2026-09-11/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2026-09-11/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 11 Sep 2026 18:21:46 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 1157628,
+      "sha256": "32f0264889a3a40abe9fd5e589bebcc3d81e5d60acd99c8a67511f55b0cc3dc8",
+      "expected": {
+       "size": 1157628,
+       "sha256": "32f0264889a3a40abe9fd5e589bebcc3d81e5d60acd99c8a67511f55b0cc3dc8"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2026-09-11/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2026-09-11/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Fri, 11 Sep 2026 18:21:44 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 1155971,
+      "sha256": "c63e9eb53396409ec6d8d266acd201629702c4eb78860c5af89546cce9058aac",
+      "expected": {
+       "size": 1155971,
+       "sha256": "c63e9eb53396409ec6d8d266acd201629702c4eb78860c5af89546cce9058aac"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2026-10-05": {
+    "base": "http://snapshots.ros.org/jazzy/2026-10-05/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2026-10-05/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2026-10-05/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Mon, 12 Oct 2026 16:44:22 GMT",
+     "fetched": "2026-12-03T17:50:20Z",
+     "size": 13803,
+     "sha256": "e8ae63b95b119aaa8795b682142a8ebd1633b570bd4aac2b3db572da5e3d3952"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID S+oPmMwCAkrEe3c7mSQ+QiMMa5I 2026-10-12 1791823462",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2026-10-12 1791823462 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Mon Oct 12 16:44:22 2026 UTC",
+      "gpgv:                using RSA key 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Mon, 12 Oct 2026 16:44:22 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2026-10-05/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2026-10-05/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Mon, 12 Oct 2026 16:44:22 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 1241208,
+      "sha256": "d4ab1edda94faa2a82ca83025aa3b2e5fe67ed58e9254ae5f3c51f70866fd4b1",
+      "expected": {
+       "size": 1241208,
+       "sha256": "d4ab1edda94faa2a82ca83025aa3b2e5fe67ed58e9254ae5f3c51f70866fd4b1"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2026-10-05/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2026-10-05/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Mon, 12 Oct 2026 16:44:18 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 1239257,
+      "sha256": "bc602c023ec3b3b6efecb93f8de26979c36e32c3f03bad4b656b5f22463bd0f9",
+      "expected": {
+       "size": 1239257,
+       "sha256": "bc602c023ec3b3b6efecb93f8de26979c36e32c3f03bad4b656b5f22463bd0f9"
+      },
+      "hash_ok": true
+     }
+    }
+   },
+   "2026-11-16": {
+    "base": "http://snapshots.ros.org/jazzy/2026-11-16/ubuntu",
+    "inrelease": {
+     "url": "http://snapshots.ros.org/jazzy/2026-11-16/ubuntu/dists/noble/InRelease",
+     "final_url": "http://snapshots.ros.org/jazzy/2026-11-16/ubuntu/dists/noble/InRelease",
+     "status": 200,
+     "last_modified": "Tue, 17 Nov 2026 21:40:54 GMT",
+     "fetched": "2026-12-03T17:50:20Z",
+     "size": 13803,
+     "sha256": "8f4681db984bc26c68a5ad29636ed8bfaf86384fbf2ddb2d06f0bc9ce2a22582"
+    },
+    "signature": {
+     "ok": true,
+     "returncode": 0,
+     "validsig": [
+      "4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "status": [
+      "NEWSIG",
+      "KEY_CONSIDERED 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 0",
+      "SIG_ID yuFJSj3AbOBWbvoLdmAoTJBdGe4 2026-11-17 1794951654",
+      "GOODSIG AD19BAB3CBF125EA ROS Spanshot builder <rosbuild@ros.org>",
+      "VALIDSIG 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA 2026-11-17 1794951654 0 4 0 1 8 01 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA"
+     ],
+     "stderr": [
+      "gpgv: Signature made Tue Nov 17 21:40:54 2026 UTC",
+      "gpgv:                using RSA key 4B63CF8FDE49746E98FA01DDAD19BAB3CBF125EA",
+      "gpgv: Good signature from \"ROS Spanshot builder <rosbuild@ros.org>\"",
+      "gpgv:                 aka \"ROS Snapshot builder <rosbuild@ros.org>\""
+     ]
+    },
+    "date": "Tue, 17 Nov 2026 21:40:54 UTC",
+    "valid_until": null,
+    "suite": "noble",
+    "codename": "noble",
+    "architectures": "amd64 arm64 armhf i386",
+    "indexes": {
+     "amd64": {
+      "url": "http://snapshots.ros.org/jazzy/2026-11-16/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2026-11-16/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "status": 200,
+      "last_modified": "Tue, 17 Nov 2026 21:40:54 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 1262230,
+      "sha256": "04518f0211353ae5e773d337ee09fedea488824c936afeec5ba0fb873d51a0fb",
+      "expected": {
+       "size": 1262230,
+       "sha256": "04518f0211353ae5e773d337ee09fedea488824c936afeec5ba0fb873d51a0fb"
+      },
+      "hash_ok": true
+     },
+     "arm64": {
+      "url": "http://snapshots.ros.org/jazzy/2026-11-16/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "final_url": "http://snapshots.ros.org/jazzy/2026-11-16/ubuntu/dists/noble/main/binary-arm64/Packages.gz",
+      "status": 200,
+      "last_modified": "Tue, 17 Nov 2026 21:40:52 GMT",
+      "fetched": "2026-12-03T17:50:20Z",
+      "size": 1260680,
+      "sha256": "c1ad0a02bc37b29aa05e931bfc979fbb6295958d407daa5fc03d5962d92ae993",
+      "expected": {
+       "size": 1260680,
+       "sha256": "c1ad0a02bc37b29aa05e931bfc979fbb6295958d407daa5fc03d5962d92ae993"
+      },
+      "hash_ok": true
+     }
+    }
+   }
+  }
+ },
+ "release_tags": {
+  "repositories": 841,
+  "failed": 0,
+  "file": "release-tags.json"
+ },
+ "finished": "2026-12-03T17:50:40Z",
+ "problems": []
+}
