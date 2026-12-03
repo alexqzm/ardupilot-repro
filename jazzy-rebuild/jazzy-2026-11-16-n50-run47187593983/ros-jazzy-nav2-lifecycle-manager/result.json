@@ -1,0 +1,40 @@
+{
+ "deb": "ros-jazzy-nav2-lifecycle-manager",
+ "version": "1.3.14-1noble.20261105.140635",
+ "snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T140635Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 11,
+ "env_seconds": 233,
+ "build_seconds": 106,
+ "builddeps": 16,
+ "installed": 533,
+ "installed_ros": 132,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "5589cc614b3c24a3a7b351529cee8b99cb4ac7ff3b3f3f964cfb82fbd84554b8",
+  "ours": "5589cc614b3c24a3a7b351529cee8b99cb4ac7ff3b3f3f964cfb82fbd84554b8",
+  "identical": true,
+  "official_size": 91210,
+  "ours_size": 91210
+ },
+ "dbgsym": {
+  "official": "8e0be6c83632b922370518d83a763d6790cf8645bcd9e67c079c36ff5002121f",
+  "ours": "8e0be6c83632b922370518d83a763d6790cf8645bcd9e67c079c36ff5002121f",
+  "identical": true,
+  "official_size": 1762216,
+  "ours_size": 1762216
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "deb": "ros-jazzy-tracetools-trace",
+ "version": "8.2.6-1noble.20260603.150725",
+ "snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "prep_failed",
+ "image": "ubuntu:noble-20260410",
+ "image_digest": "ubuntu@sha256:c4a8d5503dfb2a3eb8ab5f807da5bc69a85730fb49b5cfca2330194ebcc41c7b",
+ "ubuntu_snapshot": "20260603T150725Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 20,
+ "env_seconds": 0,
+ "build_seconds": 0,
+ "builddeps": null
+}

@@ -1,0 +1,40 @@
+{
+ "deb": "ros-jazzy-cie-sample-application",
+ "version": "1.0.0-1noble.20261105.093257",
+ "snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T093257Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 14,
+ "env_seconds": 543,
+ "build_seconds": 186,
+ "builddeps": 9,
+ "installed": 500,
+ "installed_ros": 100,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "3b47103d9036d10bbd4c4bcea283b312cc9276b0476e2122a7af431ba48fd38e",
+  "ours": "3b47103d9036d10bbd4c4bcea283b312cc9276b0476e2122a7af431ba48fd38e",
+  "identical": true,
+  "official_size": 164196,
+  "ours_size": 164196
+ },
+ "dbgsym": {
+  "official": "83b7d2fbec144a0ff2809ec5a45ec215882ff27e6416f4a0f1e2967d8df33a63",
+  "ours": "83b7d2fbec144a0ff2809ec5a45ec215882ff27e6416f4a0f1e2967d8df33a63",
+  "identical": true,
+  "official_size": 3650390,
+  "ours_size": 3650390
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

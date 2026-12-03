@@ -1,0 +1,40 @@
+{
+ "deb": "ros-jazzy-compass-conversions",
+ "version": "4.0.1-1noble.20261105.111725",
+ "snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T111725Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 19,
+ "env_seconds": 524,
+ "build_seconds": 399,
+ "builddeps": 20,
+ "installed": 538,
+ "installed_ros": 126,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "2c79cf2a0ec506b56686f77647d0f403b763b9e75ae9919e1913613b3a9593d2",
+  "ours": "2c79cf2a0ec506b56686f77647d0f403b763b9e75ae9919e1913613b3a9593d2",
+  "identical": true,
+  "official_size": 471788,
+  "ours_size": 471788
+ },
+ "dbgsym": {
+  "official": "78bea98367694ec21a3a10d3fdaa5f36ebd87d90904cf78c265c7618a3c9e894",
+  "ours": "78bea98367694ec21a3a10d3fdaa5f36ebd87d90904cf78c265c7618a3c9e894",
+  "identical": true,
+  "official_size": 10751542,
+  "ours_size": 10751542
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

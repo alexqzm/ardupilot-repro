@@ -1,0 +1,5 @@
+ros-jazzy-tracetools-trace (8.2.6-1noble.20260603.150725) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Christophe Bedard <bedard.christophe@gmail.com>  Wed, 03 Jun 2026 07:07:25 -0800

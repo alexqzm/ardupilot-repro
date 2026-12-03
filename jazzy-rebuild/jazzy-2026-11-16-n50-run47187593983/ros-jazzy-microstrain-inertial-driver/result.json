@@ -1,0 +1,17 @@
+{
+ "deb": "ros-jazzy-microstrain-inertial-driver",
+ "version": "4.10.0-2noble.20261105.153220",
+ "snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "interfaces",
+ "status": "prep_failed",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T153220Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 31,
+ "env_seconds": 0,
+ "build_seconds": 0,
+ "builddeps": null
+}

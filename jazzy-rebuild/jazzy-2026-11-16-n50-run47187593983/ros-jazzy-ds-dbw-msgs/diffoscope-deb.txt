@@ -1,0 +1,463 @@
+--- /home/runner/work/_temp/out/ros-jazzy-ds-dbw-msgs/official/ros-jazzy-ds-dbw-msgs_2.4.0-1noble.20261105.060150_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-ds-dbw-msgs/io/run1/ros-jazzy-ds-dbw-msgs_2.4.0-1noble.20261105.060150_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 06:01:50.000000 debian-binary
+│ --rw-r--r--   0        0        0    39407 2026-11-05 06:01:50.000000 control.tar.zst
+│ --rw-r--r--   0        0        0   699273 2026-11-05 06:01:50.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0    39539 2026-11-05 06:01:50.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0   699243 2026-11-05 06:01:50.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/brake_info__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -20,16 +20,16 @@
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/quality__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/brake_report__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,18 +19,18 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "ds_dbw_msgs/msg/detail/cmd_src__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/brake_inf_dur__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/cmd_src__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/drive_mode_cmd__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,20 +19,20 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "ds_dbw_msgs/msg/detail/drive_mode__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/diff_lock__functions.h"
+│ │ │ -#include "ds_dbw_msgs/msg/detail/one_pedal__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/awd_mode__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/drive_mode__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/one_pedal__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/drive_mode_report__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,20 +19,20 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "ds_dbw_msgs/msg/detail/drive_mode__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/diff_lock__functions.h"
+│ │ │ -#include "ds_dbw_msgs/msg/detail/one_pedal__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/awd_mode__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/drive_mode__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/one_pedal__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/gear_cmd__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "ds_dbw_msgs/msg/detail/gear_manual__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/gear_manual__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/gear__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/gear_report__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,20 +19,20 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "ds_dbw_msgs/msg/detail/gear__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/gear_reject__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/gear__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/gear_manual__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/cmd_src__functions.h"
+│ │ │ -#include "ds_dbw_msgs/msg/detail/gear_reject__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/misc_cmd__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -20,21 +20,21 @@
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │  #include "ds_dbw_msgs/msg/detail/infrared_lights__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "ds_dbw_msgs/msg/detail/bool__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/turn_signal__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/prk_brk_cmd__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/door_select__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/door_cmd__functions.h"
+│ │ │ -#include "ds_dbw_msgs/msg/detail/turn_signal__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/bool__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/misc_report__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,23 +19,23 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "ds_dbw_msgs/msg/detail/bool__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/wiper__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "ds_dbw_msgs/msg/detail/ambient_light__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/turn_signal__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/headlight_ctrl_high__functions.h"
+│ │ │ -#include "ds_dbw_msgs/msg/detail/wiper__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/ambient_light__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/prk_brk_stat__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/headlight_ctrl_low__functions.h"
+│ │ │ -#include "ds_dbw_msgs/msg/detail/turn_signal__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/bool__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/monitor_throttle__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -20,16 +20,16 @@
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/quality__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/propulsion_info__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -20,17 +20,17 @@
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/gear_num__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/bool__functions.h"
+│ │ │ -#include "ds_dbw_msgs/msg/detail/gear_num__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/remote_report__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,18 +19,18 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/remote_mode__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/remote_state__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/steering_report__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "ds_dbw_msgs/msg/detail/cmd_src__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/cmd_src__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/system_report__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,18 +19,18 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "ds_dbw_msgs/msg/detail/system_sync_mode__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/system_state__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/system_sync_mode__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/throttle_info__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,19 +19,19 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "ds_dbw_msgs/msg/detail/drive_mode__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "ds_dbw_msgs/msg/detail/one_pedal__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/drive_mode__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/quality__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/one_pedal__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/throttle_offset__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -20,16 +20,16 @@
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/quality__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/throttle_report__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "ds_dbw_msgs/msg/detail/cmd_src__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "ds_dbw_msgs/msg/detail/cmd_src__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/turn_signal_cmd__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -20,16 +20,16 @@
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/turn_signal__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/ds_dbw_msgs/ds_dbw_msgs/msg/detail/turn_signal_report__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -20,16 +20,16 @@
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "ds_dbw_msgs/msg/detail/turn_signal__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/lib/libds_dbw_msgs__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: dcc5a5bf5b1b59ac742b355877e6b6dec86637f5
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 52a19cdc9eb722905a2d61459e5316c41810cac7
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 63356135 62663562 31623539 61633734 c5a5bf5b1b59ac74
+│ │ │ │ -  0x00000010 32623335 35383737 65366236 64656338 2b355877e6b6dec8
+│ │ │ │ -  0x00000020 36363337 66352e64 65627567 00000000 6637f5.debug....
+│ │ │ │ -  0x00000030 2a53f084                            *S..
+│ │ │ │ +  0x00000000 61313963 64633965 62373232 39303561 a19cdc9eb722905a
+│ │ │ │ +  0x00000010 32643631 34353965 35333136 63343138 2d61459e5316c418
+│ │ │ │ +  0x00000020 31306361 63372e64 65627567 00000000 10cac7.debug....
+│ │ │ │ +  0x00000030 f9894770                            ..Gp
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 738874    	Blocks: 1448       IO Block: 4096   regular file
+│ +  Size: 738976    	Blocks: 1448       IO Block: 4096   regular file
+│  Device: 8,1	Links: 1
+│ -Access: (0644/-rw-r--r--)  Uid: ( 1001/  runner)   Gid: ( 1001/  runner)
+│ +Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  packer)   Gid: ( 1000/  packer)
+│  
+│ -Modify: 2026-12-03 20:00:08.423920561 +0000
+│ +Modify: 2026-12-03 20:12:04.311575840 +0000

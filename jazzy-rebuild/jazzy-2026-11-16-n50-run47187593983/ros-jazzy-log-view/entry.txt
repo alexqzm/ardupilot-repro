@@ -1,0 +1,5 @@
+ros-jazzy-log-view (0.4.0-1noble.20261105.090238) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Marc Alban" <marcalban@hatchbed.com>  Thu, 05 Nov 2026 01:02:38 -0800

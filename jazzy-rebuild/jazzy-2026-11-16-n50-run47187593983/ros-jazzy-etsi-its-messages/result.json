@@ -1,0 +1,34 @@
+{
+ "deb": "ros-jazzy-etsi-its-messages",
+ "version": "3.5.0-1noble.20261105.113345",
+ "snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T113345Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 17,
+ "env_seconds": 191,
+ "build_seconds": 61,
+ "builddeps": 4,
+ "installed": 347,
+ "installed_ros": 18,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "a6cf29e469b499f2d692b4b2abc786bebd46ad4f14024c53e8c65ddc87b6a265",
+  "ours": "a6cf29e469b499f2d692b4b2abc786bebd46ad4f14024c53e8c65ddc87b6a265",
+  "identical": true,
+  "official_size": 5660,
+  "ours_size": 5660
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

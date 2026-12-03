@@ -1,0 +1,52 @@
+{
+ "deb": "ros-jazzy-tinyxml2-vendor",
+ "version": "0.9.2-1noble.20260225.230621",
+ "snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "vendor",
+ "status": "ok",
+ "image": "ubuntu:noble-20260217",
+ "image_digest": "ubuntu@sha256:186072bba1b2f436cbb91ef2567abca677337cfc786c86e107d25b7072feef0c",
+ "ubuntu_snapshot": "20260225T230621Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 13,
+ "env_seconds": 112,
+ "build_seconds": 45,
+ "builddeps": 5,
+ "installed": 351,
+ "installed_ros": 18,
+ "installed_ros_built_later": 16,
+ "installed_ros_built_later_list": [
+  "ros-jazzy-ament-cmake=2.5.7-1noble.20261025.225914",
+  "ros-jazzy-ament-cmake-core=2.5.7-1noble.20261024.193249",
+  "ros-jazzy-ament-cmake-export-definitions=2.5.7-1noble.20261025.200000",
+  "ros-jazzy-ament-cmake-export-dependencies=2.5.7-1noble.20261025.201752",
+  "ros-jazzy-ament-cmake-export-include-directories=2.5.7-1noble.20261025.195958",
+  "ros-jazzy-ament-cmake-export-interfaces=2.5.7-1noble.20261025.201729",
+  "ros-jazzy-ament-cmake-export-libraries=2.5.7-1noble.20261025.200044",
+  "ros-jazzy-ament-cmake-export-link-flags=2.5.7-1noble.20261025.200049",
+  "ros-jazzy-ament-cmake-export-targets=2.5.7-1noble.20261025.201824",
+  "ros-jazzy-ament-cmake-gen-version-h=2.5.7-1noble.20261025.200052",
+  "ros-jazzy-ament-cmake-include-directories=2.5.7-1noble.20261025.200108",
+  "ros-jazzy-ament-cmake-libraries=2.5.7-1noble.20261025.200118",
+  "ros-jazzy-ament-cmake-python=2.5.7-1noble.20261025.200156",
+  "ros-jazzy-ament-cmake-target-dependencies=2.5.7-1noble.20261025.201826",
+  "ros-jazzy-ament-cmake-test=2.5.7-1noble.20261025.201953",
+  "ros-jazzy-ament-cmake-version=2.5.7-1noble.20261025.200158"
+ ],
+ "main": {
+  "official": "6dd807075762d983214775c2e07f2da3170ed5e6bffee23dace3121c2eedc05b",
+  "ours": "499e66f12b4190d148907e51d88b0a1e455117cdc79333cd761b215a3329ff01",
+  "identical": false,
+  "official_size": 6798,
+  "ours_size": 6786,
+  "diffoscope": "diffoscope-deb.txt"
+ },
+ "dbgsym": null,
+ "identical": false,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": false
+ }
+}

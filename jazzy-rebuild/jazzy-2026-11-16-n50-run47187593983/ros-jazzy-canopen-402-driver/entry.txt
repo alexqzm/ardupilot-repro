@@ -1,0 +1,5 @@
+ros-jazzy-canopen-402-driver (0.3.4-1noble.20261105.094607) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Christoph Hellmann Santos" <christoph.hellmann.santos@ipa.fraunhofer.de>  Thu, 05 Nov 2026 01:46:07 -0800

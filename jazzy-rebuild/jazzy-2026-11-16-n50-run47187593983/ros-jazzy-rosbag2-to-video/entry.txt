@@ -1,0 +1,5 @@
+ros-jazzy-rosbag2-to-video (1.0.1-1noble.20261105.164042) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Błażej Sowa <blazej@fictionlab.pl>  Thu, 05 Nov 2026 08:40:42 -0800

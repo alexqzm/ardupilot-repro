@@ -1,0 +1,498 @@
+--- /home/runner/work/_temp/out/ros-jazzy-autoware-perception-msgs/io/run1/ros-jazzy-autoware-perception-msgs_1.13.0-1noble.20261105.060030_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-autoware-perception-msgs/io/run2/ros-jazzy-autoware-perception-msgs_1.13.0-1noble.20261105.060030_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 06:00:30.000000 debian-binary
+│ --rw-r--r--   0        0        0    11954 2026-11-05 06:00:30.000000 control.tar.zst
+│ --rw-r--r--   0        0        0   230674 2026-11-05 06:00:30.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0    11962 2026-11-05 06:00:30.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0   230738 2026-11-05 06:00:30.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/detected_object__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,26 +19,26 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "autoware_perception_msgs/msg/detail/detected_object_kinematics__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point32__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point32__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/object_classification__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/detected_object_kinematics__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/polygon__functions.h"
+│ │ │  #include "autoware_perception_msgs/msg/detail/shape__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ -#include "autoware_perception_msgs/msg/detail/object_classification__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_perception_msgs__msg__DetectedObjectKinematics__EXPECTED_HASH = {1, {
+│ │ │      0xa0, 0x1b, 0x4e, 0x06, 0xaa, 0x85, 0x5e, 0x7a,
+│ │ │      0x50, 0x1b, 0x1a, 0xf1, 0xe7, 0xc6, 0xa9, 0xed,
+│ │ │      0xdb, 0x70, 0xe7, 0x28, 0xe8, 0xf1, 0x19, 0x53,
+│ │ ├── ./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/detected_object_kinematics__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,21 +19,21 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t geometry_msgs__msg__Point__EXPECTED_HASH = {1, {
+│ │ │      0x69, 0x63, 0x08, 0x48, 0x42, 0xa9, 0xb0, 0x44,
+│ │ │      0x94, 0xd6, 0xb2, 0x94, 0x1d, 0x11, 0x44, 0x47,
+│ │ │      0x08, 0xd8, 0x92, 0xda, 0x2f, 0x4b, 0x09, 0x84,
+│ │ ├── ./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/detected_objects__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,29 +19,29 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "autoware_perception_msgs/msg/detail/detected_object_kinematics__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point32__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/polygon__functions.h"
+│ │ │ -#include "autoware_perception_msgs/msg/detail/shape__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/object_classification__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/detected_object_kinematics__functions.h"
+│ │ │  #include "autoware_perception_msgs/msg/detail/detected_object__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ -#include "autoware_perception_msgs/msg/detail/object_classification__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/polygon__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/shape__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_perception_msgs__msg__DetectedObject__EXPECTED_HASH = {1, {
+│ │ │      0x39, 0x5e, 0x8c, 0xae, 0x03, 0xc4, 0x5c, 0x86,
+│ │ │      0xdd, 0xb3, 0x26, 0x3f, 0x9d, 0xb5, 0x8f, 0x5a,
+│ │ │      0x13, 0x64, 0xbd, 0xab, 0xdc, 0xec, 0x56, 0xc2,
+│ │ ├── ./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/predicted_object__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,31 +19,31 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ -#include "autoware_perception_msgs/msg/detail/predicted_object_kinematics__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point32__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/predicted_object_kinematics__functions.h"
+│ │ │ +#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/accel_with_covariance__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/accel__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/object_classification__functions.h"
+│ │ │  #include "autoware_perception_msgs/msg/detail/predicted_path__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/accel_with_covariance__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point32__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/polygon__functions.h"
+│ │ │ -#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ -#include "autoware_perception_msgs/msg/detail/shape__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ -#include "autoware_perception_msgs/msg/detail/object_classification__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/accel__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/shape__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_perception_msgs__msg__ObjectClassification__EXPECTED_HASH = {1, {
+│ │ │      0x38, 0x13, 0x1f, 0xef, 0x2d, 0xf4, 0x64, 0x86,
+│ │ │      0xc2, 0x0c, 0x12, 0xc2, 0x38, 0xfa, 0xf7, 0x78,
+│ │ │      0x32, 0x83, 0x09, 0xf4, 0xc3, 0xe9, 0xda, 0xa6,
+│ │ ├── ./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/predicted_object_kinematics__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,25 +19,25 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/accel_with_covariance__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/accel__functions.h"
+│ │ │  #include "autoware_perception_msgs/msg/detail/predicted_path__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/accel_with_covariance__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/accel__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_perception_msgs__msg__PredictedPath__EXPECTED_HASH = {1, {
+│ │ │      0xd7, 0xe3, 0x25, 0x0f, 0x12, 0x55, 0x1f, 0xcc,
+│ │ │      0x92, 0x77, 0x78, 0x97, 0xe1, 0xae, 0x11, 0xd7,
+│ │ │      0x1f, 0x35, 0x5f, 0x77, 0x0b, 0x99, 0x31, 0x89,
+│ │ ├── ./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/predicted_objects__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,34 +19,34 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │ -#include "autoware_perception_msgs/msg/detail/predicted_path__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point32__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ -#include "autoware_perception_msgs/msg/detail/predicted_object_kinematics__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/accel_with_covariance__functions.h"
+│ │ │  #include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/accel__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ -#include "autoware_perception_msgs/msg/detail/shape__functions.h"
+│ │ │  #include "autoware_perception_msgs/msg/detail/object_classification__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/polygon__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/predicted_object_kinematics__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/predicted_path__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/shape__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │  #include "autoware_perception_msgs/msg/detail/predicted_object__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/polygon__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/accel__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point32__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/accel_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_perception_msgs__msg__ObjectClassification__EXPECTED_HASH = {1, {
+│ │ │      0x38, 0x13, 0x1f, 0xef, 0x2d, 0xf4, 0x64, 0x86,
+│ │ │      0xc2, 0x0c, 0x12, 0xc2, 0x38, 0xfa, 0xf7, 0x78,
+│ │ │      0x32, 0x83, 0x09, 0xf4, 0xc3, 0xe9, 0xda, 0xa6,
+│ │ ├── ./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/predicted_path__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -20,17 +20,17 @@
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │  #include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Duration__EXPECTED_HASH = {1, {
+│ │ │      0xe8, 0xd0, 0x09, 0xf6, 0x59, 0x81, 0x6f, 0x75,
+│ │ │      0x8b, 0x75, 0x33, 0x4e, 0xe1, 0xa9, 0xca, 0x5b,
+│ │ │      0x5c, 0x0b, 0x85, 0x98, 0x43, 0x26, 0x1f, 0x14,
+│ │ ├── ./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/shape__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,17 +19,17 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point32__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/polygon__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t geometry_msgs__msg__Point32__EXPECTED_HASH = {1, {
+│ │ │      0x2f, 0xc4, 0xdb, 0x7c, 0xae, 0x16, 0xa4, 0x58,
+│ │ │      0x2c, 0x79, 0xa5, 0x6b, 0x66, 0x17, 0x3a, 0x8d,
+│ │ │      0x48, 0xd5, 0x2c, 0x7d, 0xc5, 0x20, 0xdd, 0xc5,
+│ │ ├── ./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/tracked_object__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,29 +19,29 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "autoware_perception_msgs/msg/detail/tracked_object_kinematics__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point32__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/accel__functions.h"
+│ │ │ +#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/accel_with_covariance__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point32__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/object_classification__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/polygon__functions.h"
+│ │ │ -#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ -#include "autoware_perception_msgs/msg/detail/shape__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/tracked_object_kinematics__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ -#include "autoware_perception_msgs/msg/detail/object_classification__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/accel__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/shape__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_perception_msgs__msg__ObjectClassification__EXPECTED_HASH = {1, {
+│ │ │      0x38, 0x13, 0x1f, 0xef, 0x2d, 0xf4, 0x64, 0x86,
+│ │ │      0xc2, 0x0c, 0x12, 0xc2, 0x38, 0xfa, 0xf7, 0x78,
+│ │ │      0x32, 0x83, 0x09, 0xf4, 0xc3, 0xe9, 0xda, 0xa6,
+│ │ ├── ./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/tracked_object_kinematics__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,23 +19,23 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/accel__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/accel_with_covariance__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t geometry_msgs__msg__Accel__EXPECTED_HASH = {1, {
+│ │ │      0xdc, 0x44, 0x82, 0x43, 0xde, 0xd9, 0xb1, 0xfc,
+│ │ │      0xbc, 0xca, 0x24, 0xab, 0xa0, 0xc2, 0x2f, 0x01,
+│ │ │      0x3d, 0xae, 0x06, 0xc3, 0x54, 0xba, 0x2d, 0x84,
+│ │ ├── ./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/tracked_objects__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,32 +19,32 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "autoware_perception_msgs/msg/detail/tracked_object_kinematics__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point32__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/accel_with_covariance__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/object_classification__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/polygon__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/tracked_object_kinematics__functions.h"
+│ │ │  #include "autoware_perception_msgs/msg/detail/tracked_object__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/accel__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/accel_with_covariance__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point32__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/polygon__functions.h"
+│ │ │ -#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │  #include "autoware_perception_msgs/msg/detail/shape__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ -#include "autoware_perception_msgs/msg/detail/object_classification__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_perception_msgs__msg__ObjectClassification__EXPECTED_HASH = {1, {
+│ │ │      0x38, 0x13, 0x1f, 0xef, 0x2d, 0xf4, 0x64, 0x86,
+│ │ │      0xc2, 0x0c, 0x12, 0xc2, 0x38, 0xfa, 0xf7, 0x78,
+│ │ │      0x32, 0x83, 0x09, 0xf4, 0xc3, 0xe9, 0xda, 0xa6,
+│ │ ├── ./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/traffic_light_group_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "autoware_perception_msgs/msg/detail/traffic_light_group__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/traffic_light_group__functions.h"
+│ │ │  #include "autoware_perception_msgs/msg/detail/traffic_light_element__functions.h"
+│ │ │  #include "autoware_perception_msgs/msg/detail/predicted_traffic_light_state__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_perception_msgs__msg__PredictedTrafficLightState__EXPECTED_HASH = {1, {
+│ │ │      0x26, 0x81, 0xf2, 0x81, 0x32, 0x32, 0x0e, 0x5f,
+│ │ ├── ./opt/ros/jazzy/include/autoware_perception_msgs/autoware_perception_msgs/msg/detail/traffic_signal_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,17 +19,17 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "autoware_perception_msgs/msg/detail/traffic_signal_element__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "autoware_perception_msgs/msg/detail/traffic_signal__functions.h"
+│ │ │ +#include "autoware_perception_msgs/msg/detail/traffic_signal_element__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_perception_msgs__msg__TrafficSignal__EXPECTED_HASH = {1, {
+│ │ │      0x8c, 0xf3, 0x9f, 0x3e, 0x0e, 0xa6, 0x47, 0x07,
+│ │ │      0xcd, 0x21, 0xf4, 0x6b, 0x40, 0x7c, 0xbb, 0xda,
+│ │ │      0x60, 0x16, 0x6d, 0xfb, 0x0f, 0xc5, 0x81, 0x65,
+│ │ ├── ./opt/ros/jazzy/lib/libautoware_perception_msgs__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 4bbf15a90c5d36e5e8439297ccfa129a51837ce2
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: cda6ce640b1d083f60c08fca52d4419edcf633f4
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 62663135 61393063 35643336 65356538 bf15a90c5d36e5e8
+│ │ │ │ -  0x00000010 34333932 39376363 66613132 39613531 439297ccfa129a51
+│ │ │ │ -  0x00000020 38333763 65322e64 65627567 00000000 837ce2.debug....
+│ │ │ │ -  0x00000030 81829d70                            ...p
+│ │ │ │ +  0x00000000 61366365 36343062 31643038 33663630 a6ce640b1d083f60
+│ │ │ │ +  0x00000010 63303866 63613532 64343431 39656463 c08fca52d4419edc
+│ │ │ │ +  0x00000020 66363333 66342e64 65627567 00000000 f633f4.debug....
+│ │ │ │ +  0x00000030 eeb6cf96                            ....
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 242820    	Blocks: 480        IO Block: 4096   regular file
+│ +  Size: 242892    	Blocks: 480        IO Block: 4096   regular file
+│  Device: 8,1	Links: 1
+│  Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  packer)   Gid: ( 1000/  packer)
+│  
+│ -Modify: 2026-12-03 20:08:06.764056482 +0000
+│ +Modify: 2026-12-03 20:09:33.733071601 +0000

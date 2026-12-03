@@ -1,0 +1,5 @@
+ros-jazzy-pointcloud-to-laserscan (2.0.2-3noble.20261105.112224) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Paul Bovbel <paul@bovbel.com>  Thu, 05 Nov 2026 03:22:24 -0800

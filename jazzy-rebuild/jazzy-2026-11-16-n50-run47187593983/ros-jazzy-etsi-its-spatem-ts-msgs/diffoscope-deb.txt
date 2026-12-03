@@ -1,0 +1,636 @@
+--- /home/runner/work/_temp/out/ros-jazzy-etsi-its-spatem-ts-msgs/official/ros-jazzy-etsi-its-spatem-ts-msgs_3.5.0-1noble.20261105.054950_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-etsi-its-spatem-ts-msgs/io/run1/ros-jazzy-etsi-its-spatem-ts-msgs_3.5.0-1noble.20261105.054950_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 05:49:50.000000 debian-binary
+│ --rw-r--r--   0        0        0    20841 2026-11-05 05:49:50.000000 control.tar.zst
+│ --rw-r--r--   0        0        0   323534 2026-11-05 05:49:50.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0    20815 2026-11-05 05:49:50.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0   323436 2026-11-05 05:49:50.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -20,18 +20,18 @@
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/restriction_class_id__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/speed_confidence_dsrc__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t etsi_its_spatem_ts_msgs__msg__AdvisorySpeedType__EXPECTED_HASH = {1, {
+│ │ │      0xeb, 0x3e, 0x49, 0x4b, 0x4d, 0xe6, 0xa9, 0x3c,
+│ │ │      0xe7, 0xdc, 0x82, 0xd9, 0xee, 0x04, 0x84, 0xf5,
+│ │ │      0xf7, 0xbc, 0xdc, 0xc9, 0x46, 0x3a, 0x61, 0x7c,
+│ │ ├── ./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,20 +19,20 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/restriction_class_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/speed_confidence_dsrc__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t etsi_its_spatem_ts_msgs__msg__AdvisorySpeed__EXPECTED_HASH = {1, {
+│ │ │      0xab, 0xfc, 0x18, 0x1e, 0x54, 0x86, 0x2c, 0x92,
+│ │ │      0x35, 0x0c, 0xa8, 0xf0, 0x96, 0x9c, 0x84, 0x65,
+│ │ │      0x86, 0x31, 0x6b, 0x4f, 0x53, 0xcf, 0xf8, 0x89,
+│ │ ├── ./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/connection_maneuver_assist__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,18 +19,18 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/lane_connection_id__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/wait_on_stopline__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/pedestrian_bicycle_detect__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/lane_connection_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/pedestrian_bicycle_detect__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t etsi_its_spatem_ts_msgs__msg__LaneConnectionID__EXPECTED_HASH = {1, {
+│ │ │      0x57, 0xdc, 0x7f, 0x0d, 0x4e, 0x62, 0x8f, 0x7f,
+│ │ │      0x36, 0x2e, 0x1b, 0x02, 0x24, 0x60, 0x55, 0x64,
+│ │ │      0x0b, 0xfb, 0xb0, 0x6b, 0x45, 0xb3, 0xf1, 0x54,
+│ │ ├── ./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/intersection_reference_id__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_id__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/road_regulator_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_id__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t etsi_its_spatem_ts_msgs__msg__IntersectionID__EXPECTED_HASH = {1, {
+│ │ │      0x5f, 0xec, 0xf2, 0x71, 0x80, 0x3f, 0x71, 0xa0,
+│ │ │      0xf1, 0x79, 0xe7, 0x6b, 0xc8, 0xbc, 0xdb, 0x82,
+│ │ │      0xf9, 0x46, 0x56, 0xfe, 0x58, 0x83, 0x31, 0x88,
+│ │ ├── ./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/intersection_state__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,45 +19,45 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/maneuver_assist_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/pedestrian_bicycle_detect__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/speed_confidence_dsrc__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/signal_group_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/lane_connection_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/d_second__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/connection_maneuver_assist__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/msg_count__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/time_change_details__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_state__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/minute_of_the_year__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_reference_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_event__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/descriptive_name__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_interval_confidence__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/lane_connection_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_phase_state__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_reference_id__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/lane_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/pedestrian_bicycle_detect__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/maneuver_assist_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/speed_confidence_dsrc__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_mark__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/signal_group_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/minute_of_the_year__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/intersection_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/wait_on_stopline__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/road_regulator_id__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/intersection_status_object__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/restriction_class_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_mark__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_interval_confidence__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/connection_maneuver_assist__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/road_regulator_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/wait_on_stopline__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/enabled_lane_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_event__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_state__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/d_second__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/movement_event_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_phase_state__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t etsi_its_spatem_ts_msgs__msg__AdvisorySpeed__EXPECTED_HASH = {1, {
+│ │ │      0xab, 0xfc, 0x18, 0x1e, 0x54, 0x86, 0x2c, 0x92,
+│ │ │      0x35, 0x0c, 0xa8, 0xf0, 0x96, 0x9c, 0x84, 0x65,
+│ │ │      0x86, 0x31, 0x6b, 0x4f, 0x53, 0xcf, 0xf8, 0x89,
+│ │ ├── ./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/intersection_state_list__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,46 +19,46 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/maneuver_assist_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/pedestrian_bicycle_detect__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/speed_confidence_dsrc__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/signal_group_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/lane_connection_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/d_second__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/connection_maneuver_assist__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/msg_count__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/time_change_details__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/minute_of_the_year__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_state__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_reference_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_event__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/descriptive_name__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_interval_confidence__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_state__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/lane_connection_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_phase_state__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_reference_id__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/lane_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/pedestrian_bicycle_detect__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/maneuver_assist_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/speed_confidence_dsrc__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_mark__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/signal_group_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/minute_of_the_year__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/intersection_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/wait_on_stopline__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/road_regulator_id__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/intersection_status_object__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/restriction_class_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_state__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_interval_confidence__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_mark__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/connection_maneuver_assist__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/road_regulator_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/wait_on_stopline__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/enabled_lane_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_event__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_state__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/d_second__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/movement_event_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_phase_state__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t etsi_its_spatem_ts_msgs__msg__AdvisorySpeed__EXPECTED_HASH = {1, {
+│ │ │      0xab, 0xfc, 0x18, 0x1e, 0x54, 0x86, 0x2c, 0x92,
+│ │ │      0x35, 0x0c, 0xa8, 0xf0, 0x96, 0x9c, 0x84, 0x65,
+│ │ │      0x86, 0x31, 0x6b, 0x4f, 0x53, 0xcf, 0xf8, 0x89,
+│ │ ├── ./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/maneuver_assist_list__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,19 +19,19 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/wait_on_stopline__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/pedestrian_bicycle_detect__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/connection_maneuver_assist__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/pedestrian_bicycle_detect__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/lane_connection_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/wait_on_stopline__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t etsi_its_spatem_ts_msgs__msg__ConnectionManeuverAssist__EXPECTED_HASH = {1, {
+│ │ │      0x79, 0x7f, 0xb8, 0x5b, 0x6f, 0xca, 0x4a, 0x63,
+│ │ │      0x2d, 0x56, 0xf2, 0xd3, 0xcc, 0x2a, 0xca, 0x77,
+│ │ │      0x4e, 0xa4, 0x86, 0x04, 0x5c, 0x1a, 0x86, 0x6f,
+│ │ ├── ./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/movement_event__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,24 +19,24 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/restriction_class_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/speed_confidence_dsrc__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_change_details__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/restriction_class_id__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/time_mark__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/time_interval_confidence__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/speed_confidence_dsrc__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_change_details__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/movement_phase_state__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t etsi_its_spatem_ts_msgs__msg__AdvisorySpeed__EXPECTED_HASH = {1, {
+│ │ │      0xab, 0xfc, 0x18, 0x1e, 0x54, 0x86, 0x2c, 0x92,
+│ │ │      0x35, 0x0c, 0xa8, 0xf0, 0x96, 0x9c, 0x84, 0x65,
+│ │ ├── ./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/movement_event_list__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,25 +19,25 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/restriction_class_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_mark__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_interval_confidence__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/speed_confidence_dsrc__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/time_change_details__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/movement_event__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_mark__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_interval_confidence__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/movement_phase_state__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t etsi_its_spatem_ts_msgs__msg__AdvisorySpeed__EXPECTED_HASH = {1, {
+│ │ │      0xab, 0xfc, 0x18, 0x1e, 0x54, 0x86, 0x2c, 0x92,
+│ │ │      0x35, 0x0c, 0xa8, 0xf0, 0x96, 0x9c, 0x84, 0x65,
+│ │ ├── ./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/movement_list__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,35 +19,35 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/maneuver_assist_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/connection_maneuver_assist__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_change_details__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/descriptive_name__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_interval_confidence__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/lane_connection_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_phase_state__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/pedestrian_bicycle_detect__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/maneuver_assist_list__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/speed_confidence_dsrc__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/signal_group_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/lane_connection_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_change_details__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_state__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_event__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/descriptive_name__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/wait_on_stopline__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_mark__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/signal_group_id__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/restriction_class_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_mark__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_interval_confidence__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/connection_maneuver_assist__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/wait_on_stopline__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_event__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_state__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/movement_event_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_phase_state__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t etsi_its_spatem_ts_msgs__msg__AdvisorySpeed__EXPECTED_HASH = {1, {
+│ │ │      0xab, 0xfc, 0x18, 0x1e, 0x54, 0x86, 0x2c, 0x92,
+│ │ │      0x35, 0x0c, 0xa8, 0xf0, 0x96, 0x9c, 0x84, 0x65,
+│ │ │      0x86, 0x31, 0x6b, 0x4f, 0x53, 0xcf, 0xf8, 0x89,
+│ │ ├── ./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/movement_state__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,34 +19,34 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/maneuver_assist_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/connection_maneuver_assist__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_change_details__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/descriptive_name__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_interval_confidence__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/lane_connection_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_phase_state__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/pedestrian_bicycle_detect__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/maneuver_assist_list__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/speed_confidence_dsrc__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/signal_group_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/lane_connection_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_change_details__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_event__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/descriptive_name__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/wait_on_stopline__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_mark__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/signal_group_id__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/restriction_class_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_mark__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_interval_confidence__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/connection_maneuver_assist__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/wait_on_stopline__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_event__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/movement_event_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_phase_state__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t etsi_its_spatem_ts_msgs__msg__AdvisorySpeed__EXPECTED_HASH = {1, {
+│ │ │      0xab, 0xfc, 0x18, 0x1e, 0x54, 0x86, 0x2c, 0x92,
+│ │ │      0x35, 0x0c, 0xa8, 0xf0, 0x96, 0x9c, 0x84, 0x65,
+│ │ │      0x86, 0x31, 0x6b, 0x4f, 0x53, 0xcf, 0xf8, 0x89,
+│ │ ├── ./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/spat__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,47 +19,47 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/maneuver_assist_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/pedestrian_bicycle_detect__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/speed_confidence_dsrc__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/signal_group_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/lane_connection_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/d_second__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/connection_maneuver_assist__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/msg_count__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/time_change_details__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/minute_of_the_year__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_state__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_reference_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_event__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/descriptive_name__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_interval_confidence__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_state__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/lane_connection_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_phase_state__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_reference_id__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/lane_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/pedestrian_bicycle_detect__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/maneuver_assist_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/speed_confidence_dsrc__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_mark__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/signal_group_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/minute_of_the_year__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/intersection_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/wait_on_stopline__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_state_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/road_regulator_id__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/intersection_status_object__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/restriction_class_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_state__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_interval_confidence__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_mark__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/connection_maneuver_assist__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/road_regulator_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/wait_on_stopline__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/enabled_lane_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_event__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_state_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_state__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/d_second__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/movement_event_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_phase_state__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t etsi_its_spatem_ts_msgs__msg__AdvisorySpeed__EXPECTED_HASH = {1, {
+│ │ │      0xab, 0xfc, 0x18, 0x1e, 0x54, 0x86, 0x2c, 0x92,
+│ │ │      0x35, 0x0c, 0xa8, 0xf0, 0x96, 0x9c, 0x84, 0x65,
+│ │ │      0x86, 0x31, 0x6b, 0x4f, 0x53, 0xcf, 0xf8, 0x89,
+│ │ ├── ./opt/ros/jazzy/include/etsi_its_spatem_ts_msgs/etsi_its_spatem_ts_msgs/msg/detail/spatem__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,50 +19,50 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/maneuver_assist_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/pedestrian_bicycle_detect__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/speed_confidence_dsrc__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/signal_group_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/lane_connection_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/d_second__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/connection_maneuver_assist__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/msg_count__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/spat__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/time_change_details__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/minute_of_the_year__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_state__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_reference_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_event__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/descriptive_name__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_interval_confidence__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_state__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/lane_connection_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_phase_state__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_reference_id__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/lane_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/wait_on_stopline__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_state_list__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/its_pdu_header__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/station_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/road_regulator_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/pedestrian_bicycle_detect__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/maneuver_assist_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/speed_confidence_dsrc__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/zone_length__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/time_mark__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/signal_group_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/minute_of_the_year__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/spat__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_id__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/intersection_status_object__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/speed_advice__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/restriction_class_id__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_state__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_interval_confidence__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/time_mark__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/connection_maneuver_assist__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/road_regulator_id__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/wait_on_stopline__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/enabled_lane_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/advisory_speed_type__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_event__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/intersection_state_list__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/movement_state__functions.h"
+│ │ │ +#include "etsi_its_spatem_ts_msgs/msg/detail/d_second__functions.h"
+│ │ │  #include "etsi_its_spatem_ts_msgs/msg/detail/movement_event_list__functions.h"
+│ │ │ -#include "etsi_its_spatem_ts_msgs/msg/detail/movement_phase_state__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t etsi_its_spatem_ts_msgs__msg__AdvisorySpeed__EXPECTED_HASH = {1, {
+│ │ │      0xab, 0xfc, 0x18, 0x1e, 0x54, 0x86, 0x2c, 0x92,
+│ │ │      0x35, 0x0c, 0xa8, 0xf0, 0x96, 0x9c, 0x84, 0x65,
+│ │ │      0x86, 0x31, 0x6b, 0x4f, 0x53, 0xcf, 0xf8, 0x89,
+│ │ ├── ./opt/ros/jazzy/lib/libetsi_its_spatem_ts_msgs__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 063b494ac0df96065321a3c340baf2b490e26ac7
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: bc4b724e7b6971d6cb323563a8cf3ba6126830e0
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 33623439 34616330 64663936 30363533 3b494ac0df960653
+│ │ │ │ -  0x00000010 32316133 63333430 62616632 62343930 21a3c340baf2b490
+│ │ │ │ -  0x00000020 65323661 63372e64 65627567 00000000 e26ac7.debug....
+│ │ │ │ -  0x00000030 d81b5f22                            .._"
+│ │ │ │ +  0x00000000 34623732 34653762 36393731 64366362 4b724e7b6971d6cb
+│ │ │ │ +  0x00000010 33323335 36336138 63663362 61363132 323563a8cf3ba612
+│ │ │ │ +  0x00000020 36383330 65302e64 65627567 00000000 6830e0.debug....
+│ │ │ │ +  0x00000030 2d67c86f                            -g.o
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 344568    	Blocks: 680        IO Block: 4096   regular file
+│ +  Size: 344444    	Blocks: 680        IO Block: 4096   regular file
+│  Device: 8,1	Links: 1
+│ -Access: (0644/-rw-r--r--)  Uid: ( 1001/  runner)   Gid: ( 1001/  runner)
+│ +Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  packer)   Gid: ( 1000/  packer)
+│  
+│ -Modify: 2026-12-03 20:00:24.212349995 +0000
+│ +Modify: 2026-12-03 20:09:46.379944693 +0000

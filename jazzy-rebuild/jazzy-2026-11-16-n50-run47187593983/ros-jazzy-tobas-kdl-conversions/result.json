@@ -1,0 +1,17 @@
+{
+ "deb": "ros-jazzy-tobas-kdl-conversions",
+ "version": "2.16.9-1noble.20261105.063551",
+ "snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "prep_failed",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T063551Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 29,
+ "env_seconds": 0,
+ "build_seconds": 0,
+ "builddeps": null
+}
