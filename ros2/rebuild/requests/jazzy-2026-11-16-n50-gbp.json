@@ -1,0 +1,139 @@
+{
+  "name": "jazzy-2026-11-16-n50-gbp",
+  "created": "2026-12-03",
+  "distro": "jazzy",
+  "codename": "noble",
+  "arch": "amd64",
+  "snapshot": "2026-11-16",
+  "repeat": true,
+  "note": "повтор пакетов выборки jazzy-2026-11-16-n50, не собранных в прогоне 47187593983 из-за ошибки инструмента: для сборки пакета исходников из тега не хватало debhelper",
+  "sampling": {
+    "population": "пакеты ros-jazzy-* снимка 2026-11-16 (amd64), выпущенные в rosdistro на теге jazzy/2026-11-16, без -dbgsym",
+    "strata_rule": "vendor — имя содержит vendor; interfaces — Depends содержит ros-jazzy-rosidl-default-runtime или rosidl-typesupport; compiled — Depends содержит libc6, libstdc++6 или libgcc-s1; python — Depends содержит python3; other — остальные",
+    "population_sizes": {
+      "compiled": 1123,
+      "interfaces": 386,
+      "other": 729,
+      "python": 149,
+      "vendor": 77
+    },
+    "allocation": {
+      "vendor": 1,
+      "interfaces": 8,
+      "other": 15,
+      "compiled": 23,
+      "python": 3
+    },
+    "seed_text": "ros2-pilot stage 2: jazzy snapshot 2026-11-16 amd64, n=50",
+    "seed": "5a3cddfc8524b10b78e0d93ab42c3d10355592181d71fcb248f702d2329a9323",
+    "method": "random.Random(seed).sample(sorted(names), k) по слоям в алфавитном порядке слоёв"
+  },
+  "targets": [
+    {
+      "deb": "ros-jazzy-tobas-dummy-pkg",
+      "version": "2.16.9-1noble.20261105.102815",
+      "filename": "pool/main/r/ros-jazzy-tobas-dummy-pkg/ros-jazzy-tobas-dummy-pkg_2.16.9-1noble.20261105.102815_amd64.deb",
+      "sha256": "6571f848a0b2747def702a6697b4470d661338b0877c04e0e432f97173f58838",
+      "size": 28052,
+      "dbgsym": {
+        "filename": "pool/main/r/ros-jazzy-tobas-dummy-pkg/ros-jazzy-tobas-dummy-pkg-dbgsym_2.16.9-1noble.20261105.102815_amd64.deb",
+        "sha256": "fe5effeb621d960463972f0aed87cd233bb96034d49bab61d720f7c264e9c2cc",
+        "size": 874236
+      },
+      "rosdistro_version": "2.16.9-1",
+      "release_url": "https://github.com/ros2-gbp/tobas-release.git",
+      "repo": "tobas",
+      "package": "tobas_dummy_pkg",
+      "stratum": "compiled",
+      "same_version_at_head": false
+    },
+    {
+      "deb": "ros-jazzy-microstrain-inertial-driver",
+      "version": "4.10.0-2noble.20261105.153220",
+      "filename": "pool/main/r/ros-jazzy-microstrain-inertial-driver/ros-jazzy-microstrain-inertial-driver_4.10.0-2noble.20261105.153220_amd64.deb",
+      "sha256": "50263a8c9ef105c7e03cca7df9b53b1a088bc83f9029bcdb2070e7f372c02ab0",
+      "size": 1296724,
+      "dbgsym": {
+        "filename": "pool/main/r/ros-jazzy-microstrain-inertial-driver/ros-jazzy-microstrain-inertial-driver-dbgsym_4.10.0-2noble.20261105.153220_amd64.deb",
+        "sha256": "186ce321fa610d8f8c1b551cfceb8f2c50e02fff7b1c5b95cf2da39731867fb0",
+        "size": 37750050
+      },
+      "rosdistro_version": "4.10.0-2",
+      "release_url": "https://github.com/ros2-gbp/microstrain_inertial-release.git",
+      "repo": "microstrain_inertial",
+      "package": "microstrain_inertial_driver",
+      "stratum": "interfaces",
+      "same_version_at_head": false
+    },
+    {
+      "deb": "ros-jazzy-mola-demos",
+      "version": "3.4.0-1noble.20261102.180230",
+      "filename": "pool/main/r/ros-jazzy-mola-demos/ros-jazzy-mola-demos_3.4.0-1noble.20261102.180230_amd64.deb",
+      "sha256": "eb6860c44b60e94f5d7efbb0a2c457a531c3307d87ddb5608d107efd397e6b30",
+      "size": 27674,
+      "dbgsym": null,
+      "rosdistro_version": "3.4.0-1",
+      "release_url": "https://github.com/ros2-gbp/mola-release.git",
+      "repo": "mola",
+      "package": "mola_demos",
+      "stratum": "other",
+      "same_version_at_head": false
+    },
+    {
+      "deb": "ros-jazzy-tobas-kdl-conversions",
+      "version": "2.16.9-1noble.20261105.063551",
+      "filename": "pool/main/r/ros-jazzy-tobas-kdl-conversions/ros-jazzy-tobas-kdl-conversions_2.16.9-1noble.20261105.063551_amd64.deb",
+      "sha256": "66a30017eac7def25be5af641d1f50c9ed8afc2888735dbf25c01474679c2954",
+      "size": 15810,
+      "dbgsym": null,
+      "rosdistro_version": "2.16.9-1",
+      "release_url": "https://github.com/ros2-gbp/tobas-release.git",
+      "repo": "tobas",
+      "package": "tobas_kdl_conversions",
+      "stratum": "other",
+      "same_version_at_head": false
+    },
+    {
+      "deb": "ros-jazzy-tobas-ssh-client",
+      "version": "2.16.9-1noble.20261105.150620",
+      "filename": "pool/main/r/ros-jazzy-tobas-ssh-client/ros-jazzy-tobas-ssh-client_2.16.9-1noble.20261105.150620_amd64.deb",
+      "sha256": "0afa0412acf6ecaa81651065435260789be7da96e1fab96d86ed33dea1b1410e",
+      "size": 91960,
+      "dbgsym": null,
+      "rosdistro_version": "2.16.9-1",
+      "release_url": "https://github.com/ros2-gbp/tobas-release.git",
+      "repo": "tobas",
+      "package": "tobas_ssh_client",
+      "stratum": "other",
+      "same_version_at_head": false
+    },
+    {
+      "deb": "ros-jazzy-tracetools-trace",
+      "version": "8.2.6-1noble.20260603.150725",
+      "filename": "pool/main/r/ros-jazzy-tracetools-trace/ros-jazzy-tracetools-trace_8.2.6-1noble.20260603.150725_amd64.deb",
+      "sha256": "289f4acc48da6677bc65077562ece2660f53b2caf4016ae043f8a323805add53",
+      "size": 30676,
+      "dbgsym": null,
+      "rosdistro_version": "8.2.6-1",
+      "release_url": "https://github.com/ros2-gbp/ros2_tracing-release.git",
+      "repo": "ros2_tracing",
+      "package": "tracetools_trace",
+      "stratum": "other",
+      "same_version_at_head": false
+    },
+    {
+      "deb": "ros-jazzy-ros2ai",
+      "version": "0.1.3-4noble.20261105.124938",
+      "filename": "pool/main/r/ros-jazzy-ros2ai/ros-jazzy-ros2ai_0.1.3-4noble.20261105.124938_amd64.deb",
+      "sha256": "3ca610f8aa427cd971f5bf5507377c4740f1f078664e7aba0e619c816725d5aa",
+      "size": 24276,
+      "dbgsym": null,
+      "rosdistro_version": "0.1.3-4",
+      "release_url": "https://github.com/ros2-gbp/ros2ai-release.git",
+      "repo": "ros2ai",
+      "package": "ros2ai",
+      "stratum": "python",
+      "same_version_at_head": false
+    }
+  ]
+}

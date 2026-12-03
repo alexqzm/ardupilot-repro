@@ -26,7 +26,9 @@ if apt-get source --download-only --only-source "$DEB=$SRCVER"; then
 else
     # пакета исходников этой версии в building уже нет: собрать его заново, как задание sourcedeb фермы
     echo gbp > /io/source_from
-    apt-get install -q -y --no-install-recommends git git-buildpackage ca-certificates
+    # набор пакетов задания sourcedeb фермы (templates/release/deb/sourcepkg_task.Dockerfile.em),
+    # кроме модулей ROS на Python, нужных только её сценариям; с рекомендуемыми, как у фермы
+    apt-get install -q -y debhelper dh-cargo dpkg dpkg-dev git git-buildpackage python3-yaml ca-certificates
     TAG="debian/${DEB}_${ROSVER}_${CODENAME}"
     git clone --branch "$TAG" --depth 1 --no-single-branch "$RELEASE_URL" /tmp/sources
     cd /tmp/sources

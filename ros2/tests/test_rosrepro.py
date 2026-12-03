@@ -140,3 +140,29 @@ def test_release_tags():
           "https://x/g.git": {"ok": False, "error": "not found", "refs": {}}}
     st = [r["status"] for r in archive.release_tags(rel, ls, "noble")]
     assert st == ["repo_unavailable", "ok", "no_debian_tag"]
+
+
+from rosrepro import rebuilds  # noqa: E402
+
+
+def test_rebuild_outcome_and_determinism():
+    ok = {"status": "ok", "main": {"ours": "a", "identical": True}, "dbgsym": {"identical": True},
+          "repeat": {"identical_to_run1": True}}
+    assert rebuilds.outcome(ok) == "bitwise" and rebuilds.determinism(ok) == "deterministic"
+    assert rebuilds.outcome({**ok, "dbgsym": {"identical": False}}) == "deb_only"
+    assert rebuilds.outcome({**ok, "main": {"ours": "b", "identical": False}}) == "differs"
+    assert rebuilds.outcome({"status": "build_failed"}) == "failed"
+    nd = {**ok, "repeat": {"identical_to_run1": False}, "hashseed": {"run3_identical_to_run4": True}}
+    assert rebuilds.determinism(nd) == "hashseed"
+    assert rebuilds.determinism({**nd, "hashseed": {"run3_identical_to_run4": False}}) == "nondeterministic"
+
+
+def test_differing_files_and_wilson():
+    text = ("├── data.tar.zst\n│ ├── data.tar\n│ │ ├── ./opt/ros/jazzy/lib/libx.so\n"
+            "│ │ ├── ./opt/ros/jazzy/include/x/msg/detail/a__description.c\n│ │ │┄ Ordering differences only\n"
+            "├── control.tar.zst\n│ ├── control.tar\n│ │ ├── ./md5sums\n")
+    files = rebuilds.differing_files(text)
+    assert files == ["./opt/ros/jazzy/include/x/msg/detail/a__description.c", "./opt/ros/jazzy/lib/libx.so"]
+    assert [rebuilds.file_class(f) for f in files] == ["generated_source", "elf"]
+    lo, hi = rebuilds.wilson(46, 48)
+    assert round(lo, 4) == 0.8602 and round(hi, 4) == 0.9885
