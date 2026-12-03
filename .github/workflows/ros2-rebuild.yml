@@ -59,10 +59,7 @@ jobs:
         if: always()
         with:
           name: rebuild-${{ matrix.deb }}
-          path: |
-            ${{ runner.temp }}/out/${{ matrix.deb }}
-            !${{ runner.temp }}/out/${{ matrix.deb }}/work
-            !${{ runner.temp }}/out/${{ matrix.deb }}/apt
+          path: ${{ runner.temp }}/out/${{ matrix.deb }}
           retention-days: 90
           if-no-files-found: warn
 

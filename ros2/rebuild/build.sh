@@ -15,6 +15,9 @@ set -x
 . /io/env
 export DEBIAN_FRONTEND=noninteractive
 
+# в образе ubuntu есть docker-clean: он удаляет скачанные пакеты после каждого apt-get update/install
+# и стёр бы предзагруженный кэш; на содержимое сборки это не влияет
+rm -f /etc/apt/apt.conf.d/docker-clean
 echo "APT::Snapshot \"$UBUNTU_SNAPSHOT\";" > /etc/apt/apt.conf.d/50snapshot
 printf 'Acquire::Retries "8";\nAcquire::http::Timeout "60";\nAcquire::https::Timeout "60";\n' > /etc/apt/apt.conf.d/80retries
 # snapshot.ubuntu.com — только HTTPS, а в базовом образе нет ca-certificates: apt берёт корневые

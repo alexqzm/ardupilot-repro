@@ -30,7 +30,8 @@ def read(path, default=None):
 
 
 def find(directory, prefix):
-    hits = sorted(glob.glob(os.path.join(directory, prefix + "*")))
+    """Пакет .deb или .ddeb с этим началом имени (не .buildinfo и не .changes)."""
+    hits = sorted(p for p in glob.glob(os.path.join(directory, prefix + "*")) if p.endswith((".deb", ".ddeb")))
     return hits[0] if hits else None
 
 

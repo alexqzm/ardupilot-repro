@@ -7,7 +7,10 @@ set -euo pipefail
 TARGET=$(realpath "$1")
 OUT=$(realpath -m "$2")
 HERE=$(cd "$(dirname "$0")" && pwd)
-mkdir -p "$OUT"/{official,io,work}
+# каталог сборки и кэш apt — рядом с $OUT, а не внутри: их файлы принадлежат root и buildfarm
+WORK="$OUT.work"
+APT_DIR="$OUT.apt"
+mkdir -p "$OUT"/{official,io} "$WORK"
 j() { jq -r "$1" "$TARGET"; }
 
 DEB=$(j .deb); VER=$(j .version); SNAP=$(j .snapshot); ARCH=$(j .arch)
@@ -66,11 +69,10 @@ REPEAT='$(j 'if .repeat then 1 else 0 end')'
 EOF
 cp "$TARGET" "$OUT/io/target.json"
 
-APT_DIR="$OUT/apt"
 mkdir -p "$APT_DIR/lists" "$APT_DIR/archives/partial"
 run() {   # $1 — сценарий в контейнере, $2 — журнал, $3 — фаза
     docker run --rm --network=host -e PHASE="${3:-}" \
-        -v "$HERE:/rebuild:ro" -v "$OUT/io:/io" -v "$OUT/work:/tmp/binarydeb" \
+        -v "$HERE:/rebuild:ro" -v "$OUT/io:/io" -v "$WORK:/tmp/binarydeb" \
         -v /etc/ssl/certs/ca-certificates.crt:/host-ca.crt:ro \
         -v "$APT_DIR/lists:/var/lib/apt/lists" -v "$APT_DIR/archives:/var/cache/apt/archives" \
         "$IMG" bash "/rebuild/$1" 2>&1 | tee "$OUT/$2"
@@ -78,7 +80,7 @@ run() {   # $1 — сценарий в контейнере, $2 — журнал
 status=ok
 t0=$(date +%s)
 # подготовка — со своим кэшем apt: её пакеты из текущего архива не должны попасть в кэш сборки
-docker run --rm --network=host -v "$HERE:/rebuild:ro" -v "$OUT/io:/io" -v "$OUT/work:/tmp/binarydeb" \
+docker run --rm --network=host -v "$HERE:/rebuild:ro" -v "$OUT/io:/io" -v "$WORK:/tmp/binarydeb" \
     "$IMG" bash /rebuild/prep.sh 2>&1 | tee "$OUT/prep.log" || status=prep_failed
 t1=$(date +%s)
 if [ "$status" = ok ]; then
