@@ -1,0 +1,61 @@
+{
+  "name": "jazzy-2026-11-16-n50-gbp2",
+  "created": "2026-12-03",
+  "distro": "jazzy",
+  "codename": "noble",
+  "arch": "amd64",
+  "snapshot": "2026-11-16",
+  "repeat": true,
+  "note": "повтор двух пакетов Python выборки jazzy-2026-11-16-n50, не собранных и в прогоне 47197581716: для сборки пакета исходников из тега не хватало dh-python (в образе задания sourcedeb фермы он есть)",
+  "sampling": {
+    "population": "пакеты ros-jazzy-* снимка 2026-11-16 (amd64), выпущенные в rosdistro на теге jazzy/2026-11-16, без -dbgsym",
+    "strata_rule": "vendor — имя содержит vendor; interfaces — Depends содержит ros-jazzy-rosidl-default-runtime или rosidl-typesupport; compiled — Depends содержит libc6, libstdc++6 или libgcc-s1; python — Depends содержит python3; other — остальные",
+    "population_sizes": {
+      "compiled": 1123,
+      "interfaces": 386,
+      "other": 729,
+      "python": 149,
+      "vendor": 77
+    },
+    "allocation": {
+      "vendor": 1,
+      "interfaces": 8,
+      "other": 15,
+      "compiled": 23,
+      "python": 3
+    },
+    "seed_text": "ros2-pilot stage 2: jazzy snapshot 2026-11-16 amd64, n=50",
+    "seed": "5a3cddfc8524b10b78e0d93ab42c3d10355592181d71fcb248f702d2329a9323",
+    "method": "random.Random(seed).sample(sorted(names), k) по слоям в алфавитном порядке слоёв"
+  },
+  "targets": [
+    {
+      "deb": "ros-jazzy-tracetools-trace",
+      "version": "8.2.6-1noble.20260603.150725",
+      "filename": "pool/main/r/ros-jazzy-tracetools-trace/ros-jazzy-tracetools-trace_8.2.6-1noble.20260603.150725_amd64.deb",
+      "sha256": "289f4acc48da6677bc65077562ece2660f53b2caf4016ae043f8a323805add53",
+      "size": 30676,
+      "dbgsym": null,
+      "rosdistro_version": "8.2.6-1",
+      "release_url": "https://github.com/ros2-gbp/ros2_tracing-release.git",
+      "repo": "ros2_tracing",
+      "package": "tracetools_trace",
+      "stratum": "other",
+      "same_version_at_head": false
+    },
+    {
+      "deb": "ros-jazzy-ros2ai",
+      "version": "0.1.3-4noble.20261105.124938",
+      "filename": "pool/main/r/ros-jazzy-ros2ai/ros-jazzy-ros2ai_0.1.3-4noble.20261105.124938_amd64.deb",
+      "sha256": "3ca610f8aa427cd971f5bf5507377c4740f1f078664e7aba0e619c816725d5aa",
+      "size": 24276,
+      "dbgsym": null,
+      "rosdistro_version": "0.1.3-4",
+      "release_url": "https://github.com/ros2-gbp/ros2ai-release.git",
+      "repo": "ros2ai",
+      "package": "ros2ai",
+      "stratum": "python",
+      "same_version_at_head": false
+    }
+  ]
+}
