@@ -56,7 +56,10 @@ The full tables are in [`docs/results.md`](docs/results.md) (in Russian).
   `firmware-version.txt` next to them says OFFICIAL. A rebuild from the commit that the server
   names matches: the image is what that commit builds into, which does not show that this commit is
   the release. None of the 8 boards built from the tag matched, so the commit in `git-version.txt`
-  has to be compared with the tag.
+  has to be compared with the tag. In the manifest of 3 December 2026 the archive is unchanged; the
+  other releases of the study and release 4.7.3 match their tags
+  ([`results/archive-tags`](results/archive-tags/)). Reported to the developers in
+  [ArduPilot/ardupilot#35526](https://github.com/ArduPilot/ardupilot/issues/35526).
 
 ## How it works
 
@@ -131,7 +134,8 @@ aprepro run plans/study-2026-11.json --group Copter-4.5.7 --board Pixhawk6X \
 Other commands: `aprepro show file.apj` shows the metadata, digests and the version embedded in
 the image; `aprepro compare official.apj rebuilt.apj` compares two files; `aprepro plan` makes a
 new plan from a fresh manifest; `aprepro attest` reissues the rebuild attestations from stored
-results without rebuilding.
+results without rebuilding; `aprepro archive --manifest file` compares the commits of the archived
+firmware with the release tags.
 
 ### Verifying a signed attestation
 
