@@ -1,7 +1,8 @@
 # Пилот ROS 2, этап 1: сбор данных для сверки архива Jazzy с метаданными выпуска (см. ros2/README.md).
 # Источники: rosdistro (теги синхронизаций), packages.ros.org (main и testing), snapshots.ros.org,
 # теги репозиториев выпуска. Подписи InRelease проверяются gpgv, хеши Packages.gz — по InRelease.
-# Данные — артефакт ros2-archive-jazzy; в репозиторий их переносит автор.
+# Данные — артефакт ros2-archive-jazzy и коммит в ветку ros2-data (каталог jazzy/<дата>-run<номер прогона>):
+# артефакт хранится 90 дней, ветка — пока её не удалят.
 # Запуск: push в ветку ros2-pilot с изменением сборщика или этого файла (вручную — только с main).
 name: ros2-collect
 
@@ -21,6 +22,8 @@ jobs:
   collect:
     runs-on: ubuntu-24.04
     timeout-minutes: 60
+    permissions:
+      contents: write      # только для коммита данных в ветку ros2-data
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -42,3 +45,31 @@ jobs:
           path: ${{ runner.temp }}/ros2-archive
           retention-days: 90
           if-no-files-found: error
+      - name: Данные — в ветку ros2-data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          OUT="$RUNNER_TEMP/ros2-archive"
+          STAMP=$(python -c "import json, sys; print(json.load(open(sys.argv[1]))['started'][:10])" "$OUT/meta.json")
+          DEST="jazzy/${STAMP}-run${GITHUB_RUN_ID}"
+          git init -q "$RUNNER_TEMP/data"
+          cd "$RUNNER_TEMP/data"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898181+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git fetch -q --depth=1 origin ros2-data; then
+            git checkout -q -b ros2-data FETCH_HEAD
+          else
+            git checkout -q --orphan ros2-data
+            printf '%s\n' "# ros2-data" "" \
+              "Сырые данные пилота ROS 2 (ветка ros2-pilot, ros2/README.md): каталоги <дистрибутив>/<дата>-run<прогон>," \
+              "каждый — вывод python -m rosrepro.collect одного прогона workflow ros2-collect (см. meta.json)." > README.md
+            git add README.md
+          fi
+          mkdir -p "$DEST"
+          cp -a "$OUT"/. "$DEST"/
+          git add "$DEST"
+          git commit -q -m "ros2-collect: jazzy, ${STAMP}, прогон ${GITHUB_RUN_ID}" -m "Сборщик: ${GITHUB_REPOSITORY}@${GITHUB_SHA}"
+          git push -q origin HEAD:refs/heads/ros2-data
+          echo "данные: ветка ros2-data, каталог ${DEST}"
