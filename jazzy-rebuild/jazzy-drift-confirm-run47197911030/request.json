@@ -1,0 +1,57 @@
+{
+ "distro": "jazzy",
+ "codename": "noble",
+ "arch": "amd64",
+ "snapshot": "2026-11-16",
+ "repeat": true,
+ "name": "jazzy-drift-confirm",
+ "created": "2026-12-03",
+ "note": "проверка: три пакета выборки n50, не совпавшие из-за сдвига зависимостей (в окружении из снимка 2026-11-16 16 пакетов ROS собраны позже официального пакета), пересобираются против снимка 2026-04-13 — первого после официальной сборки, в котором та же сборка пакета и все зависимости ROS собраны раньше неё",
+ "targets": [
+  {
+   "deb": "ros-jazzy-asio-cmake-module",
+   "version": "1.2.0-4noble.20260225.232707",
+   "filename": "pool/main/r/ros-jazzy-asio-cmake-module/ros-jazzy-asio-cmake-module_1.2.0-4noble.20260225.232707_amd64.deb",
+   "sha256": "bc261fdb32a0d0679a107dc56cadf433dcfd82f393ab98f0b795ab43aca95e7d",
+   "size": 5936,
+   "dbgsym": null,
+   "rosdistro_version": "1.2.0-4",
+   "release_url": "https://github.com/ros2-gbp/transport_drivers-release.git",
+   "repo": "transport_drivers",
+   "package": "asio_cmake_module",
+   "stratum": "other",
+   "same_version_at_head": true,
+   "ros_snapshot": "2026-04-13"
+  },
+  {
+   "deb": "ros-jazzy-ecl-build",
+   "version": "1.0.3-5noble.20260225.234942",
+   "filename": "pool/main/r/ros-jazzy-ecl-build/ros-jazzy-ecl-build_1.0.3-5noble.20260225.234942_amd64.deb",
+   "sha256": "08a1aae30f1d07ebc3eb16f0084033f9eb924f42115bc250bfb75bbf1c16d8fa",
+   "size": 39338,
+   "dbgsym": null,
+   "rosdistro_version": "1.0.3-5",
+   "release_url": "https://github.com/ros2-gbp/ecl_tools-release.git",
+   "repo": "ecl_tools",
+   "package": "ecl_build",
+   "stratum": "other",
+   "same_version_at_head": true,
+   "ros_snapshot": "2026-04-13"
+  },
+  {
+   "deb": "ros-jazzy-tinyxml2-vendor",
+   "version": "0.9.2-1noble.20260225.230621",
+   "filename": "pool/main/r/ros-jazzy-tinyxml2-vendor/ros-jazzy-tinyxml2-vendor_0.9.2-1noble.20260225.230621_amd64.deb",
+   "sha256": "6dd807075762d983214775c2e07f2da3170ed5e6bffee23dace3121c2eedc05b",
+   "size": 6798,
+   "dbgsym": null,
+   "rosdistro_version": "0.9.2-1",
+   "release_url": "https://github.com/ros2-gbp/tinyxml2_vendor-release.git",
+   "repo": "tinyxml2_vendor",
+   "package": "tinyxml2_vendor",
+   "stratum": "vendor",
+   "same_version_at_head": true,
+   "ros_snapshot": "2026-04-13"
+  }
+ ]
+}
