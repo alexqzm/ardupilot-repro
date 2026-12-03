@@ -1,0 +1,271 @@
+--- /home/runner/work/_temp/out/ros-jazzy-std-msgs/io/run1/ros-jazzy-std-msgs_5.3.8-1noble.20261105.053803_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-std-msgs/io/run2/ros-jazzy-std-msgs_5.3.8-1noble.20261105.053803_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 05:38:04.000000 debian-binary
+│ --rw-r--r--   0        0        0    16833 2026-11-05 05:38:04.000000 control.tar.zst
+│ --rw-r--r--   0        0        0   219047 2026-11-05 05:38:04.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0    16782 2026-11-05 05:38:04.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0   219072 2026-11-05 05:38:04.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/byte_multi_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  #include "std_msgs/msg/detail/multi_array_dimension__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t std_msgs__msg__MultiArrayDimension__EXPECTED_HASH = {1, {
+│ │ │      0x5e, 0x77, 0x3a, 0x60, 0xa4, 0xc7, 0xfc, 0x8a,
+│ │ │      0x54, 0x98, 0x5f, 0x30, 0x7c, 0x78, 0x37, 0xaa,
+│ │ │      0x29, 0x94, 0x25, 0x2a, 0x12, 0x6c, 0x30, 0x19,
+│ │ ├── ./opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/float32_multi_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  #include "std_msgs/msg/detail/multi_array_dimension__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t std_msgs__msg__MultiArrayDimension__EXPECTED_HASH = {1, {
+│ │ │      0x5e, 0x77, 0x3a, 0x60, 0xa4, 0xc7, 0xfc, 0x8a,
+│ │ │      0x54, 0x98, 0x5f, 0x30, 0x7c, 0x78, 0x37, 0xaa,
+│ │ │      0x29, 0x94, 0x25, 0x2a, 0x12, 0x6c, 0x30, 0x19,
+│ │ ├── ./opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/float64_multi_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  #include "std_msgs/msg/detail/multi_array_dimension__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t std_msgs__msg__MultiArrayDimension__EXPECTED_HASH = {1, {
+│ │ │      0x5e, 0x77, 0x3a, 0x60, 0xa4, 0xc7, 0xfc, 0x8a,
+│ │ │      0x54, 0x98, 0x5f, 0x30, 0x7c, 0x78, 0x37, 0xaa,
+│ │ │      0x29, 0x94, 0x25, 0x2a, 0x12, 0x6c, 0x30, 0x19,
+│ │ ├── ./opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/int16_multi_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  #include "std_msgs/msg/detail/multi_array_dimension__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t std_msgs__msg__MultiArrayDimension__EXPECTED_HASH = {1, {
+│ │ │      0x5e, 0x77, 0x3a, 0x60, 0xa4, 0xc7, 0xfc, 0x8a,
+│ │ │      0x54, 0x98, 0x5f, 0x30, 0x7c, 0x78, 0x37, 0xaa,
+│ │ │      0x29, 0x94, 0x25, 0x2a, 0x12, 0x6c, 0x30, 0x19,
+│ │ ├── ./opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/int32_multi_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  #include "std_msgs/msg/detail/multi_array_dimension__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t std_msgs__msg__MultiArrayDimension__EXPECTED_HASH = {1, {
+│ │ │      0x5e, 0x77, 0x3a, 0x60, 0xa4, 0xc7, 0xfc, 0x8a,
+│ │ │      0x54, 0x98, 0x5f, 0x30, 0x7c, 0x78, 0x37, 0xaa,
+│ │ │      0x29, 0x94, 0x25, 0x2a, 0x12, 0x6c, 0x30, 0x19,
+│ │ ├── ./opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/int64_multi_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  #include "std_msgs/msg/detail/multi_array_dimension__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t std_msgs__msg__MultiArrayDimension__EXPECTED_HASH = {1, {
+│ │ │      0x5e, 0x77, 0x3a, 0x60, 0xa4, 0xc7, 0xfc, 0x8a,
+│ │ │      0x54, 0x98, 0x5f, 0x30, 0x7c, 0x78, 0x37, 0xaa,
+│ │ │      0x29, 0x94, 0x25, 0x2a, 0x12, 0x6c, 0x30, 0x19,
+│ │ ├── ./opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/int8_multi_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  #include "std_msgs/msg/detail/multi_array_dimension__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t std_msgs__msg__MultiArrayDimension__EXPECTED_HASH = {1, {
+│ │ │      0x5e, 0x77, 0x3a, 0x60, 0xa4, 0xc7, 0xfc, 0x8a,
+│ │ │      0x54, 0x98, 0x5f, 0x30, 0x7c, 0x78, 0x37, 0xaa,
+│ │ │      0x29, 0x94, 0x25, 0x2a, 0x12, 0x6c, 0x30, 0x19,
+│ │ ├── ./opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/u_int16_multi_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  #include "std_msgs/msg/detail/multi_array_dimension__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t std_msgs__msg__MultiArrayDimension__EXPECTED_HASH = {1, {
+│ │ │      0x5e, 0x77, 0x3a, 0x60, 0xa4, 0xc7, 0xfc, 0x8a,
+│ │ │      0x54, 0x98, 0x5f, 0x30, 0x7c, 0x78, 0x37, 0xaa,
+│ │ │      0x29, 0x94, 0x25, 0x2a, 0x12, 0x6c, 0x30, 0x19,
+│ │ ├── ./opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/u_int32_multi_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  #include "std_msgs/msg/detail/multi_array_dimension__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t std_msgs__msg__MultiArrayDimension__EXPECTED_HASH = {1, {
+│ │ │      0x5e, 0x77, 0x3a, 0x60, 0xa4, 0xc7, 0xfc, 0x8a,
+│ │ │      0x54, 0x98, 0x5f, 0x30, 0x7c, 0x78, 0x37, 0xaa,
+│ │ │      0x29, 0x94, 0x25, 0x2a, 0x12, 0x6c, 0x30, 0x19,
+│ │ ├── ./opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/u_int64_multi_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  #include "std_msgs/msg/detail/multi_array_dimension__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t std_msgs__msg__MultiArrayDimension__EXPECTED_HASH = {1, {
+│ │ │      0x5e, 0x77, 0x3a, 0x60, 0xa4, 0xc7, 0xfc, 0x8a,
+│ │ │      0x54, 0x98, 0x5f, 0x30, 0x7c, 0x78, 0x37, 0xaa,
+│ │ │      0x29, 0x94, 0x25, 0x2a, 0x12, 0x6c, 0x30, 0x19,
+│ │ ├── ./opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/u_int8_multi_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  #include "std_msgs/msg/detail/multi_array_dimension__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/multi_array_layout__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t std_msgs__msg__MultiArrayDimension__EXPECTED_HASH = {1, {
+│ │ │      0x5e, 0x77, 0x3a, 0x60, 0xa4, 0xc7, 0xfc, 0x8a,
+│ │ │      0x54, 0x98, 0x5f, 0x30, 0x7c, 0x78, 0x37, 0xaa,
+│ │ │      0x29, 0x94, 0x25, 0x2a, 0x12, 0x6c, 0x30, 0x19,
+│ │ ├── ./opt/ros/jazzy/lib/libstd_msgs__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: ee9abf5915de81867e858d5f7f1f072bbe9a0608
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: e0567b0c044889d3ca0b0eba5fc0f7227f62e1b5
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 39616266 35393135 64653831 38363765 9abf5915de81867e
+│ │ │ │ -  0x00000010 38353864 35663766 31663037 32626265 858d5f7f1f072bbe
+│ │ │ │ -  0x00000020 39613036 30382e64 65627567 00000000 9a0608.debug....
+│ │ │ │ -  0x00000030 e1e6e6d8                            ....
+│ │ │ │ +  0x00000000 35363762 30633034 34383839 64336361 567b0c044889d3ca
+│ │ │ │ +  0x00000010 30623065 62613566 63306637 32323766 0b0eba5fc0f7227f
+│ │ │ │ +  0x00000020 36326531 62352e64 65627567 00000000 62e1b5.debug....
+│ │ │ │ +  0x00000030 dc94edfa                            ....
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 236074    	Blocks: 464        IO Block: 4096   regular file
+│ +  Size: 236046    	Blocks: 464        IO Block: 4096   regular file
+│  Device: 252,0	Links: 1
+│  Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  ubuntu)   Gid: ( 1000/  ubuntu)
+│  
+│ -Modify: 2026-12-03 19:37:38.181988222 +0000
+│ +Modify: 2026-12-03 19:38:50.265452871 +0000
