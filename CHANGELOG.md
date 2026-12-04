@@ -7,6 +7,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), ver
 
 ## [0.1.3] — 2026-12-04
 
+Zenodo archive of the release: [doi:10.5281/zenodo.24825752](https://doi.org/10.5281/zenodo.24825752).
+
 The data that the paper on rebuilding ArduPilot firmware relies on and that the 0.1.2 archive did
 not contain, and the documentation in English.
 

@@ -1,7 +1,7 @@
 # ardupilot-repro
 
 [![CI](https://github.com/alexqzm/ardupilot-repro/actions/workflows/ci.yml/badge.svg)](https://github.com/alexqzm/ardupilot-repro/actions/workflows/ci.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24742169.svg)](https://doi.org/10.5281/zenodo.24742169)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24825752.svg)](https://doi.org/10.5281/zenodo.24825752)
 
 Reproducibility of the official [ArduPilot](https://ardupilot.org) firmware: can anyone who has
 only the public source code rebuild, bit for bit, the firmware published on
