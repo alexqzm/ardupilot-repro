@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-tf2-eigen-kdl",
+ "version": "0.36.23-1noble.20261105.083803",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T083803Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 17,
+ "env_seconds": 50,
+ "build_seconds": 59,
+ "builddeps": 7,
+ "installed": 451,
+ "installed_ros": 75,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "20ed922aa25df6d43ddd725ec295595573ca12873b6b9d150f70f66485a7586e",
+  "ours": "20ed922aa25df6d43ddd725ec295595573ca12873b6b9d150f70f66485a7586e",
+  "identical": true,
+  "official_size": 15212,
+  "ours_size": 15212
+ },
+ "dbgsym": {
+  "official": "4fb35cce636212a7a11e34263859d8dbdea5522ab5ae586cb938b9d9156798e4",
+  "ours": "4fb35cce636212a7a11e34263859d8dbdea5522ab5ae586cb938b9d9156798e4",
+  "identical": true,
+  "official_size": 88730,
+  "ours_size": 88730
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

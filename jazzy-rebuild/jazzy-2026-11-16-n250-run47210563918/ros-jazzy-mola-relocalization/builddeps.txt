@@ -1,0 +1,9 @@
+apt-src
+cmake
+debhelper
+ros-jazzy-mola-common
+ros-jazzy-mola-pose-list
+ros-jazzy-mp2p-icp
+ros-jazzy-mrpt-maps
+ros-jazzy-mrpt-obs
+ros-jazzy-ros-workspace

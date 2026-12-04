@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-crane-plus-control",
+ "version": "3.0.0-1noble.20261109.140958",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261109T140958Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 9,
+ "env_seconds": 215,
+ "build_seconds": 93,
+ "builddeps": 13,
+ "installed": 1385,
+ "installed_ros": 237,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "bd4d0f603cf270c16cd509d0bfb66307b6680b0fe797631d9c272e9e0aff93dd",
+  "ours": "bd4d0f603cf270c16cd509d0bfb66307b6680b0fe797631d9c272e9e0aff93dd",
+  "identical": true,
+  "official_size": 48108,
+  "ours_size": 48108
+ },
+ "dbgsym": {
+  "official": "4a6b699b11ad2b453f08df526e8048ae46ae969abcb60b3cb43a413917be9130",
+  "ours": "4a6b699b11ad2b453f08df526e8048ae46ae969abcb60b3cb43a413917be9130",
+  "identical": true,
+  "official_size": 711122,
+  "ours_size": 711122
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

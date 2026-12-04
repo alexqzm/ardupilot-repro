@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-topic-monitor",
+ "version": "0.33.11-1noble.20261105.091249",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T091249Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 14,
+ "env_seconds": 39,
+ "build_seconds": 55,
+ "builddeps": 7,
+ "installed": 490,
+ "installed_ros": 93,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "5083023533bae63db01f94e07cc48ff0e0a7e0c1f499f6b1347b58d82432bc3a",
+  "ours": "5083023533bae63db01f94e07cc48ff0e0a7e0c1f499f6b1347b58d82432bc3a",
+  "identical": true,
+  "official_size": 21644,
+  "ours_size": 21644
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

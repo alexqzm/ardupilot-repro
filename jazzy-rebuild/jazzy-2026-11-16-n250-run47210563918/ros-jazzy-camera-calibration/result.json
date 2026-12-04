@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-camera-calibration",
+ "version": "5.0.13-1noble.20261105.093006",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "python",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T093006Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 16,
+ "env_seconds": 62,
+ "build_seconds": 92,
+ "builddeps": 14,
+ "installed": 891,
+ "installed_ros": 103,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "0b1f6e3559a16f0e9bb7602a3e3b0e85140fd057d4d3634dae1303dd8434f36d",
+  "ours": "0b1f6e3559a16f0e9bb7602a3e3b0e85140fd057d4d3634dae1303dd8434f36d",
+  "identical": true,
+  "official_size": 79190,
+  "ours_size": 79190
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

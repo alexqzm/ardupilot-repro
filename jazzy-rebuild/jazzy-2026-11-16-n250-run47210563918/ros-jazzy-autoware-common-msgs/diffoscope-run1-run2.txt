@@ -1,0 +1,193 @@
+--- /home/runner/work/_temp/out/ros-jazzy-autoware-common-msgs/io/run1/ros-jazzy-autoware-common-msgs_1.13.0-1noble.20261105.052956_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-autoware-common-msgs/io/run2/ros-jazzy-autoware-common-msgs_1.13.0-1noble.20261105.052956_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 05:29:56.000000 debian-binary
+│ --rw-r--r--   0        0        0     3237 2026-11-05 05:29:56.000000 control.tar.zst
+│ --rw-r--r--   0        0        0    41036 2026-11-05 05:29:56.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0     3233 2026-11-05 05:29:56.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0    40647 2026-11-05 05:29:56.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./control
+│ │ │ @@ -1,10 +1,10 @@
+│ │ │  Package: ros-jazzy-autoware-common-msgs
+│ │ │  Version: 1.13.0-1noble.20261105.052956
+│ │ │  Architecture: amd64
+│ │ │  Maintainer: "Takagi, Isamu" <isamu.takagi@tier4.jp>
+│ │ │ -Installed-Size: 453
+│ │ │ +Installed-Size: 448
+│ │ │  Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 5.2), ros-jazzy-fastcdr, ros-jazzy-rosidl-default-runtime, ros-jazzy-ros-workspace
+│ │ │  Section: misc
+│ │ │  Priority: optional
+│ │ │  Homepage: https://index.ros.org/p/autoware_common_msgs/#jazzy
+│ │ │  Description: Autoware common messages package.
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── file list
+│ │ │ @@ -15,15 +15,15 @@
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     2550 2026-11-05 05:29:56.000000 ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/detail/response_status__rosidl_typesupport_fastrtps_c.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     2877 2026-11-05 05:29:56.000000 ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/detail/response_status__rosidl_typesupport_fastrtps_cpp.hpp
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1028 2026-11-05 05:29:56.000000 ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/detail/response_status__rosidl_typesupport_introspection_c.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1085 2026-11-05 05:29:56.000000 ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/detail/response_status__rosidl_typesupport_introspection_cpp.hpp
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     2168 2026-11-05 05:29:56.000000 ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/detail/response_status__struct.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     7352 2026-11-05 05:29:56.000000 ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/detail/response_status__struct.hpp
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     3508 2026-11-05 05:29:56.000000 ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/detail/response_status__traits.hpp
+│ │ │ --rw-r--r--   0 root         (0) root         (0)     5980 2026-11-05 05:29:56.000000 ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/detail/response_status__type_support.c
+│ │ │ +-rw-r--r--   0 root         (0) root         (0)      542 2026-11-05 05:29:56.000000 ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/detail/response_status__type_support.c
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     5538 2026-11-05 05:29:56.000000 ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/detail/response_status__type_support.cpp
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1038 2026-11-05 05:29:56.000000 ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/detail/response_status__type_support.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      973 2026-11-05 05:29:56.000000 ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/detail/response_status__type_support.hpp
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      556 2026-11-05 05:29:56.000000 ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/response_status.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      578 2026-11-05 05:29:56.000000 ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/response_status.hpp
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1639 2026-11-05 05:29:56.000000 ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/rosidl_generator_c__visibility_control.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1683 2026-11-05 05:29:56.000000 ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+│ │ ├── ./opt/ros/jazzy/include/autoware_common_msgs/autoware_common_msgs/msg/detail/response_status__type_support.c
+│ │ │ @@ -1,128 +1,19 @@
+│ │ │ -// generated from rosidl_typesupport_introspection_c/resource/idl__type_support.c.em
+│ │ │ +// generated from rosidl_generator_c/resource/idl__type_support.c.em
+│ │ │  // with input from autoware_common_msgs:msg/ResponseStatus.idl
+│ │ │  // generated code does not contain a copyright notice
+│ │ │  
+│ │ │ -#include <stddef.h>
+│ │ │ -#include "autoware_common_msgs/msg/detail/response_status__rosidl_typesupport_introspection_c.h"
+│ │ │ -#include "autoware_common_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h"
+│ │ │ -#include "rosidl_typesupport_introspection_c/field_types.h"
+│ │ │ -#include "rosidl_typesupport_introspection_c/identifier.h"
+│ │ │ -#include "rosidl_typesupport_introspection_c/message_introspection.h"
+│ │ │ -#include "autoware_common_msgs/msg/detail/response_status__functions.h"
+│ │ │ -#include "autoware_common_msgs/msg/detail/response_status__struct.h"
+│ │ │ +#include <string.h>
+│ │ │  
+│ │ │ -
+│ │ │ -// Include directives for member types
+│ │ │ -// Member `message`
+│ │ │ -#include "rosidl_runtime_c/string_functions.h"
+│ │ │ +#include "autoware_common_msgs/msg/detail/response_status__struct.h"
+│ │ │ +#include "autoware_common_msgs/msg/detail/response_status__functions.h"
+│ │ │ +#include "autoware_common_msgs/msg/detail/response_status__type_support.h"
+│ │ │ +#include "rosidl_typesupport_interface/macros.h"
+│ │ │  
+│ │ │  #ifdef __cplusplus
+│ │ │  extern "C"
+│ │ │  {
+│ │ │  #endif
+│ │ │  
+│ │ │ -void autoware_common_msgs__msg__ResponseStatus__rosidl_typesupport_introspection_c__ResponseStatus_init_function(
+│ │ │ -  void * message_memory, enum rosidl_runtime_c__message_initialization _init)
+│ │ │ -{
+│ │ │ -  // TODO(karsten1987): initializers are not yet implemented for typesupport c
+│ │ │ -  // see https://github.com/ros2/ros2/issues/397
+│ │ │ -  (void) _init;
+│ │ │ -  autoware_common_msgs__msg__ResponseStatus__init(message_memory);
+│ │ │ -}
+│ │ │ -
+│ │ │ -void autoware_common_msgs__msg__ResponseStatus__rosidl_typesupport_introspection_c__ResponseStatus_fini_function(void * message_memory)
+│ │ │ -{
+│ │ │ -  autoware_common_msgs__msg__ResponseStatus__fini(message_memory);
+│ │ │ -}
+│ │ │ -
+│ │ │ -static rosidl_typesupport_introspection_c__MessageMember autoware_common_msgs__msg__ResponseStatus__rosidl_typesupport_introspection_c__ResponseStatus_message_member_array[3] = {
+│ │ │ -  {
+│ │ │ -    "success",  // name
+│ │ │ -    rosidl_typesupport_introspection_c__ROS_TYPE_BOOLEAN,  // type
+│ │ │ -    0,  // upper bound of string
+│ │ │ -    NULL,  // members of sub message
+│ │ │ -    false,  // is key
+│ │ │ -    false,  // is array
+│ │ │ -    0,  // array size
+│ │ │ -    false,  // is upper bound
+│ │ │ -    offsetof(autoware_common_msgs__msg__ResponseStatus, success),  // bytes offset in struct
+│ │ │ -    NULL,  // default value
+│ │ │ -    NULL,  // size() function pointer
+│ │ │ -    NULL,  // get_const(index) function pointer
+│ │ │ -    NULL,  // get(index) function pointer
+│ │ │ -    NULL,  // fetch(index, &value) function pointer
+│ │ │ -    NULL,  // assign(index, value) function pointer
+│ │ │ -    NULL  // resize(index) function pointer
+│ │ │ -  },
+│ │ │ -  {
+│ │ │ -    "code",  // name
+│ │ │ -    rosidl_typesupport_introspection_c__ROS_TYPE_UINT16,  // type
+│ │ │ -    0,  // upper bound of string
+│ │ │ -    NULL,  // members of sub message
+│ │ │ -    false,  // is key
+│ │ │ -    false,  // is array
+│ │ │ -    0,  // array size
+│ │ │ -    false,  // is upper bound
+│ │ │ -    offsetof(autoware_common_msgs__msg__ResponseStatus, code),  // bytes offset in struct
+│ │ │ -    NULL,  // default value
+│ │ │ -    NULL,  // size() function pointer
+│ │ │ -    NULL,  // get_const(index) function pointer
+│ │ │ -    NULL,  // get(index) function pointer
+│ │ │ -    NULL,  // fetch(index, &value) function pointer
+│ │ │ -    NULL,  // assign(index, value) function pointer
+│ │ │ -    NULL  // resize(index) function pointer
+│ │ │ -  },
+│ │ │ -  {
+│ │ │ -    "message",  // name
+│ │ │ -    rosidl_typesupport_introspection_c__ROS_TYPE_STRING,  // type
+│ │ │ -    0,  // upper bound of string
+│ │ │ -    NULL,  // members of sub message
+│ │ │ -    false,  // is key
+│ │ │ -    false,  // is array
+│ │ │ -    0,  // array size
+│ │ │ -    false,  // is upper bound
+│ │ │ -    offsetof(autoware_common_msgs__msg__ResponseStatus, message),  // bytes offset in struct
+│ │ │ -    NULL,  // default value
+│ │ │ -    NULL,  // size() function pointer
+│ │ │ -    NULL,  // get_const(index) function pointer
+│ │ │ -    NULL,  // get(index) function pointer
+│ │ │ -    NULL,  // fetch(index, &value) function pointer
+│ │ │ -    NULL,  // assign(index, value) function pointer
+│ │ │ -    NULL  // resize(index) function pointer
+│ │ │ -  }
+│ │ │ -};
+│ │ │ -
+│ │ │ -static const rosidl_typesupport_introspection_c__MessageMembers autoware_common_msgs__msg__ResponseStatus__rosidl_typesupport_introspection_c__ResponseStatus_message_members = {
+│ │ │ -  "autoware_common_msgs__msg",  // message namespace
+│ │ │ -  "ResponseStatus",  // message name
+│ │ │ -  3,  // number of fields
+│ │ │ -  sizeof(autoware_common_msgs__msg__ResponseStatus),
+│ │ │ -  false,  // has_any_key_member_
+│ │ │ -  autoware_common_msgs__msg__ResponseStatus__rosidl_typesupport_introspection_c__ResponseStatus_message_member_array,  // message members
+│ │ │ -  autoware_common_msgs__msg__ResponseStatus__rosidl_typesupport_introspection_c__ResponseStatus_init_function,  // function to initialize message memory (memory has to be allocated)
+│ │ │ -  autoware_common_msgs__msg__ResponseStatus__rosidl_typesupport_introspection_c__ResponseStatus_fini_function  // function to terminate message instance (will not free memory)
+│ │ │ -};
+│ │ │ -
+│ │ │ -// this is not const since it must be initialized on first access
+│ │ │ -// since C does not allow non-integral compile-time constants
+│ │ │ -static rosidl_message_type_support_t autoware_common_msgs__msg__ResponseStatus__rosidl_typesupport_introspection_c__ResponseStatus_message_type_support_handle = {
+│ │ │ -  0,
+│ │ │ -  &autoware_common_msgs__msg__ResponseStatus__rosidl_typesupport_introspection_c__ResponseStatus_message_members,
+│ │ │ -  get_message_typesupport_handle_function,
+│ │ │ -  &autoware_common_msgs__msg__ResponseStatus__get_type_hash,
+│ │ │ -  &autoware_common_msgs__msg__ResponseStatus__get_type_description,
+│ │ │ -  &autoware_common_msgs__msg__ResponseStatus__get_type_description_sources,
+│ │ │ -};
+│ │ │ -
+│ │ │ -ROSIDL_TYPESUPPORT_INTROSPECTION_C_EXPORT_autoware_common_msgs
+│ │ │ -const rosidl_message_type_support_t *
+│ │ │ -ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_introspection_c, autoware_common_msgs, msg, ResponseStatus)() {
+│ │ │ -  if (!autoware_common_msgs__msg__ResponseStatus__rosidl_typesupport_introspection_c__ResponseStatus_message_type_support_handle.typesupport_identifier) {
+│ │ │ -    autoware_common_msgs__msg__ResponseStatus__rosidl_typesupport_introspection_c__ResponseStatus_message_type_support_handle.typesupport_identifier =
+│ │ │ -      rosidl_typesupport_introspection_c__identifier;
+│ │ │ -  }
+│ │ │ -  return &autoware_common_msgs__msg__ResponseStatus__rosidl_typesupport_introspection_c__ResponseStatus_message_type_support_handle;
+│ │ │ -}
+│ │ │  #ifdef __cplusplus
+│ │ │  }
+│ │ │  #endif
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 44466     	Blocks: 88         IO Block: 4096   regular file
+│ +  Size: 44074     	Blocks: 88         IO Block: 4096   regular file
+│  Device: 259,1	Links: 1
+│  Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  packer)   Gid: ( 1000/  packer)
+│  
+│ -Modify: 2026-12-03 23:10:35.867938243 +0000
+│ +Modify: 2026-12-03 23:10:48.263068605 +0000

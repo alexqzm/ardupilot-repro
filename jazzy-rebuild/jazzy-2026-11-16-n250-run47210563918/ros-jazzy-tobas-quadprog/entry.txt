@@ -1,0 +1,5 @@
+ros-jazzy-tobas-quadprog (2.16.9-1noble.20261019.190408) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Masayoshi Dohi" <m.dohi@tobas.jp>  Mon, 19 Oct 2026 11:04:09 -0800

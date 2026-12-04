@@ -1,0 +1,5 @@
+ros-jazzy-sophus (1.22.9102-2noble.20260225.142549) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Daniel Stonier <d.stonier@gmail.com>  Wed, 25 Feb 2026 06:25:49 -0800

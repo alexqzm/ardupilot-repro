@@ -1,0 +1,48 @@
+{
+ "deb": "ros-jazzy-statistics-msgs",
+ "version": "2.0.4-1noble.20261105.053737",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "interfaces",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T053737Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 10,
+ "env_seconds": 32,
+ "build_seconds": 89,
+ "builddeps": 8,
+ "installed": 442,
+ "installed_ros": 73,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "fb0761c4799e90ee89243d9a4a695e767f7b26a1ee70d5a118bc571a36343211",
+  "ours": "b23d0180b332d58906202489987ee593751ecbd62509144f54bb4d0fcc7ec137",
+  "identical": false,
+  "official_size": 68902,
+  "ours_size": 68900,
+  "diffoscope": "diffoscope-deb.txt"
+ },
+ "dbgsym": {
+  "official": "f435f2d6d972d8c326e70ae8db0110b838ec91fb6f32038cb1b9658c877bbb0a",
+  "ours": "621205061fbedfb995589693f55efe14609ca4a81935a2c6d5ed7ae19afdbcd9",
+  "identical": false,
+  "official_size": 378970,
+  "ours_size": 378862,
+  "diffoscope": "diffoscope-dbgsym.txt"
+ },
+ "identical": false,
+ "repeat": {
+  "identical_to_run1": false,
+  "identical_to_official": false,
+  "diffoscope": "diffoscope-run1-run2.txt"
+ },
+ "hashseed": {
+  "run3_identical_to_run4": true,
+  "run3_identical_to_official": false
+ }
+}

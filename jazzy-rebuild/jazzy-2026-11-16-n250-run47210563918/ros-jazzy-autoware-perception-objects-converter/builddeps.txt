@@ -1,0 +1,11 @@
+apt-src
+debhelper
+ros-jazzy-ament-cmake-auto
+ros-jazzy-autoware-cmake
+ros-jazzy-autoware-perception-msgs
+ros-jazzy-autoware-utils-uuid
+ros-jazzy-geometry-msgs
+ros-jazzy-rclcpp
+ros-jazzy-rclcpp-components
+ros-jazzy-ros-workspace
+ros-jazzy-unique-identifier-msgs

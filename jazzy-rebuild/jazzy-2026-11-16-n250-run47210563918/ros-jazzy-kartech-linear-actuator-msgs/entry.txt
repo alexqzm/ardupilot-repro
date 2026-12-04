@@ -1,0 +1,5 @@
+ros-jazzy-kartech-linear-actuator-msgs (4.0.0-4noble.20261105.055311) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- AutonomouStuff Software Team <support@autonomoustuff.com>  Wed, 04 Nov 2026 21:53:11 -0800

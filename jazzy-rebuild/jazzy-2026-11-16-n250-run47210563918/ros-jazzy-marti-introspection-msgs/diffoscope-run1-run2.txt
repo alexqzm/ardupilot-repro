@@ -1,0 +1,51 @@
+--- /home/runner/work/_temp/out/ros-jazzy-marti-introspection-msgs/io/run1/ros-jazzy-marti-introspection-msgs_1.6.1-1noble.20261105.055425_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-marti-introspection-msgs/io/run2/ros-jazzy-marti-introspection-msgs_1.6.1-1noble.20261105.055425_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 05:54:25.000000 debian-binary
+│ --rw-r--r--   0        0        0     4714 2026-11-05 05:54:25.000000 control.tar.zst
+│ --rw-r--r--   0        0        0    91578 2026-11-05 05:54:25.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0     4715 2026-11-05 05:54:25.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0    91586 2026-11-05 05:54:25.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/lib/libmarti_introspection_msgs__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 91a3e680a228d0611855679b8d0b9ac2618d3b9d
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 6eaee910113757e1b038dfa09b0fd75190698b02
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 61336536 38306132 32386430 36313138 a3e680a228d06118
+│ │ │ │ -  0x00000010 35353637 39623864 30623961 63323631 55679b8d0b9ac261
+│ │ │ │ -  0x00000020 38643362 39642e64 65627567 00000000 8d3b9d.debug....
+│ │ │ │ -  0x00000030 eb7be077                            .{.w
+│ │ │ │ +  0x00000000 61656539 31303131 33373537 65316230 aee910113757e1b0
+│ │ │ │ +  0x00000010 33386466 61303962 30666437 35313930 38dfa09b0fd75190
+│ │ │ │ +  0x00000020 36393862 30322e64 65627567 00000000 698b02.debug....
+│ │ │ │ +  0x00000030 5e3c4631                            ^<F1
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 96484     	Blocks: 192        IO Block: 4096   regular file
+│ +  Size: 96494     	Blocks: 192        IO Block: 4096   regular file
+│  Device: 252,0	Links: 1
+│  Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  ubuntu)   Gid: ( 1000/  ubuntu)
+│  
+│ -Modify: 2026-12-03 23:24:26.444101299 +0000
+│ +Modify: 2026-12-03 23:24:47.208289241 +0000

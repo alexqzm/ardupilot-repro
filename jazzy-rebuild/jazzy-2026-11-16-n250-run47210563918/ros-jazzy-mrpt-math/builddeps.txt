@@ -1,0 +1,12 @@
+apt-src
+cmake
+debhelper
+libeigen3-dev
+pybind11-dev
+python3-dev
+ros-jazzy-mrpt-common
+ros-jazzy-mrpt-random
+ros-jazzy-mrpt-serialization
+ros-jazzy-mrpt-system
+ros-jazzy-nanoflann-vendor
+ros-jazzy-ros-workspace

@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-mp2p-icp",
+ "version": "3.1.0-1noble.20261109.100815",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261109T100815Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 103,
+ "env_seconds": 112,
+ "build_seconds": 58,
+ "builddeps": 6,
+ "installed": 569,
+ "installed_ros": 31,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "a056007a3c9e7d8fa153782e55530b516cbc0b28fd3947e137b464de55e8aa28",
+  "ours": "a056007a3c9e7d8fa153782e55530b516cbc0b28fd3947e137b464de55e8aa28",
+  "identical": true,
+  "official_size": 16284,
+  "ours_size": 16284
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

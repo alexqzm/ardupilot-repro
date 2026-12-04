@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-easynav-nav2-bridge",
+ "version": "0.5.0-1noble.20261105.142454",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T142454Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 9,
+ "env_seconds": 180,
+ "build_seconds": 113,
+ "builddeps": 10,
+ "installed": 1347,
+ "installed_ros": 139,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "7fa1d7d50d27db21b7170984500b4e016499f9154b056743796449fc87878ff7",
+  "ours": "7fa1d7d50d27db21b7170984500b4e016499f9154b056743796449fc87878ff7",
+  "identical": true,
+  "official_size": 45958,
+  "ours_size": 45958
+ },
+ "dbgsym": {
+  "official": "9ace9a1c19dc98b3051e58b376d3d8c7f7736978bbe3773ed0d256fc9e7804b3",
+  "ours": "9ace9a1c19dc98b3051e58b376d3d8c7f7736978bbe3773ed0d256fc9e7804b3",
+  "identical": true,
+  "official_size": 818550,
+  "ours_size": 818550
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "deb": "ros-jazzy-lanelet2-python",
+ "version": "1.2.3-1noble.20260618.175523",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260610",
+ "image_digest": "ubuntu@sha256:4fbb8e6a8395de5a7550b33509421a2bafbc0aab6c06ba2cef9ebffbc7092d90",
+ "ubuntu_snapshot": "20260618T175523Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 15,
+ "env_seconds": 48,
+ "build_seconds": 502,
+ "builddeps": 12,
+ "installed": 579,
+ "installed_ros": 12,
+ "installed_ros_built_later": 1,
+ "installed_ros_built_later_list": [
+  "ros-jazzy-ament-cmake-core=2.5.7-1noble.20261024.193249"
+ ],
+ "main": {
+  "official": "50425e14b23f8e40da295d37113a9094b5ae1c0d3921f3843d401540953408b5",
+  "ours": "4064b72109c4e5769927a34d88dc9fc94e0f15dfe3f2d95c615c8a3acaba3013",
+  "identical": false,
+  "official_size": 1162792,
+  "ours_size": 1162778,
+  "diffoscope": "diffoscope-deb.txt"
+ },
+ "dbgsym": {
+  "official": "e3006b093c85586685b1326a1a516f6158ad240d7e66206f9af5c3be546ca82b",
+  "ours": "e3006b093c85586685b1326a1a516f6158ad240d7e66206f9af5c3be546ca82b",
+  "identical": true,
+  "official_size": 23785346,
+  "ours_size": 23785346
+ },
+ "identical": false,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": false
+ }
+}

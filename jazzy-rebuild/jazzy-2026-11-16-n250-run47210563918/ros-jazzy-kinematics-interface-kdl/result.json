@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-kinematics-interface-kdl",
+ "version": "1.7.2-2noble.20261105.103029",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T103029Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 16,
+ "env_seconds": 45,
+ "build_seconds": 86,
+ "builddeps": 12,
+ "installed": 518,
+ "installed_ros": 113,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "90b8dd7fcce28463ebac65f3142adce749271deb54759e7e4f0d91aa911c28ce",
+  "ours": "90b8dd7fcce28463ebac65f3142adce749271deb54759e7e4f0d91aa911c28ce",
+  "identical": true,
+  "official_size": 55264,
+  "ours_size": 55264
+ },
+ "dbgsym": {
+  "official": "3d8d521096ec2176a5a0074bb73c4161a7fbe75a6e245986566c8dc5177f20ea",
+  "ours": "3d8d521096ec2176a5a0074bb73c4161a7fbe75a6e245986566c8dc5177f20ea",
+  "identical": true,
+  "official_size": 1815514,
+  "ours_size": 1815514
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

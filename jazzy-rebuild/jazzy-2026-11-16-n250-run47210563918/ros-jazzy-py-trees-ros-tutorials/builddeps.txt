@@ -1,0 +1,8 @@
+apt-src
+debhelper
+dh-python
+pyqt5-dev-tools
+python3-all
+python3-setuptools
+qttools5-dev-tools
+ros-jazzy-ros-workspace

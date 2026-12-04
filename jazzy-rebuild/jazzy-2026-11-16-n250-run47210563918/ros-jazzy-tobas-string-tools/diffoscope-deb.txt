@@ -1,0 +1,44 @@
+--- /home/runner/work/_temp/out/ros-jazzy-tobas-string-tools/official/ros-jazzy-tobas-string-tools_2.16.9-1noble.20261019.185336_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-tobas-string-tools/io/run1/ros-jazzy-tobas-string-tools_2.16.9-1noble.20261019.185336_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-10-19 18:53:36.000000 debian-binary
+│  -rw-r--r--   0        0        0     1430 2026-10-19 18:53:36.000000 control.tar.zst
+│ --rw-r--r--   0        0        0   136546 2026-10-19 18:53:36.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0   136537 2026-10-19 18:53:36.000000 data.tar.zst
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── file list
+│ │ │ @@ -31,19 +31,19 @@
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      992 2026-10-19 18:53:36.000000 ./opt/ros/jazzy/share/tobas_string_tools/cmake/ament_cmake_export_targets-extras.cmake
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      433 2026-10-19 18:53:36.000000 ./opt/ros/jazzy/share/tobas_string_tools/cmake/tobas_string_toolsConfig-version.cmake
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1396 2026-10-19 18:53:36.000000 ./opt/ros/jazzy/share/tobas_string_tools/cmake/tobas_string_toolsConfig.cmake
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      972 2026-10-19 18:53:36.000000 ./opt/ros/jazzy/share/tobas_string_tools/cmake/tobas_string_toolsExport-none.cmake
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     4005 2026-10-19 18:53:36.000000 ./opt/ros/jazzy/share/tobas_string_tools/cmake/tobas_string_toolsExport.cmake
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-10-19 18:53:36.000000 ./opt/ros/jazzy/share/tobas_string_tools/environment/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)       41 2026-10-19 18:53:36.000000 ./opt/ros/jazzy/share/tobas_string_tools/environment/ament_prefix_path.dsv
+│ │ │ --rw-r--r--   0 root         (0) root         (0)      160 2026-02-23 15:57:35.000000 ./opt/ros/jazzy/share/tobas_string_tools/environment/ament_prefix_path.sh
+│ │ │ +-rw-r--r--   0 root         (0) root         (0)      160 2026-10-19 18:53:36.000000 ./opt/ros/jazzy/share/tobas_string_tools/environment/ament_prefix_path.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)       42 2026-10-19 18:53:36.000000 ./opt/ros/jazzy/share/tobas_string_tools/environment/library_path.dsv
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      411 2026-01-21 17:23:01.000000 ./opt/ros/jazzy/share/tobas_string_tools/environment/library_path.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)       41 2026-10-19 18:53:36.000000 ./opt/ros/jazzy/share/tobas_string_tools/environment/path.dsv
+│ │ │ --rw-r--r--   0 root         (0) root         (0)      185 2026-02-23 15:57:35.000000 ./opt/ros/jazzy/share/tobas_string_tools/environment/path.sh
+│ │ │ +-rw-r--r--   0 root         (0) root         (0)      185 2026-10-19 18:53:36.000000 ./opt/ros/jazzy/share/tobas_string_tools/environment/path.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1594 2026-10-19 18:53:36.000000 ./opt/ros/jazzy/share/tobas_string_tools/local_setup.bash
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      177 2026-10-19 18:53:36.000000 ./opt/ros/jazzy/share/tobas_string_tools/local_setup.dsv
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     5120 2026-10-19 18:53:36.000000 ./opt/ros/jazzy/share/tobas_string_tools/local_setup.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1957 2026-10-19 18:53:36.000000 ./opt/ros/jazzy/share/tobas_string_tools/local_setup.zsh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      192 2026-10-19 18:53:36.000000 ./opt/ros/jazzy/share/tobas_string_tools/package.dsv
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      398 2026-10-19 11:25:30.000000 ./opt/ros/jazzy/share/tobas_string_tools/package.xml
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-10-19 18:53:36.000000 ./usr/
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 138168    	Blocks: 272        IO Block: 4096   regular file
+│ +  Size: 138160    	Blocks: 272        IO Block: 4096   regular file
+│  Device: 252,0	Links: 1
+│ -Access: (0644/-rw-r--r--)  Uid: ( 1001/  runner)   Gid: ( 1001/  runner)
+│ +Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  ubuntu)   Gid: ( 1000/  ubuntu)
+│  
+│ -Modify: 2026-12-03 23:01:48.099375109 +0000
+│ +Modify: 2026-12-03 23:04:02.273534584 +0000

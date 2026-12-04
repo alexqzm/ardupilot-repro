@@ -1,0 +1,51 @@
+--- /home/runner/work/_temp/out/ros-jazzy-mqtt-client-interfaces/io/run1/ros-jazzy-mqtt-client-interfaces_2.5.2-1noble.20261105.055522_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-mqtt-client-interfaces/io/run2/ros-jazzy-mqtt-client-interfaces_2.5.2-1noble.20261105.055522_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 05:55:22.000000 debian-binary
+│ --rw-r--r--   0        0        0     4834 2026-11-05 05:55:22.000000 control.tar.zst
+│ --rw-r--r--   0        0        0   125754 2026-11-05 05:55:22.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0     4830 2026-11-05 05:55:22.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0   125838 2026-11-05 05:55:22.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/lib/libmqtt_client_interfaces__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: f59f317f534f872f974f1991095713a93a83ab66
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 7c3bc73193993d79bb95b0be20c55166cccdd186
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 39663331 37663533 34663837 32663937 9f317f534f872f97
+│ │ │ │ -  0x00000010 34663139 39313039 35373133 61393361 4f1991095713a93a
+│ │ │ │ -  0x00000020 38336162 36362e64 65627567 00000000 83ab66.debug....
+│ │ │ │ -  0x00000030 1237b5bc                            .7..
+│ │ │ │ +  0x00000000 33626337 33313933 39393364 37396262 3bc73193993d79bb
+│ │ │ │ +  0x00000010 39356230 62653230 63353531 36366363 95b0be20c55166cc
+│ │ │ │ +  0x00000020 63646431 38362e64 65627567 00000000 cdd186.debug....
+│ │ │ │ +  0x00000030 debe23e0                            ..#.
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 130780    	Blocks: 256        IO Block: 4096   regular file
+│ +  Size: 130860    	Blocks: 256        IO Block: 4096   regular file
+│  Device: 252,0	Links: 1
+│  Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  ubuntu)   Gid: ( 1000/  ubuntu)
+│  
+│ -Modify: 2026-12-03 23:27:20.387386178 +0000
+│ +Modify: 2026-12-03 23:27:44.532605833 +0000

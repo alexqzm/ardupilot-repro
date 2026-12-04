@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-ros2-medkit-param-beacon",
+ "version": "0.6.0-1noble.20261105.114409",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T114409Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 51,
+ "env_seconds": 39,
+ "build_seconds": 53,
+ "builddeps": 9,
+ "installed": 528,
+ "installed_ros": 123,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "1659bb4c6a4690247e44cc9fb5c05359f49d18361505eb6a5a1d8cda11073e91",
+  "ours": "1659bb4c6a4690247e44cc9fb5c05359f49d18361505eb6a5a1d8cda11073e91",
+  "identical": true,
+  "official_size": 75330,
+  "ours_size": 75330
+ },
+ "dbgsym": {
+  "official": "f9476eb7c6ee9ac44049e1bdcc32c2e960167d2a5a180b75c4be2cf037f27572",
+  "ours": "f9476eb7c6ee9ac44049e1bdcc32c2e960167d2a5a180b75c4be2cf037f27572",
+  "identical": true,
+  "official_size": 873286,
+  "ours_size": 873286
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

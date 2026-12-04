@@ -1,0 +1,47 @@
+{
+ "deb": "ros-jazzy-theora-image-transport",
+ "version": "4.0.7-1noble.20261105.115751",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "interfaces",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T115751Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 16,
+ "env_seconds": 52,
+ "build_seconds": 477,
+ "builddeps": 18,
+ "installed": 900,
+ "installed_ros": 112,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "861e2110bc75c672aeff366b3669cc107feea1ff69c6ad7e48ca83a3924100e3",
+  "ours": "e937470ae5d330bf7f77192a23787d4e43c3be89d030bed3585925de27141986",
+  "identical": false,
+  "official_size": 303718,
+  "ours_size": 303716,
+  "diffoscope": "diffoscope-deb.txt"
+ },
+ "dbgsym": {
+  "official": "34abd77b08127ccae431fa908b61f185b576315aa2fc2cca10b88ba75a73acb6",
+  "ours": "34abd77b08127ccae431fa908b61f185b576315aa2fc2cca10b88ba75a73acb6",
+  "identical": true,
+  "official_size": 6023984,
+  "ours_size": 6023984
+ },
+ "identical": false,
+ "repeat": {
+  "identical_to_run1": false,
+  "identical_to_official": true,
+  "diffoscope": "diffoscope-run1-run2.txt"
+ },
+ "hashseed": {
+  "run3_identical_to_run4": true,
+  "run3_identical_to_official": true
+ }
+}

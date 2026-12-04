@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-mola-relocalization",
+ "version": "3.4.0-1noble.20261109.101038",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261109T101038Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 43,
+ "env_seconds": 35,
+ "build_seconds": 68,
+ "builddeps": 9,
+ "installed": 571,
+ "installed_ros": 33,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "58b3686dadf68551cbbda18863f6f92203ed987d1a542c504d126b1a2cfb3c70",
+  "ours": "58b3686dadf68551cbbda18863f6f92203ed987d1a542c504d126b1a2cfb3c70",
+  "identical": true,
+  "official_size": 52188,
+  "ours_size": 52188
+ },
+ "dbgsym": {
+  "official": "8550b8b0ce24d120813c04dc1830ef5d8de065dccbfa9799ee49c631d8f697cb",
+  "ours": "8550b8b0ce24d120813c04dc1830ef5d8de065dccbfa9799ee49c631d8f697cb",
+  "identical": true,
+  "official_size": 863088,
+  "ours_size": 863088
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

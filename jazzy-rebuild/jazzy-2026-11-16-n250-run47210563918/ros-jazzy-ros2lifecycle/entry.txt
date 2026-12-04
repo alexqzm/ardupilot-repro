@@ -1,0 +1,5 @@
+ros-jazzy-ros2lifecycle (0.32.14-1noble.20261105.102617) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Audrow Nash" <audrow@openrobotics.org>  Thu, 05 Nov 2026 02:26:17 -0800

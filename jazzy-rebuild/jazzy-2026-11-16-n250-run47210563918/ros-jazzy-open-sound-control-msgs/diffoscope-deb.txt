@@ -1,0 +1,51 @@
+--- /home/runner/work/_temp/out/ros-jazzy-open-sound-control-msgs/official/ros-jazzy-open-sound-control-msgs_0.0.2-1noble.20261105.053353_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-open-sound-control-msgs/io/run1/ros-jazzy-open-sound-control-msgs_0.0.2-1noble.20261105.053353_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 05:33:53.000000 debian-binary
+│ --rw-r--r--   0        0        0     3701 2026-11-05 05:33:53.000000 control.tar.zst
+│ --rw-r--r--   0        0        0    60258 2026-11-05 05:33:53.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0     3704 2026-11-05 05:33:53.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0    60256 2026-11-05 05:33:53.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/lib/libopen_sound_control_msgs__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 114ab5fd2fcd7a869f9636a9c0ffe73587b970d1
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 528524bf3f294e2b1cbb5935c716c78c9990504d
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 34616235 66643266 63643761 38363966 4ab5fd2fcd7a869f
+│ │ │ │ -  0x00000010 39363336 61396330 66666537 33353837 9636a9c0ffe73587
+│ │ │ │ -  0x00000020 62393730 64312e64 65627567 00000000 b970d1.debug....
+│ │ │ │ -  0x00000030 53bfcdfb                            S...
+│ │ │ │ +  0x00000000 38353234 62663366 32393465 32623163 8524bf3f294e2b1c
+│ │ │ │ +  0x00000010 62623539 33356337 31366337 38633939 bb5935c716c78c99
+│ │ │ │ +  0x00000020 39303530 34642e64 65627567 00000000 90504d.debug....
+│ │ │ │ +  0x00000030 3ada21c3                            :.!.
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│    Size: 64152     	Blocks: 128        IO Block: 4096   regular file
+│  Device: 259,1	Links: 1
+│ -Access: (0644/-rw-r--r--)  Uid: ( 1001/  runner)   Gid: ( 1001/  runner)
+│ +Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  packer)   Gid: ( 1000/  packer)
+│  
+│ -Modify: 2026-12-03 23:27:31.585039810 +0000
+│ +Modify: 2026-12-03 23:29:19.289677535 +0000

@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-grid-map-visualization",
+ "version": "2.2.2-2noble.20261105.143322",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T143322Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 12,
+ "env_seconds": 89,
+ "build_seconds": 223,
+ "builddeps": 12,
+ "installed": 909,
+ "installed_ros": 118,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "4e783d073141e910b59ee04b545e1c9719135032575c3bed23fd1d49915e5c7a",
+  "ours": "4e783d073141e910b59ee04b545e1c9719135032575c3bed23fd1d49915e5c7a",
+  "identical": true,
+  "official_size": 490158,
+  "ours_size": 490158
+ },
+ "dbgsym": {
+  "official": "d4d5f461c927b318692cd0aecdb674d6d648571683737a7c4500b19dcf869b7a",
+  "ours": "d4d5f461c927b318692cd0aecdb674d6d648571683737a7c4500b19dcf869b7a",
+  "identical": true,
+  "official_size": 6150070,
+  "ours_size": 6150070
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

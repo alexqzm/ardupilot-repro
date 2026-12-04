@@ -1,0 +1,7 @@
+apt-src
+cmake
+debhelper
+libceres-dev
+libeigen3-dev
+libfmt-dev
+ros-jazzy-ros-workspace

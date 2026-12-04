@@ -1,0 +1,5 @@
+ros-jazzy-tobas-wind-model (2.16.9-1noble.20261019.185922) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Masayoshi Dohi" <m.dohi@tobas.jp>  Mon, 19 Oct 2026 10:59:22 -0800

@@ -1,0 +1,46 @@
+{
+ "deb": "ros-jazzy-autoware-common-msgs",
+ "version": "1.13.0-1noble.20261105.052956",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "interfaces",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T052956Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 16,
+ "env_seconds": 34,
+ "build_seconds": 82,
+ "builddeps": 7,
+ "installed": 443,
+ "installed_ros": 74,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "6831236dcb005c41ac5737250d9d2d3066ea09f159e4a6c103c0159265d7b64e",
+  "ours": "6831236dcb005c41ac5737250d9d2d3066ea09f159e4a6c103c0159265d7b64e",
+  "identical": true,
+  "official_size": 44466,
+  "ours_size": 44466
+ },
+ "dbgsym": {
+  "official": "27cba5bd256b9d8e553523b955e50109a5062cdc580c863d5e944000479b054e",
+  "ours": "27cba5bd256b9d8e553523b955e50109a5062cdc580c863d5e944000479b054e",
+  "identical": true,
+  "official_size": 184330,
+  "ours_size": 184330
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": false,
+  "identical_to_official": false,
+  "diffoscope": "diffoscope-run1-run2.txt"
+ },
+ "hashseed": {
+  "run3_identical_to_run4": true,
+  "run3_identical_to_official": false
+ }
+}

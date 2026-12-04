@@ -1,0 +1,5 @@
+ros-jazzy-rosbag2-compression (0.26.11-1noble.20261105.125924) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Michael Orlov <michael.orlov@apex.ai>  Thu, 05 Nov 2026 04:59:24 -0800

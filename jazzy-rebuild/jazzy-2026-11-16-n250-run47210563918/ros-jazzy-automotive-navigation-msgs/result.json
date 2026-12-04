@@ -1,0 +1,48 @@
+{
+ "deb": "ros-jazzy-automotive-navigation-msgs",
+ "version": "3.0.4-6noble.20261105.055940",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "interfaces",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T055940Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 15,
+ "env_seconds": 35,
+ "build_seconds": 222,
+ "builddeps": 11,
+ "installed": 445,
+ "installed_ros": 76,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "591c548292b30a332671f3fee7f46b4a1bac6e1b994efe5b9585cf244c6ec552",
+  "ours": "2529a6b550a2e8132c5062c646df10eb94ebcab2fa43d91da73bc2b6e3d32b10",
+  "identical": false,
+  "official_size": 166636,
+  "ours_size": 166618,
+  "diffoscope": "diffoscope-deb.txt"
+ },
+ "dbgsym": {
+  "official": "5c0ea9978cea45be7a219abb7e2eac344afa3dd0f55028b41d09de36d6c21253",
+  "ours": "20cf82f287adf50e01d8774a6534565da7b81565d49f3099669e41dd2ae1c95c",
+  "identical": false,
+  "official_size": 1426912,
+  "ours_size": 1426862,
+  "diffoscope": "diffoscope-dbgsym.txt"
+ },
+ "identical": false,
+ "repeat": {
+  "identical_to_run1": false,
+  "identical_to_official": false,
+  "diffoscope": "diffoscope-run1-run2.txt"
+ },
+ "hashseed": {
+  "run3_identical_to_run4": true,
+  "run3_identical_to_official": false
+ }
+}

@@ -1,0 +1,13 @@
+apt-src
+debhelper
+dh-python
+python3-all
+python3-setuptools
+ros-jazzy-geometry-msgs
+ros-jazzy-microstrain-inertial-msgs
+ros-jazzy-nav-msgs
+ros-jazzy-rclpy
+ros-jazzy-ros-workspace
+ros-jazzy-rqt-gui
+ros-jazzy-rqt-gui-py
+ros-jazzy-std-msgs

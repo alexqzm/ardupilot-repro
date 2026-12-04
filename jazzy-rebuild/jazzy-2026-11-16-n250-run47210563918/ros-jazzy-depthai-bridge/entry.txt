@@ -1,0 +1,5 @@
+ros-jazzy-depthai-bridge (2.13.0-1noble.20261105.105625) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Matevz Morato" <matevz.morato@luxonis.com>  Thu, 05 Nov 2026 02:56:25 -0800

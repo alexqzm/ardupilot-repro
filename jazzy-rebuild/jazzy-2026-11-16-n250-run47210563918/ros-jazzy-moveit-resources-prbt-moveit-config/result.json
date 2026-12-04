@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-moveit-resources-prbt-moveit-config",
+ "version": "2.12.4-1noble.20261105.181711",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T181711Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 14,
+ "env_seconds": 69,
+ "build_seconds": 46,
+ "builddeps": 4,
+ "installed": 347,
+ "installed_ros": 18,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "a3392123a471b53a78320f4cdf654b6c7acf65de1a3321d72f71f9cc3035f9a2",
+  "ours": "a3392123a471b53a78320f4cdf654b6c7acf65de1a3321d72f71f9cc3035f9a2",
+  "identical": true,
+  "official_size": 14874,
+  "ours_size": 14874
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-turtlebot3-description",
+ "version": "2.3.7-1noble.20261110.035055",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20261110",
+ "image_digest": "ubuntu@sha256:73b999393d07f2bf65a40373778a44dc9a6d54ad7718d29247d8ff9413c4d6a8",
+ "ubuntu_snapshot": "20261110T035055Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 17,
+ "env_seconds": 36,
+ "build_seconds": 56,
+ "builddeps": 6,
+ "installed": 364,
+ "installed_ros": 31,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "372e0dbeac46167a721826e3cfed2e76adb9ff3426383d34e8bd12497c0d52d8",
+  "ours": "372e0dbeac46167a721826e3cfed2e76adb9ff3426383d34e8bd12497c0d52d8",
+  "identical": true,
+  "official_size": 5279942,
+  "ours_size": 5279942
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

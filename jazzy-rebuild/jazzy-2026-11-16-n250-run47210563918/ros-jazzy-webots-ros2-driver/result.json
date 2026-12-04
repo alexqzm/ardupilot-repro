@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-webots-ros2-driver",
+ "version": "2025.0.0-1noble.20261105.110254",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T110254Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 13,
+ "env_seconds": 43,
+ "build_seconds": 425,
+ "builddeps": 20,
+ "installed": 532,
+ "installed_ros": 120,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "c810bd4177d9a179f504b2726bc05fcf00fd5dc8980b7cce2fb32b5e29d68447",
+  "ours": "c810bd4177d9a179f504b2726bc05fcf00fd5dc8980b7cce2fb32b5e29d68447",
+  "identical": true,
+  "official_size": 851192,
+  "ours_size": 851192
+ },
+ "dbgsym": {
+  "official": "a13e4c958651cc63ef31c3a7a416455f5c4baa175e3f037a7be040a6c12ca192",
+  "ours": "a13e4c958651cc63ef31c3a7a416455f5c4baa175e3f037a7be040a6c12ca192",
+  "identical": true,
+  "official_size": 14306654,
+  "ours_size": 14306654
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

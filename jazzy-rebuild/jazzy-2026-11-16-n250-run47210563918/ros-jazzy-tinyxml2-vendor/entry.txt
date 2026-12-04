@@ -1,0 +1,5 @@
+ros-jazzy-tinyxml2-vendor (0.9.2-1noble.20260225.230621) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Scott K Logan <scott@openrobotics.org>  Wed, 25 Feb 2026 15:06:21 -0800

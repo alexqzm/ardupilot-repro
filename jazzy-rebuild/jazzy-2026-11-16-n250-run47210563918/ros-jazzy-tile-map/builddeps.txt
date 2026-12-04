@@ -1,0 +1,14 @@
+apt-src
+debhelper
+libjsoncpp-dev
+libyaml-cpp-dev
+qtbase5-dev
+ros-jazzy-ament-cmake
+ros-jazzy-mapviz
+ros-jazzy-pluginlib
+ros-jazzy-rclcpp
+ros-jazzy-ros-workspace
+ros-jazzy-rqt-gui-cpp
+ros-jazzy-swri-math-util
+ros-jazzy-swri-transform-util
+ros-jazzy-tf2

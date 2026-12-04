@@ -1,0 +1,48 @@
+{
+ "deb": "ros-jazzy-mqtt-client-interfaces",
+ "version": "2.5.2-1noble.20261105.055522",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "interfaces",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T055522Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 12,
+ "env_seconds": 34,
+ "build_seconds": 125,
+ "builddeps": 8,
+ "installed": 444,
+ "installed_ros": 75,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "e63c02c7391873cd139762c27301edee848e0f58aae99c797ceabfc1553492dd",
+  "ours": "4a3aa11cc2a50853d624fa492f3994962d652f76eb368566e11971cdf6f98816",
+  "identical": false,
+  "official_size": 130864,
+  "ours_size": 130780,
+  "diffoscope": "diffoscope-deb.txt"
+ },
+ "dbgsym": {
+  "official": "2ec6d34c10077992f7211fb1d72aad548bcedaaa9b8feb0531aa6aa589fc8a48",
+  "ours": "3a13b87f9b71e780c48fae30fcd06adfb49e10dc335307bd5a432cc0055827b2",
+  "identical": false,
+  "official_size": 923744,
+  "ours_size": 923446,
+  "diffoscope": "diffoscope-dbgsym.txt"
+ },
+ "identical": false,
+ "repeat": {
+  "identical_to_run1": false,
+  "identical_to_official": false,
+  "diffoscope": "diffoscope-run1-run2.txt"
+ },
+ "hashseed": {
+  "run3_identical_to_run4": true,
+  "run3_identical_to_official": false
+ }
+}

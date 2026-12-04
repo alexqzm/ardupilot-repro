@@ -1,0 +1,5 @@
+ros-jazzy-tobas-ssh-client (2.16.9-1noble.20261105.150620) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Masayoshi Dohi" <m.dohi@tobas.jp>  Thu, 05 Nov 2026 07:06:21 -0800

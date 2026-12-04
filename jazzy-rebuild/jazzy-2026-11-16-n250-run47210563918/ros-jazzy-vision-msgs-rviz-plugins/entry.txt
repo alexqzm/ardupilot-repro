@@ -1,0 +1,5 @@
+ros-jazzy-vision-msgs-rviz-plugins (4.1.1-3noble.20261105.154233) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Georg Novotny <georg.novotny@aon.at>  Thu, 05 Nov 2026 07:42:33 -0800

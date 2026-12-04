@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-examples-rclcpp-minimal-timer",
+ "version": "0.19.7-1noble.20261105.102704",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T102704Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 18,
+ "env_seconds": 49,
+ "build_seconds": 75,
+ "builddeps": 5,
+ "installed": 488,
+ "installed_ros": 92,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "d707456a76c7aa5c69f3b991a74e1de973abb6dc875cee90cfba2293b8fcabe8",
+  "ours": "d707456a76c7aa5c69f3b991a74e1de973abb6dc875cee90cfba2293b8fcabe8",
+  "identical": true,
+  "official_size": 16652,
+  "ours_size": 16652
+ },
+ "dbgsym": {
+  "official": "dedf697dc57eab9ccccbbcc4f848a84c2e64f69b66804ab4f6a4cb419229425c",
+  "ours": "dedf697dc57eab9ccccbbcc4f848a84c2e64f69b66804ab4f6a4cb419229425c",
+  "identical": true,
+  "official_size": 489694,
+  "ours_size": 489694
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

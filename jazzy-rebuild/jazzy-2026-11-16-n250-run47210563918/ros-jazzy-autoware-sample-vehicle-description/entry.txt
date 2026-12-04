@@ -1,0 +1,5 @@
+ros-jazzy-autoware-sample-vehicle-description (1.9.0-1noble.20261031.121344) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Ryohsuke Mitsudome" <ryohsuke.mitsudome@tier4.jp>  Sat, 31 Oct 2026 04:13:44 -0800

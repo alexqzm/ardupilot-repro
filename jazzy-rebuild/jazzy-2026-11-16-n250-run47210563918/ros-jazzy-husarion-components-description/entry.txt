@@ -1,0 +1,5 @@
+ros-jazzy-husarion-components-description (0.1.1-2noble.20261105.165507) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Husarion" <support@husarion.com>  Thu, 05 Nov 2026 08:55:07 -0800

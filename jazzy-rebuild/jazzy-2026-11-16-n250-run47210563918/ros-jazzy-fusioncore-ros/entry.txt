@@ -1,0 +1,5 @@
+ros-jazzy-fusioncore-ros (0.5.0-1noble.20261105.110619) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Manan Kharwar" <manan.kharwar@ansys.com>  Thu, 05 Nov 2026 03:06:19 -0800

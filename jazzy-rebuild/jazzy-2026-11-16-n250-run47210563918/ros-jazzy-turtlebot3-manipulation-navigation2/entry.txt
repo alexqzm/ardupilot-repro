@@ -1,0 +1,5 @@
+ros-jazzy-turtlebot3-manipulation-navigation2 (2.2.1-1noble.20261109.093352) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Pyo <pyo@robotis.com>  Mon, 09 Nov 2026 01:33:52 -0800

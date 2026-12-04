@@ -1,0 +1,5 @@
+ros-jazzy-automotive-navigation-msgs (3.0.4-6noble.20261105.055940) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- AutonomouStuff Software Development Team <software@autonomoustuff.com>  Wed, 04 Nov 2026 21:59:40 -0800

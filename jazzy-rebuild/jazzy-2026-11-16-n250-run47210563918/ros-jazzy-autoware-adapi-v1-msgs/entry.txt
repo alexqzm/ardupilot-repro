@@ -1,0 +1,5 @@
+ros-jazzy-autoware-adapi-v1-msgs (1.9.2-1noble.20261105.061631) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Takagi, Isamu" <isamu.takagi@tier4.jp>  Wed, 04 Nov 2026 22:16:32 -0800

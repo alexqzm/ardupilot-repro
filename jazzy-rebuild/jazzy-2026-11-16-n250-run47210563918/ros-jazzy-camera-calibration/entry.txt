@@ -1,0 +1,5 @@
+ros-jazzy-camera-calibration (5.0.13-1noble.20261105.093006) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Vincent Rabaud" <vincent.rabaud@gmail.com>  Thu, 05 Nov 2026 01:30:07 -0800

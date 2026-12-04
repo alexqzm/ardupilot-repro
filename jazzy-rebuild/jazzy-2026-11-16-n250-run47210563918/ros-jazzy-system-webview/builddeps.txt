@@ -1,0 +1,9 @@
+apt-src
+debhelper
+libcpp-httplib-dev
+pkg-config
+ros-jazzy-ament-cmake
+ros-jazzy-ament-index-cpp
+ros-jazzy-rclcpp
+ros-jazzy-ros-workspace
+ros-jazzy-rosbridge-server

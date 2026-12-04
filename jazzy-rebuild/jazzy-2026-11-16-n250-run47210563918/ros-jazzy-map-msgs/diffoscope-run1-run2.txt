@@ -1,0 +1,264 @@
+--- /home/runner/work/_temp/out/ros-jazzy-map-msgs/io/run1/ros-jazzy-map-msgs_2.4.1-2noble.20261105.061819_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-map-msgs/io/run2/ros-jazzy-map-msgs_2.4.1-2noble.20261105.061819_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 06:18:19.000000 debian-binary
+│ --rw-r--r--   0        0        0     7837 2026-11-05 06:18:19.000000 control.tar.zst
+│ --rw-r--r--   0        0        0   232172 2026-11-05 06:18:19.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0     7843 2026-11-05 06:18:19.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0   232199 2026-11-05 06:18:19.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/include/map_msgs/map_msgs/msg/detail/occupancy_grid_update__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/map_msgs/map_msgs/msg/detail/point_cloud2_update__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,18 +19,18 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "sensor_msgs/msg/detail/point_field__functions.h"
+│ │ │ -#include "sensor_msgs/msg/detail/point_cloud2__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "sensor_msgs/msg/detail/point_cloud2__functions.h"
+│ │ │ +#include "sensor_msgs/msg/detail/point_field__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/map_msgs/map_msgs/msg/detail/projected_map__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,21 +19,21 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "nav_msgs/msg/detail/occupancy_grid__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │  #include "nav_msgs/msg/detail/map_meta_data__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "nav_msgs/msg/detail/occupancy_grid__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/map_msgs/map_msgs/srv/detail/get_map_roi__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -64,22 +64,22 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "nav_msgs/msg/detail/occupancy_grid__functions.h"
+│ │ │ -#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │  #include "nav_msgs/msg/detail/map_meta_data__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "nav_msgs/msg/detail/occupancy_grid__functions.h"
+│ │ │ +#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/map_msgs/map_msgs/srv/detail/get_point_map__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -64,19 +64,19 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "sensor_msgs/msg/detail/point_field__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "sensor_msgs/msg/detail/point_cloud2__functions.h"
+│ │ │ -#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/map_msgs/map_msgs/srv/detail/get_point_map_roi__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -64,19 +64,19 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "sensor_msgs/msg/detail/point_field__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "sensor_msgs/msg/detail/point_cloud2__functions.h"
+│ │ │ -#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/map_msgs/map_msgs/srv/detail/projected_maps_info__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -64,17 +64,17 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "map_msgs/msg/detail/projected_map_info__functions.h"
+│ │ │  #include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/map_msgs/map_msgs/srv/detail/save_map__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -64,17 +64,17 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/string__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/string__functions.h"
+│ │ │ +#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/map_msgs/map_msgs/srv/detail/set_map_projections__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -64,17 +64,17 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "map_msgs/msg/detail/projected_map_info__functions.h"
+│ │ │  #include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/lib/libmap_msgs__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 5058068c133c6066a8421333020ba7e3d005cc20
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 0029fa5c5a0f4f40f823702a860ef1b5eab97761
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 35383036 38633133 33633630 36366138 58068c133c6066a8
+│ │ │ │ -  0x00000010 34323133 33333032 30626137 65336430 421333020ba7e3d0
+│ │ │ │ -  0x00000020 30356363 32302e64 65627567 00000000 05cc20.debug....
+│ │ │ │ -  0x00000030 50970697                            P...
+│ │ │ │ +  0x00000000 32396661 35633561 30663466 34306638 29fa5c5a0f4f40f8
+│ │ │ │ +  0x00000010 32333730 32613836 30656631 62356561 23702a860ef1b5ea
+│ │ │ │ +  0x00000020 62393737 36312e64 65627567 00000000 b97761.debug....
+│ │ │ │ +  0x00000030 f253dee9                            .S..
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 240202    	Blocks: 472        IO Block: 4096   regular file
+│ +  Size: 240236    	Blocks: 472        IO Block: 4096   regular file
+│  Device: 252,0	Links: 1
+│  Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  ubuntu)   Gid: ( 1000/  ubuntu)
+│  
+│ -Modify: 2026-12-03 23:24:02.189626440 +0000
+│ +Modify: 2026-12-03 23:24:46.079088454 +0000

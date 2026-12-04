@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-rcl-logging-spdlog",
+ "version": "3.1.1-1noble.20261031.122410",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261031T122410Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 11,
+ "env_seconds": 33,
+ "build_seconds": 35,
+ "builddeps": 9,
+ "installed": 369,
+ "installed_ros": 29,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "75a68564a11551094d15b59525d14779d5a408150fd34e4b17668ed306ec2197",
+  "ours": "75a68564a11551094d15b59525d14779d5a408150fd34e4b17668ed306ec2197",
+  "identical": true,
+  "official_size": 22526,
+  "ours_size": 22526
+ },
+ "dbgsym": {
+  "official": "95227944a69c221ffaca5c1d07364e76a47085debcc7e769b6f4793bcc0807b3",
+  "ours": "95227944a69c221ffaca5c1d07364e76a47085debcc7e769b6f4793bcc0807b3",
+  "identical": true,
+  "official_size": 200382,
+  "ours_size": 200382
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

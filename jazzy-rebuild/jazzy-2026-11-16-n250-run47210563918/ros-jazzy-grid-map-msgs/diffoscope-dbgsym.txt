@@ -1,0 +1,88 @@
+--- /home/runner/work/_temp/out/ros-jazzy-grid-map-msgs/official/ros-jazzy-grid-map-msgs-dbgsym_2.2.2-2noble.20261105.085856_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-grid-map-msgs/io/run1/ros-jazzy-grid-map-msgs-dbgsym_2.2.2-2noble.20261105.085856_amd64.ddeb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 08:58:56.000000 debian-binary
+│ --rw-r--r--   0        0        0      968 2026-11-05 08:58:56.000000 control.tar.zst
+│ --rw-r--r--   0        0        0  1599199 2026-11-05 08:58:56.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0      967 2026-11-05 08:58:56.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0  1599175 2026-11-05 08:58:56.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./control
+│ │ │ @@ -1,13 +1,13 @@
+│ │ │  Package: ros-jazzy-grid-map-msgs-dbgsym
+│ │ │  Package-Type: ddeb
+│ │ │  Source: ros-jazzy-grid-map-msgs
+│ │ │  Version: 2.2.2-2noble.20261105.085856
+│ │ │  Auto-Built-Package: debug-symbols
+│ │ │  Architecture: amd64
+│ │ │  Maintainer: Maximilian Wulf <mwulf@anybotics.com>
+│ │ │ -Installed-Size: 1956
+│ │ │ +Installed-Size: 1955
+│ │ │  Depends: ros-jazzy-grid-map-msgs (= 2.2.2-2noble.20261105.085856)
+│ │ │  Section: debug
+│ │ │  Priority: optional
+│ │ │  Description: debug symbols for ros-jazzy-grid-map-msgs
+│ │ │ -Build-Ids: 02893844e44a58047666db742c060c09d0fc5f70 10d84367abe6c0470dda5d86efc2b408493b75ac 11305a4ee84870fd753eeb5673eff643b60c802a 1c553daa190ca0df8a77f80ae3a77ddeebe65203 25a709d15c4e1018b871f963b56a682ec1aee127 3bc9758e7306acdd1bcb0b15aa4064472201b903 3ec57d6b14fe916a13b7957a249f00df0db06d81 53f62d33dd00ed56c95d2f4e614a3e8487b88e38 82c2ca4507d527bf33ca42e04e7154adda2f09a6 ccd51bcef03e0f5f8dc0d36caad3fe86ba3f8c68 e66152c1680c226e34790ede25d7a299caea5bcf
+│ │ │ +Build-Ids: 02893844e44a58047666db742c060c09d0fc5f70 10d84367abe6c0470dda5d86efc2b408493b75ac 11305a4ee84870fd753eeb5673eff643b60c802a 25a709d15c4e1018b871f963b56a682ec1aee127 3bc9758e7306acdd1bcb0b15aa4064472201b903 3ec57d6b14fe916a13b7957a249f00df0db06d81 53f62d33dd00ed56c95d2f4e614a3e8487b88e38 82c2ca4507d527bf33ca42e04e7154adda2f09a6 ccd51bcef03e0f5f8dc0d36caad3fe86ba3f8c68 e66152c1680c226e34790ede25d7a299caea5bcf f183c4b8a562b11cc9269c4ff32f7ad2dcd94579
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+│ │ │ ├── line order
+│ │ │ │ @@ -1,11 +1,11 @@
+│ │ │ │  usr/lib/debug/.build-id/02/893844e44a58047666db742c060c09d0fc5f70.debug
+│ │ │ │  usr/lib/debug/.build-id/10/d84367abe6c0470dda5d86efc2b408493b75ac.debug
+│ │ │ │  usr/lib/debug/.build-id/11/305a4ee84870fd753eeb5673eff643b60c802a.debug
+│ │ │ │ -usr/lib/debug/.build-id/1c/553daa190ca0df8a77f80ae3a77ddeebe65203.debug
+│ │ │ │  usr/lib/debug/.build-id/25/a709d15c4e1018b871f963b56a682ec1aee127.debug
+│ │ │ │  usr/lib/debug/.build-id/3b/c9758e7306acdd1bcb0b15aa4064472201b903.debug
+│ │ │ │  usr/lib/debug/.build-id/3e/c57d6b14fe916a13b7957a249f00df0db06d81.debug
+│ │ │ │  usr/lib/debug/.build-id/53/f62d33dd00ed56c95d2f4e614a3e8487b88e38.debug
+│ │ │ │  usr/lib/debug/.build-id/82/c2ca4507d527bf33ca42e04e7154adda2f09a6.debug
+│ │ │ │  usr/lib/debug/.build-id/cc/d51bcef03e0f5f8dc0d36caad3fe86ba3f8c68.debug
+│ │ │ │  usr/lib/debug/.build-id/e6/6152c1680c226e34790ede25d7a299caea5bcf.debug
+│ │ │ │ +usr/lib/debug/.build-id/f1/83c4b8a562b11cc9269c4ff32f7ad2dcd94579.debug
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── file list
+│ │ │ @@ -5,26 +5,26 @@
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/02/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    98928 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/02/893844e44a58047666db742c060c09d0fc5f70.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/10/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    37056 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/10/d84367abe6c0470dda5d86efc2b408493b75ac.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/11/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)   290976 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/11/305a4ee84870fd753eeb5673eff643b60c802a.debug
+│ │ │ -drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/1c/
+│ │ │ --rw-r--r--   0 root         (0) root         (0)   132280 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/1c/553daa190ca0df8a77f80ae3a77ddeebe65203.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/25/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    65432 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/25/a709d15c4e1018b871f963b56a682ec1aee127.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/3b/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)   545536 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/3b/c9758e7306acdd1bcb0b15aa4064472201b903.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/3e/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)   429360 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/3e/c57d6b14fe916a13b7957a249f00df0db06d81.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/53/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    37496 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/53/f62d33dd00ed56c95d2f4e614a3e8487b88e38.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/82/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    37104 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/82/c2ca4507d527bf33ca42e04e7154adda2f09a6.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/cc/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)   264968 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/cc/d51bcef03e0f5f8dc0d36caad3fe86ba3f8c68.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/e6/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    37112 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/e6/6152c1680c226e34790ede25d7a299caea5bcf.debug
+│ │ │ +drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/f1/
+│ │ │ +-rw-r--r--   0 root         (0) root         (0)   131848 2026-11-05 08:58:56.000000 ./usr/lib/debug/.build-id/f1/83c4b8a562b11cc9269c4ff32f7ad2dcd94579.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 08:58:56.000000 ./usr/share/
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 08:58:56.000000 ./usr/share/doc/
+│ │ │  lrwxrwxrwx   0 root         (0) root         (0)        0 2026-11-05 08:58:56.000000 ./usr/share/doc/ros-jazzy-grid-map-msgs-dbgsym -> ros-jazzy-grid-map-msgs
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 1600360   	Blocks: 3128       IO Block: 4096   regular file
+│ +  Size: 1600336   	Blocks: 3128       IO Block: 4096   regular file
+│  Device: 252,0	Links: 1
+│ -Access: (0644/-rw-r--r--)  Uid: ( 1001/  runner)   Gid: ( 1001/  runner)
+│ +Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  ubuntu)   Gid: ( 1000/  ubuntu)
+│  
+│ -Modify: 2026-12-03 22:10:26.360677004 +0000
+│ +Modify: 2026-12-03 22:12:25.946978546 +0000

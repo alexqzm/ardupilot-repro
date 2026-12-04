@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-event-camera-tools",
+ "version": "3.1.4-1noble.20261105.104710",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T104710Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 64,
+ "env_seconds": 65,
+ "build_seconds": 344,
+ "builddeps": 15,
+ "installed": 894,
+ "installed_ros": 108,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "0a5bb2f2a9926b1f7aadd627603c87b619fcc111df49ed976188593089ffeb14",
+  "ours": "0a5bb2f2a9926b1f7aadd627603c87b619fcc111df49ed976188593089ffeb14",
+  "identical": true,
+  "official_size": 429992,
+  "ours_size": 429992
+ },
+ "dbgsym": {
+  "official": "09b74ab69a10f30773a2f1182c723b442a0d5ff66ea315c571e9eca249a1d3fb",
+  "ours": "09b74ab69a10f30773a2f1182c723b442a0d5ff66ea315c571e9eca249a1d3fb",
+  "identical": true,
+  "official_size": 13039150,
+  "ours_size": 13039150
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

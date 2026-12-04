@@ -1,0 +1,5 @@
+ros-jazzy-joint-command-topic-hardware-interface (1.2.0-1noble.20261105.142908) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Marq Rasmussen" <marq.razz@gmail.com>  Thu, 05 Nov 2026 06:29:08 -0800

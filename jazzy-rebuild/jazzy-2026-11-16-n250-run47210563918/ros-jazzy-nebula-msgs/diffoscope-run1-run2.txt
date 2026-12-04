@@ -1,0 +1,72 @@
+--- /home/runner/work/_temp/out/ros-jazzy-nebula-msgs/io/run1/ros-jazzy-nebula-msgs_1.3.1-1noble.20261105.061212_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-nebula-msgs/io/run2/ros-jazzy-nebula-msgs_1.3.1-1noble.20261105.061212_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 06:12:12.000000 debian-binary
+│ --rw-r--r--   0        0        0     3740 2026-11-05 06:12:12.000000 control.tar.zst
+│ --rw-r--r--   0        0        0    57659 2026-11-05 06:12:12.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0     3738 2026-11-05 06:12:12.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0    57648 2026-11-05 06:12:12.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/include/nebula_msgs/nebula_msgs/msg/detail/nebula_packets__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,17 +19,17 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "nebula_msgs/msg/detail/nebula_packet__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/lib/libnebula_msgs__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: e366ad95545d36db1bf2a32740fcc4fd0fd8d804
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: c86edee54f40e33be214fe2578718f2c33c09ecd
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 36366164 39353534 35643336 64623162 66ad95545d36db1b
+│ │ │ │ -  0x00000010 66326133 32373430 66636334 66643066 f2a32740fcc4fd0f
+│ │ │ │ -  0x00000020 64386438 30342e64 65627567 00000000 d8d804.debug....
+│ │ │ │ -  0x00000030 d26bd58e                            .k..
+│ │ │ │ +  0x00000000 36656465 65353466 34306533 33626532 6edee54f40e33be2
+│ │ │ │ +  0x00000010 31346665 32353738 37313866 32633333 14fe2578718f2c33
+│ │ │ │ +  0x00000020 63303965 63642e64 65627567 00000000 c09ecd.debug....
+│ │ │ │ +  0x00000030 d6630bd4                            .c..
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 61592     	Blocks: 128        IO Block: 4096   regular file
+│ +  Size: 61578     	Blocks: 128        IO Block: 4096   regular file
+│  Device: 259,1	Links: 1
+│  Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  packer)   Gid: ( 1000/  packer)
+│  
+│ -Modify: 2026-12-03 23:28:28.597420448 +0000
+│ +Modify: 2026-12-03 23:28:46.154810826 +0000

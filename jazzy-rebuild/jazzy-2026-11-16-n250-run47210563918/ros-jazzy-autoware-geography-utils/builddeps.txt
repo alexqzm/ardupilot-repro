@@ -1,0 +1,11 @@
+apt-src
+debhelper
+libgeographiclib-dev
+ros-jazzy-ament-cmake-auto
+ros-jazzy-autoware-cmake
+ros-jazzy-autoware-lanelet2-extension
+ros-jazzy-autoware-map-msgs
+ros-jazzy-geographic-msgs
+ros-jazzy-geometry-msgs
+ros-jazzy-lanelet2-io
+ros-jazzy-ros-workspace

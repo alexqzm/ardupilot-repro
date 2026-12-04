@@ -1,0 +1,5 @@
+ros-jazzy-autoware-behavior-velocity-planner-common (1.9.0-1noble.20261105.121652) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Zulfaqar Azmi" <zulfaqar.azmi@tier4.jp>  Thu, 05 Nov 2026 04:16:52 -0800

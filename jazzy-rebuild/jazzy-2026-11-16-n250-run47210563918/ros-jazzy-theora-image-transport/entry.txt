@@ -1,0 +1,5 @@
+ros-jazzy-theora-image-transport (4.0.7-1noble.20261105.115751) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Kenji Brameld <kenjibrameld@gmail.com>  Thu, 05 Nov 2026 03:57:51 -0800

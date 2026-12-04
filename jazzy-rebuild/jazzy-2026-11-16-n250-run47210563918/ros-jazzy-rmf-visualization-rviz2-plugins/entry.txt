@@ -1,0 +1,5 @@
+ros-jazzy-rmf-visualization-rviz2-plugins (2.3.2-1noble.20261105.115300) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Yadunund <yadunund@openrobotics.org>  Thu, 05 Nov 2026 03:53:00 -0800

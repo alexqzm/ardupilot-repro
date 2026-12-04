@@ -1,0 +1,5 @@
+ros-jazzy-ds-dbw-can (2.4.0-1noble.20261105.093335) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Kevin Hallenbeck" <khallenbeck@dataspeedinc.com>  Thu, 05 Nov 2026 01:33:36 -0800

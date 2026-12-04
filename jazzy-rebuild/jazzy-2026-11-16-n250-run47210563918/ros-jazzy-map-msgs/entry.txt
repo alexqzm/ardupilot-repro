@@ -1,0 +1,5 @@
+ros-jazzy-map-msgs (2.4.1-2noble.20261105.061819) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- David V. Lu!! <davidvlu@gmail.com>  Wed, 04 Nov 2026 22:18:19 -0800

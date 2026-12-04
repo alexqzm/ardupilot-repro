@@ -1,0 +1,5 @@
+ros-jazzy-ros2-medkit-action-status-bridge (0.6.0-1noble.20261105.092249) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "mfaferek93" <michal.faferek@selfpatch.ai>  Thu, 05 Nov 2026 01:22:49 -0800

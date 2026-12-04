@@ -1,0 +1,7 @@
+apt-src
+cmake
+debhelper
+libboost-all-dev
+libeigen3-dev
+libtbb-dev
+ros-jazzy-ros-workspace

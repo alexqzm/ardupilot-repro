@@ -1,0 +1,79 @@
+--- /home/runner/work/_temp/out/ros-jazzy-tobas-mission-msgs/official/ros-jazzy-tobas-mission-msgs_2.16.9-1noble.20261105.062448_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-tobas-mission-msgs/io/run1/ros-jazzy-tobas-mission-msgs_2.16.9-1noble.20261105.062448_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 06:24:48.000000 debian-binary
+│ --rw-r--r--   0        0        0     5297 2026-11-05 06:24:48.000000 control.tar.zst
+│ --rw-r--r--   0        0        0   154720 2026-11-05 06:24:48.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0     5298 2026-11-05 06:24:48.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0   154756 2026-11-05 06:24:48.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/include/tobas_mission_msgs/tobas_mission_msgs/action/detail/execute_mission__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -199,21 +199,21 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  #include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ +#include "tobas_mission_msgs/msg/detail/error_code__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "tobas_mission_msgs/msg/detail/mission__functions.h"
+│ │ │ -#include "tobas_mission_msgs/msg/detail/mission_item__functions.h"
+│ │ │  #include "tobas_mission_msgs/msg/detail/priority__functions.h"
+│ │ │ -#include "tobas_mission_msgs/msg/detail/error_code__functions.h"
+│ │ │ +#include "tobas_mission_msgs/msg/detail/mission_item__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/lib/libtobas_mission_msgs__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 6f9832a2ae38b77a48553c6eeac5aff1b32e96bc
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 2316a8432b2b1fc89d7bbd2bea0fa2f4e6c6206b
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 39383332 61326165 33386237 37613438 9832a2ae38b77a48
+│ │ │ │ -  0x00000010 35353363 36656561 63356166 66316233 553c6eeac5aff1b3
+│ │ │ │ -  0x00000020 32653936 62632e64 65627567 00000000 2e96bc.debug....
+│ │ │ │ -  0x00000030 312b9579                            1+.y
+│ │ │ │ +  0x00000000 31366138 34333262 32623166 63383964 16a8432b2b1fc89d
+│ │ │ │ +  0x00000010 37626264 32626561 30666132 66346536 7bbd2bea0fa2f4e6
+│ │ │ │ +  0x00000020 63363230 36622e64 65627567 00000000 c6206b.debug....
+│ │ │ │ +  0x00000030 c15421e9                            .T!.
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 160210    	Blocks: 320        IO Block: 4096   regular file
+│ +  Size: 160246    	Blocks: 320        IO Block: 4096   regular file
+│  Device: 259,1	Links: 1
+│ -Access: (0644/-rw-r--r--)  Uid: ( 1001/  runner)   Gid: ( 1001/  runner)
+│ +Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  packer)   Gid: ( 1000/  packer)
+│  
+│ -Modify: 2026-12-03 23:39:33.027022287 +0000
+│ +Modify: 2026-12-03 23:42:21.996553673 +0000

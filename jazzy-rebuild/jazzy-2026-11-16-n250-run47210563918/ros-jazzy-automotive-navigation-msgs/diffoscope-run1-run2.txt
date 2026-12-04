@@ -1,0 +1,115 @@
+--- /home/runner/work/_temp/out/ros-jazzy-automotive-navigation-msgs/io/run1/ros-jazzy-automotive-navigation-msgs_3.0.4-6noble.20261105.055940_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-automotive-navigation-msgs/io/run2/ros-jazzy-automotive-navigation-msgs_3.0.4-6noble.20261105.055940_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 05:59:40.000000 debian-binary
+│ --rw-r--r--   0        0        0     9284 2026-11-05 05:59:40.000000 control.tar.zst
+│ --rw-r--r--   0        0        0   157142 2026-11-05 05:59:40.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0     9288 2026-11-05 05:59:40.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0   157139 2026-11-05 05:59:40.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/include/automotive_navigation_msgs/automotive_navigation_msgs/msg/detail/point_of_interest_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,17 +19,17 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ +#include "automotive_navigation_msgs/msg/detail/point_of_interest__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "automotive_navigation_msgs/msg/detail/point_of_interest__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t automotive_navigation_msgs__msg__PointOfInterest__EXPECTED_HASH = {1, {
+│ │ │      0x9e, 0x29, 0xc1, 0xb1, 0x96, 0x23, 0x24, 0x86,
+│ │ │      0xaf, 0xd9, 0x19, 0xa9, 0x08, 0x60, 0xbf, 0xe5,
+│ │ │      0xae, 0x22, 0x12, 0xe0, 0x0c, 0x8b, 0x32, 0x39,
+│ │ ├── ./opt/ros/jazzy/include/automotive_navigation_msgs/automotive_navigation_msgs/msg/detail/point_of_interest_response__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -20,16 +20,16 @@
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "automotive_navigation_msgs/msg/detail/point_of_interest_status__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "automotive_navigation_msgs/msg/detail/point_of_interest_status__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t automotive_navigation_msgs__msg__PointOfInterestStatus__EXPECTED_HASH = {1, {
+│ │ │      0x90, 0x70, 0x7b, 0xda, 0x18, 0x71, 0xaa, 0x26,
+│ │ │      0xfd, 0x45, 0x00, 0x62, 0x89, 0x2c, 0xae, 0x74,
+│ │ │      0xaf, 0x8d, 0x02, 0xc0, 0xa3, 0x09, 0xd5, 0x2e,
+│ │ ├── ./opt/ros/jazzy/include/automotive_navigation_msgs/automotive_navigation_msgs/msg/detail/road_network_boundaries__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,18 +19,18 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │  #include "automotive_navigation_msgs/msg/detail/lane_boundary_array__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "automotive_navigation_msgs/msg/detail/lane_boundary__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t automotive_navigation_msgs__msg__LaneBoundary__EXPECTED_HASH = {1, {
+│ │ │      0xe0, 0x87, 0x31, 0xda, 0xf8, 0x94, 0x31, 0x49,
+│ │ │      0xaa, 0xc7, 0x0a, 0xc6, 0x47, 0xd5, 0x64, 0xd2,
+│ │ ├── ./opt/ros/jazzy/lib/libautomotive_navigation_msgs__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 619ebc906702ea257e8b6dc1aa96605d74d1ca22
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 8dcb64f746cd04a15ec4e1c31fdd02d9d8d3ee8e
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 39656263 39303637 30326561 32353765 9ebc906702ea257e
+│ │ │ │ -  0x00000010 38623664 63316161 39363630 35643734 8b6dc1aa96605d74
+│ │ │ │ -  0x00000020 64316361 32322e64 65627567 00000000 d1ca22.debug....
+│ │ │ │ -  0x00000030 bb56f950                            .V.P
+│ │ │ │ +  0x00000000 63623634 66373436 63643034 61313565 cb64f746cd04a15e
+│ │ │ │ +  0x00000010 63346531 63333166 64643032 64396438 c4e1c31fdd02d9d8
+│ │ │ │ +  0x00000020 64336565 38652e64 65627567 00000000 d3ee8e.debug....
+│ │ │ │ +  0x00000030 f5729ad1                            .r..
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 166618    	Blocks: 328        IO Block: 4096   regular file
+│ +  Size: 166620    	Blocks: 328        IO Block: 4096   regular file
+│  Device: 259,1	Links: 1
+│  Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  packer)   Gid: ( 1000/  packer)
+│  
+│ -Modify: 2026-12-03 23:09:02.483152307 +0000
+│ +Modify: 2026-12-03 23:09:47.713231934 +0000

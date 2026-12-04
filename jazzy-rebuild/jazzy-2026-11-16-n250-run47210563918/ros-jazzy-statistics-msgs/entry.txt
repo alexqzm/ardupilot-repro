@@ -1,0 +1,5 @@
+ros-jazzy-statistics-msgs (2.0.4-1noble.20261105.053737) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Geoffrey Biggs" <geoff@openrobotics.org>  Wed, 04 Nov 2026 21:37:38 -0800

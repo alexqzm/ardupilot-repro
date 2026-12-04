@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-autoware-euclidean-cluster-object-detector",
+ "version": "1.9.0-1noble.20261105.115342",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T115342Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 9,
+ "env_seconds": 74,
+ "build_seconds": 240,
+ "builddeps": 16,
+ "installed": 1254,
+ "installed_ros": 145,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "4bf72624d4d1c54214586a121ba878a228fe35ef986a0477edc114be24b08b1d",
+  "ours": "4bf72624d4d1c54214586a121ba878a228fe35ef986a0477edc114be24b08b1d",
+  "identical": true,
+  "official_size": 280026,
+  "ours_size": 280026
+ },
+ "dbgsym": {
+  "official": "e185eaf36d2b0dd02ff3ef51908fb76ea518072024e7add91e6e30158916c628",
+  "ours": "e185eaf36d2b0dd02ff3ef51908fb76ea518072024e7add91e6e30158916c628",
+  "identical": true,
+  "official_size": 8529636,
+  "ours_size": 8529636
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

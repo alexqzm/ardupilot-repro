@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-intra-process-demo",
+ "version": "0.33.11-1noble.20261105.090756",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T090756Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 12,
+ "env_seconds": 56,
+ "build_seconds": 252,
+ "builddeps": 8,
+ "installed": 877,
+ "installed_ros": 95,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "8580dbd3652216395a43936a7db9d4786610ba1c5605e3be03ca9515ec9455aa",
+  "ours": "8580dbd3652216395a43936a7db9d4786610ba1c5605e3be03ca9515ec9455aa",
+  "identical": true,
+  "official_size": 386974,
+  "ours_size": 386974
+ },
+ "dbgsym": {
+  "official": "6a780b36486d8d090f6095db14d1ad9d33a60e52a2525fbfa8a4ce80812e1f35",
+  "ours": "6a780b36486d8d090f6095db14d1ad9d33a60e52a2525fbfa8a4ce80812e1f35",
+  "identical": true,
+  "official_size": 11902240,
+  "ours_size": 11902240
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

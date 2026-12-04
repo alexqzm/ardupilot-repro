@@ -1,0 +1,115 @@
+--- /home/runner/work/_temp/out/ros-jazzy-fusioncore-ros/official/ros-jazzy-fusioncore-ros_0.5.0-1noble.20261105.110619_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-fusioncore-ros/io/run1/ros-jazzy-fusioncore-ros_0.5.0-1noble.20261105.110619_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 11:06:19.000000 debian-binary
+│ --rw-r--r--   0        0        0     5509 2026-11-05 11:06:19.000000 control.tar.zst
+│ --rw-r--r--   0        0        0   676300 2026-11-05 11:06:19.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0     5507 2026-11-05 11:06:19.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0   676338 2026-11-05 11:06:19.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/include/fusioncore_ros/fusioncore_ros/msg/detail/filter_health__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/fusioncore_ros/fusioncore_ros/msg/detail/gnss_status__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/fusioncore_ros/fusioncore_ros/srv/detail/from_ll__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -64,18 +64,18 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │  #include "geographic_msgs/msg/detail/geo_point__functions.h"
+│ │ │ -#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/lib/libfusioncore_ros__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: af6800f9b6943359a3058307051b3d62160847f2
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 37d43c58d8a9cde7b42ff65105ab782a1c55a053
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 36383030 66396236 39343333 35396133 6800f9b6943359a3
+│ │ │ │ -  0x00000010 30353833 30373035 31623364 36323136 058307051b3d6216
+│ │ │ │ -  0x00000020 30383437 66322e64 65627567 00000000 0847f2.debug....
+│ │ │ │ -  0x00000030 14a0dc79                            ...y
+│ │ │ │ +  0x00000000 64343363 35386438 61396364 65376234 d43c58d8a9cde7b4
+│ │ │ │ +  0x00000010 32666636 35313035 61623738 32613163 2ff65105ab782a1c
+│ │ │ │ +  0x00000020 35356130 35332e64 65627567 00000000 55a053.debug....
+│ │ │ │ +  0x00000030 5908bfb2                            Y...
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 682002    	Blocks: 1336       IO Block: 4096   regular file
+│ +  Size: 682038    	Blocks: 1336       IO Block: 4096   regular file
+│  Device: 252,0	Links: 1
+│ -Access: (0644/-rw-r--r--)  Uid: ( 1001/  runner)   Gid: ( 1001/  runner)
+│ +Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  ubuntu)   Gid: ( 1000/  ubuntu)
+│  
+│ -Modify: 2026-12-03 23:17:48.279704478 +0000
+│ +Modify: 2026-12-03 23:21:06.022998251 +0000

@@ -1,0 +1,209 @@
+--- /home/runner/work/_temp/out/ros-jazzy-soccer-model-msgs/official/ros-jazzy-soccer-model-msgs_1.0.0-2noble.20261105.062107_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-soccer-model-msgs/io/run1/ros-jazzy-soccer-model-msgs_1.0.0-2noble.20261105.062107_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 06:21:07.000000 debian-binary
+│ --rw-r--r--   0        0        0     5203 2026-11-05 06:21:07.000000 control.tar.zst
+│ --rw-r--r--   0        0        0    80495 2026-11-05 06:21:07.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0     5210 2026-11-05 06:21:07.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0    80474 2026-11-05 06:21:07.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/include/soccer_model_msgs/soccer_model_msgs/msg/detail/ball__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,21 +19,21 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ -#include "soccer_geometry_msgs/msg/detail/point_with_covariance__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "soccer_geometry_msgs/msg/detail/point_with_covariance__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/soccer_model_msgs/soccer_model_msgs/msg/detail/obstacle__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,21 +19,21 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ +#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t geometry_msgs__msg__Point__EXPECTED_HASH = {1, {
+│ │ │      0x69, 0x63, 0x08, 0x48, 0x42, 0xa9, 0xb0, 0x44,
+│ │ │      0x94, 0xd6, 0xb2, 0x94, 0x1d, 0x11, 0x44, 0x47,
+│ │ │      0x08, 0xd8, 0x92, 0xda, 0x2f, 0x4b, 0x09, 0x84,
+│ │ ├── ./opt/ros/jazzy/include/soccer_model_msgs/soccer_model_msgs/msg/detail/obstacle_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,24 +19,24 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ +#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  #include "soccer_model_msgs/msg/detail/obstacle__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/soccer_model_msgs/soccer_model_msgs/msg/detail/robot__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,22 +19,22 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ +#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ +#include "soccer_vision_attribute_msgs/msg/detail/robot__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ -#include "soccer_vision_attribute_msgs/msg/detail/robot__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t geometry_msgs__msg__Point__EXPECTED_HASH = {1, {
+│ │ │      0x69, 0x63, 0x08, 0x48, 0x42, 0xa9, 0xb0, 0x44,
+│ │ │      0x94, 0xd6, 0xb2, 0x94, 0x1d, 0x11, 0x44, 0x47,
+│ │ │      0x08, 0xd8, 0x92, 0xda, 0x2f, 0x4b, 0x09, 0x84,
+│ │ ├── ./opt/ros/jazzy/include/soccer_model_msgs/soccer_model_msgs/msg/detail/robot_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,25 +19,25 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ +#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ +#include "soccer_vision_attribute_msgs/msg/detail/robot__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "soccer_model_msgs/msg/detail/robot__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/pose_with_covariance__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/vector3__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "soccer_vision_attribute_msgs/msg/detail/robot__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/twist_with_covariance__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "soccer_model_msgs/msg/detail/robot__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/lib/libsoccer_model_msgs__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 59c99d298ef9f4ce35405cd3a425f80831c01988
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: e0b7680c1a55c85cd90636080c84a844284068a6
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 63393964 32393865 66396634 63653335 c99d298ef9f4ce35
+│ │ │ │ -  0x00000010 34303563 64336134 32356638 30383331 405cd3a425f80831
+│ │ │ │ -  0x00000020 63303139 38382e64 65627567 00000000 c01988.debug....
+│ │ │ │ -  0x00000030 98271d00                            .'..
+│ │ │ │ +  0x00000000 62373638 30633161 35356338 35636439 b7680c1a55c85cd9
+│ │ │ │ +  0x00000010 30363336 30383063 38346138 34343238 0636080c84a84428
+│ │ │ │ +  0x00000020 34303638 61362e64 65627567 00000000 4068a6.debug....
+│ │ │ │ +  0x00000030 4d6239f9                            Mb9.
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 85892     	Blocks: 168        IO Block: 4096   regular file
+│ +  Size: 85876     	Blocks: 168        IO Block: 4096   regular file
+│  Device: 252,0	Links: 1
+│ -Access: (0644/-rw-r--r--)  Uid: ( 1001/  runner)   Gid: ( 1001/  runner)
+│ +Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  ubuntu)   Gid: ( 1000/  ubuntu)
+│  
+│ -Modify: 2026-12-03 23:34:28.687034853 +0000
+│ +Modify: 2026-12-03 23:36:10.011015476 +0000

@@ -1,0 +1,5 @@
+ros-jazzy-gz-common-vendor (0.0.10-1noble.20261031.120939) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Addisu Z. Taddese" <addisuzt@intrinsic.ai>  Sat, 31 Oct 2026 04:09:39 -0800

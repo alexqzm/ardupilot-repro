@@ -1,0 +1,12 @@
+apt-src
+debhelper
+qtbase5-dev
+ros-jazzy-ament-cmake
+ros-jazzy-image-transport
+ros-jazzy-pluginlib
+ros-jazzy-rclcpp
+ros-jazzy-ros-image-to-qimage
+ros-jazzy-ros-workspace
+ros-jazzy-rqt-gui
+ros-jazzy-rqt-gui-cpp
+ros-jazzy-rqt-image-overlay-layer

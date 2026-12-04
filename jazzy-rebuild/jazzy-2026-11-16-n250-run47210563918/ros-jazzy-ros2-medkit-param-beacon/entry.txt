@@ -1,0 +1,5 @@
+ros-jazzy-ros2-medkit-param-beacon (0.6.0-1noble.20261105.114409) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "bburda" <bartoszburda93@gmail.com>  Thu, 05 Nov 2026 03:44:09 -0800

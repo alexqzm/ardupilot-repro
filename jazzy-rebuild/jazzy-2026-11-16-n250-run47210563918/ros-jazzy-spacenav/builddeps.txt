@@ -1,0 +1,10 @@
+apt-src
+debhelper
+libspnav-dev
+libx11-dev
+ros-jazzy-ament-cmake
+ros-jazzy-geometry-msgs
+ros-jazzy-rclcpp
+ros-jazzy-rclcpp-components
+ros-jazzy-ros-workspace
+ros-jazzy-sensor-msgs

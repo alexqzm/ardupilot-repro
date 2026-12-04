@@ -1,0 +1,48 @@
+{
+ "deb": "ros-jazzy-data-tamer-tools",
+ "version": "0.11.0-1noble.20261105.092318",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T092318Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 11,
+ "env_seconds": 100,
+ "build_seconds": 873,
+ "builddeps": 24,
+ "installed": 522,
+ "installed_ros": 115,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "0973c31d3b2612b441d22fdcd1f45018c8901e1c7f5bfec84f9452927ec860dc",
+  "ours": "873b8867b916dc0e825771d057e556f00744318c10339e3a75cb111df90120e8",
+  "identical": false,
+  "official_size": 710548,
+  "ours_size": 710532,
+  "diffoscope": "diffoscope-deb.txt"
+ },
+ "dbgsym": {
+  "official": "1f0d70820b7f173e1f7831a36add3834daa2f8383b8535098b3a88f5bfc34090",
+  "ours": "68de7a75029d9f4c7b836f4735e6e75793213dc6f5f71b7818a2599a141607a9",
+  "identical": false,
+  "official_size": 19134022,
+  "ours_size": 19133784,
+  "diffoscope": "diffoscope-dbgsym.txt"
+ },
+ "identical": false,
+ "repeat": {
+  "identical_to_run1": false,
+  "identical_to_official": false,
+  "diffoscope": "diffoscope-run1-run2.txt"
+ },
+ "hashseed": {
+  "run3_identical_to_run4": true,
+  "run3_identical_to_official": false
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-ur10-inverse-dynamics-solver",
+ "version": "2.0.3-1noble.20261105.170333",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T170333Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 12,
+ "env_seconds": 40,
+ "build_seconds": 76,
+ "builddeps": 6,
+ "installed": 562,
+ "installed_ros": 114,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "65a9c1dbf36dda3a25cb73ff2857f3a072bd65e64e586d9cf8958478e8e912d6",
+  "ours": "65a9c1dbf36dda3a25cb73ff2857f3a072bd65e64e586d9cf8958478e8e912d6",
+  "identical": true,
+  "official_size": 713484,
+  "ours_size": 713484
+ },
+ "dbgsym": {
+  "official": "6ba6143804c46186d8f2f5f1a8be1dd6f09e808f922ad2223bde1cddc1cf63a8",
+  "ours": "6ba6143804c46186d8f2f5f1a8be1dd6f09e808f922ad2223bde1cddc1cf63a8",
+  "identical": true,
+  "official_size": 4286,
+  "ours_size": 4286
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

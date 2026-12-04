@@ -1,0 +1,5 @@
+ros-jazzy-image-transport-plugins (4.0.7-1noble.20261105.120750) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Kenji Brameld <kenjibrameld@gmail.com>  Thu, 05 Nov 2026 04:07:51 -0800

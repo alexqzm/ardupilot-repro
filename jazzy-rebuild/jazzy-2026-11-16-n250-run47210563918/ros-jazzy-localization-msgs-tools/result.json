@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-localization-msgs-tools",
+ "version": "1.0.2-1noble.20261105.153228",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T153228Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 12,
+ "env_seconds": 37,
+ "build_seconds": 254,
+ "builddeps": 12,
+ "installed": 510,
+ "installed_ros": 111,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "06574f002650a662f93a3fb4fd0d538b1d2d2dbd7e68639eadf498d2cf3d5cd4",
+  "ours": "06574f002650a662f93a3fb4fd0d538b1d2d2dbd7e68639eadf498d2cf3d5cd4",
+  "identical": true,
+  "official_size": 483036,
+  "ours_size": 483036
+ },
+ "dbgsym": {
+  "official": "432aec63012df194cebfe84ba7fa18c94c9ce00a9470a7edc1b0c981a78c04b1",
+  "ours": "432aec63012df194cebfe84ba7fa18c94c9ce00a9470a7edc1b0c981a78c04b1",
+  "identical": true,
+  "official_size": 14136522,
+  "ours_size": 14136522
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

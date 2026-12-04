@@ -1,0 +1,5 @@
+ros-jazzy-rosbag2-interfaces (0.26.11-1noble.20261105.053651) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Michael Orlov <michael.orlov@apex.ai>  Wed, 04 Nov 2026 21:36:51 -0800

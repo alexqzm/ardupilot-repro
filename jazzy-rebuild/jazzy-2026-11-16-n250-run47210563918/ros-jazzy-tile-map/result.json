@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-tile-map",
+ "version": "4.2.0-2noble.20261106.081024",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261106T081024Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 57,
+ "env_seconds": 69,
+ "build_seconds": 182,
+ "builddeps": 14,
+ "installed": 977,
+ "installed_ros": 133,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "084a6f4d40f34b0a03367615139457f9d37149bca667eae1ea763347383d3564",
+  "ours": "084a6f4d40f34b0a03367615139457f9d37149bca667eae1ea763347383d3564",
+  "identical": true,
+  "official_size": 117154,
+  "ours_size": 117154
+ },
+ "dbgsym": {
+  "official": "2e38f848eb188e8705394dc048e568113f0b8ace40bd03fb01c77781e9860c52",
+  "ours": "2e38f848eb188e8705394dc048e568113f0b8ace40bd03fb01c77781e9860c52",
+  "identical": true,
+  "official_size": 2971454,
+  "ours_size": 2971454
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

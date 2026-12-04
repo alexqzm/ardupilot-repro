@@ -1,0 +1,5 @@
+ros-jazzy-jsk-data (3.0.5-1noble.20261110.154911) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Ryohei Ueda" <ueda@jsk.t.u-tokyo.ac.jp>  Tue, 10 Nov 2026 07:49:11 -0800

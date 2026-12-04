@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-leo-gz-plugins",
+ "version": "2.0.2-1noble.20261031.162656",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261031T162656Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 10,
+ "env_seconds": 62,
+ "build_seconds": 112,
+ "builddeps": 6,
+ "installed": 1101,
+ "installed_ros": 39,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "a48fc9c658d110fb10933d5c2e9ac85872c17bc327efd7fe4c01e4543cf3fa28",
+  "ours": "a48fc9c658d110fb10933d5c2e9ac85872c17bc327efd7fe4c01e4543cf3fa28",
+  "identical": true,
+  "official_size": 147108,
+  "ours_size": 147108
+ },
+ "dbgsym": {
+  "official": "d19afc30dc8674fe6a32fcc04bd1bda68901431a62841e26ab340e9a7bdfc998",
+  "ours": "d19afc30dc8674fe6a32fcc04bd1bda68901431a62841e26ab340e9a7bdfc998",
+  "identical": true,
+  "official_size": 3091940,
+  "ours_size": 3091940
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

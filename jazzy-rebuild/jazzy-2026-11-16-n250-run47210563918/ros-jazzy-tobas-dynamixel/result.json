@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-tobas-dynamixel",
+ "version": "2.16.9-1noble.20261109.141718",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261109T141718Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 56,
+ "env_seconds": 32,
+ "build_seconds": 37,
+ "builddeps": 4,
+ "installed": 347,
+ "installed_ros": 18,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "6fb0fb28bd7c20c46a227dd01f3c027e10fe16bae3ebd9a2d478543d88e63024",
+  "ours": "6fb0fb28bd7c20c46a227dd01f3c027e10fe16bae3ebd9a2d478543d88e63024",
+  "identical": true,
+  "official_size": 5408,
+  "ours_size": 5408
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

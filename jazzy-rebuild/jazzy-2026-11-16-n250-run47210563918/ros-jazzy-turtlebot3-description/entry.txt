@@ -1,0 +1,5 @@
+ros-jazzy-turtlebot3-description (2.3.7-1noble.20261110.035055) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Pyo" <pyo@robotis.com>  Mon, 09 Nov 2026 19:50:55 -0800

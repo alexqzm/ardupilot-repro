@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-gz-transport-vendor",
+ "version": "0.0.9-1noble.20261031.122401",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "vendor",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261031T122401Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 55,
+ "env_seconds": 37,
+ "build_seconds": 306,
+ "builddeps": 24,
+ "installed": 411,
+ "installed_ros": 12,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "40c7150b2a0ca023e4c82cc4a57333c23da9c1e65a4a869a7371a8a7990da7eb",
+  "ours": "40c7150b2a0ca023e4c82cc4a57333c23da9c1e65a4a869a7371a8a7990da7eb",
+  "identical": true,
+  "official_size": 597140,
+  "ours_size": 597140
+ },
+ "dbgsym": {
+  "official": "ac758026d9621c73fab1aeb3ea247f1d0180fcf6f33a36ed8ca54f096fac4869",
+  "ours": "ac758026d9621c73fab1aeb3ea247f1d0180fcf6f33a36ed8ca54f096fac4869",
+  "identical": true,
+  "official_size": 8519840,
+  "ours_size": 8519840
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

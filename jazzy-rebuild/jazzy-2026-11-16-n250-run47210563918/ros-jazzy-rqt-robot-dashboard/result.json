@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-rqt-robot-dashboard",
+ "version": "0.6.1-5noble.20261105.145710",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T145710Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 15,
+ "env_seconds": 35,
+ "build_seconds": 39,
+ "builddeps": 6,
+ "installed": 293,
+ "installed_ros": 1,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "90eeb67e87648186ca1599967bc3953f5c93f05295b6c82cd53fff034cb859b7",
+  "ours": "90eeb67e87648186ca1599967bc3953f5c93f05295b6c82cd53fff034cb859b7",
+  "identical": true,
+  "official_size": 58198,
+  "ours_size": 58198
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

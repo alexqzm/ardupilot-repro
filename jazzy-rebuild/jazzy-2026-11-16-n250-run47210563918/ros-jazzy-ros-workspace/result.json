@@ -1,0 +1,38 @@
+{
+ "deb": "ros-jazzy-ros-workspace",
+ "version": "1.0.3-7noble.20260224.191628",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20260217",
+ "image_digest": "ubuntu@sha256:186072bba1b2f436cbb91ef2567abca677337cfc786c86e107d25b7072feef0c",
+ "ubuntu_snapshot": "20260224T191628Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 18,
+ "env_seconds": 34,
+ "build_seconds": 46,
+ "builddeps": 5,
+ "installed": 333,
+ "installed_ros": 2,
+ "installed_ros_built_later": 1,
+ "installed_ros_built_later_list": [
+  "ros-jazzy-ament-cmake-core=2.5.7-1noble.20261024.193249"
+ ],
+ "main": {
+  "official": "872c06a8c2a8fbd7cc53605ffdb9834fc9044884e5be0195c9bde2f7812b21b4",
+  "ours": "8285406919f896597fc419b16e7cf963213479de332df2761c69454b21f7e346",
+  "identical": false,
+  "official_size": 14950,
+  "ours_size": 14938,
+  "diffoscope": "diffoscope-deb.txt"
+ },
+ "dbgsym": null,
+ "identical": false,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": false
+ }
+}

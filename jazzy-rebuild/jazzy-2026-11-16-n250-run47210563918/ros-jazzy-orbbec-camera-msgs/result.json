@@ -1,0 +1,48 @@
+{
+ "deb": "ros-jazzy-orbbec-camera-msgs",
+ "version": "2.10.7-1noble.20261110.132955",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "interfaces",
+ "status": "ok",
+ "image": "ubuntu:noble-20261110",
+ "image_digest": "ubuntu@sha256:73b999393d07f2bf65a40373778a44dc9a6d54ad7718d29247d8ff9413c4d6a8",
+ "ubuntu_snapshot": "20261110T132955Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 11,
+ "env_seconds": 41,
+ "build_seconds": 521,
+ "builddeps": 10,
+ "installed": 446,
+ "installed_ros": 77,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "f703dd0da0d36dd26f639d9d6e594feb790fd870d354801dde83b1dd68d29a85",
+  "ours": "73fa863402213315ab101854f69f7c97a946e8adbabe64ac38baf3cea8ca7a24",
+  "identical": false,
+  "official_size": 684006,
+  "ours_size": 683982,
+  "diffoscope": "diffoscope-deb.txt"
+ },
+ "dbgsym": {
+  "official": "f32ac947d0ff93ccf59d969c35464a9ee0ddd2304a5d6a93faaca6f70b8b6465",
+  "ours": "3e2aa7c34f12525589c654eb8fca51a97bf4fe307244dcd8d561914086011300",
+  "identical": false,
+  "official_size": 6560220,
+  "ours_size": 6560540,
+  "diffoscope": "diffoscope-dbgsym.txt"
+ },
+ "identical": false,
+ "repeat": {
+  "identical_to_run1": false,
+  "identical_to_official": false,
+  "diffoscope": "diffoscope-run1-run2.txt"
+ },
+ "hashseed": {
+  "run3_identical_to_run4": true,
+  "run3_identical_to_official": false
+ }
+}

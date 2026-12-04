@@ -1,0 +1,16 @@
+apt-src
+debhelper
+libpcl-dev
+ros-jazzy-ament-cmake-auto
+ros-jazzy-autoware-cmake
+ros-jazzy-autoware-perception-msgs
+ros-jazzy-autoware-point-types
+ros-jazzy-autoware-utils-debug
+ros-jazzy-autoware-utils-diagnostics
+ros-jazzy-autoware-utils-system
+ros-jazzy-geometry-msgs
+ros-jazzy-pcl-conversions
+ros-jazzy-rclcpp
+ros-jazzy-rclcpp-components
+ros-jazzy-ros-workspace
+ros-jazzy-sensor-msgs

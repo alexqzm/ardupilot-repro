@@ -1,0 +1,5 @@
+ros-jazzy-coal (3.0.3-2noble.20260825.051040) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Joseph Mirabel" <jmirabel@laas.fr>  Mon, 24 Aug 2026 21:10:40 -0800

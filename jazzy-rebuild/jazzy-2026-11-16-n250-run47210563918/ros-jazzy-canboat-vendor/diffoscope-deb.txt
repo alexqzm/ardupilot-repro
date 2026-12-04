@@ -1,0 +1,42 @@
+--- /home/runner/work/_temp/out/ros-jazzy-canboat-vendor/official/ros-jazzy-canboat-vendor_0.0.6-1noble.20260225.233346_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-canboat-vendor/io/run1/ros-jazzy-canboat-vendor_0.0.6-1noble.20260225.233346_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-02-25 23:33:46.000000 debian-binary
+│  -rw-r--r--   0        0        0     1336 2026-02-25 23:33:46.000000 control.tar.zst
+│ --rw-r--r--   0        0        0   311713 2026-02-25 23:33:46.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0   311709 2026-02-25 23:33:46.000000 data.tar.zst
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── file list
+│ │ │ @@ -30,17 +30,17 @@
+│ │ │  -rw-r--r--   0 root         (0) root         (0)        8 2026-02-25 23:33:46.000000 ./opt/ros/jazzy/share/ament_index/resource_index/parent_prefix_path/canboat_vendor
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-02-25 23:33:46.000000 ./opt/ros/jazzy/share/canboat_vendor/
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-02-25 23:33:46.000000 ./opt/ros/jazzy/share/canboat_vendor/cmake/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      432 2026-02-25 23:33:46.000000 ./opt/ros/jazzy/share/canboat_vendor/cmake/canboat_vendorConfig-version.cmake
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1304 2026-02-25 23:33:46.000000 ./opt/ros/jazzy/share/canboat_vendor/cmake/canboat_vendorConfig.cmake
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-02-25 23:33:46.000000 ./opt/ros/jazzy/share/canboat_vendor/environment/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)       41 2026-02-25 23:33:46.000000 ./opt/ros/jazzy/share/canboat_vendor/environment/ament_prefix_path.dsv
+│ │ │ --rw-r--r--   0 root         (0) root         (0)      160 2026-02-23 15:57:35.000000 ./opt/ros/jazzy/share/canboat_vendor/environment/ament_prefix_path.sh
+│ │ │ +-rw-r--r--   0 root         (0) root         (0)      160 2026-02-25 23:33:46.000000 ./opt/ros/jazzy/share/canboat_vendor/environment/ament_prefix_path.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)       41 2026-02-25 23:33:46.000000 ./opt/ros/jazzy/share/canboat_vendor/environment/path.dsv
+│ │ │ --rw-r--r--   0 root         (0) root         (0)      185 2026-02-23 15:57:35.000000 ./opt/ros/jazzy/share/canboat_vendor/environment/path.sh
+│ │ │ +-rw-r--r--   0 root         (0) root         (0)      185 2026-02-25 23:33:46.000000 ./opt/ros/jazzy/share/canboat_vendor/environment/path.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1594 2026-02-25 23:33:46.000000 ./opt/ros/jazzy/share/canboat_vendor/local_setup.bash
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      109 2026-02-25 23:33:46.000000 ./opt/ros/jazzy/share/canboat_vendor/local_setup.dsv
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     4992 2026-02-25 23:33:46.000000 ./opt/ros/jazzy/share/canboat_vendor/local_setup.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1957 2026-02-25 23:33:46.000000 ./opt/ros/jazzy/share/canboat_vendor/local_setup.zsh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      176 2026-02-25 23:33:46.000000 ./opt/ros/jazzy/share/canboat_vendor/package.dsv
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      651 2025-08-08 16:56:08.000000 ./opt/ros/jazzy/share/canboat_vendor/package.xml
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-02-25 23:33:46.000000 ./usr/
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 313242    	Blocks: 616        IO Block: 4096   regular file
+│ +  Size: 313238    	Blocks: 616        IO Block: 4096   regular file
+│  Device: 252,0	Links: 1
+│ -Access: (0644/-rw-r--r--)  Uid: ( 1001/  runner)   Gid: ( 1001/  runner)
+│ +Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  ubuntu)   Gid: ( 1000/  ubuntu)
+│  
+│ -Modify: 2026-12-04 00:24:01.569397358 +0000
+│ +Modify: 2026-12-04 00:25:34.479069881 +0000

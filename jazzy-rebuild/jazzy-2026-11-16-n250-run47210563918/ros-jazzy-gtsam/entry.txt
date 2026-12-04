@@ -1,0 +1,5 @@
+ros-jazzy-gtsam (4.2.0-4noble.20260225.055319) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Frank Dellaert <gtsam@lists.gatech.edu>  Tue, 24 Feb 2026 21:53:20 -0800

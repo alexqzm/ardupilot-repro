@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-autoware-twist2accel",
+ "version": "1.9.0-1noble.20261105.113732",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T113732Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 16,
+ "env_seconds": 41,
+ "build_seconds": 136,
+ "builddeps": 12,
+ "installed": 547,
+ "installed_ros": 134,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "b0125c173c45119106299047d0e66e50ac9efd4c8dab7a60f4a37e6878c1d6ff",
+  "ours": "b0125c173c45119106299047d0e66e50ac9efd4c8dab7a60f4a37e6878c1d6ff",
+  "identical": true,
+  "official_size": 147464,
+  "ours_size": 147464
+ },
+ "dbgsym": {
+  "official": "b66e9d7cc550d23240bd65d63a4732895d53f0232a7ec3b9350060580bd1320c",
+  "ours": "b66e9d7cc550d23240bd65d63a4732895d53f0232a7ec3b9350060580bd1320c",
+  "identical": true,
+  "official_size": 2984072,
+  "ours_size": 2984072
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

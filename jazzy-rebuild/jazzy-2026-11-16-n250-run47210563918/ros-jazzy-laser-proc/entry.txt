@@ -1,0 +1,5 @@
+ros-jazzy-laser-proc (1.0.2-7noble.20261105.094112) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Chad Rockey <chadrockey@willowgarage.com>  Thu, 05 Nov 2026 01:41:12 -0800

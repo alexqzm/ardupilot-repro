@@ -1,0 +1,5 @@
+ros-jazzy-kuka-external-control-sdk (2.0.0-1noble.20261031.120933) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Gergely Kovacs" <kovacsge.work@gmail.com>  Sat, 31 Oct 2026 04:09:34 -0800

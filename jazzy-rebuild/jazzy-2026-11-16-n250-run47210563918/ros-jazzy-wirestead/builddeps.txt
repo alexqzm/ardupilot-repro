@@ -1,0 +1,7 @@
+apt-src
+cmake
+debhelper
+libboost-dev
+libboost-system-dev
+libspdlog-dev
+ros-jazzy-ros-workspace

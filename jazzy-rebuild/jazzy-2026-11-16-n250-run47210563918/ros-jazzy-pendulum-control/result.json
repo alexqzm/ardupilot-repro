@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-pendulum-control",
+ "version": "0.33.11-1noble.20261105.091401",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T091401Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 10,
+ "env_seconds": 39,
+ "build_seconds": 123,
+ "builddeps": 8,
+ "installed": 493,
+ "installed_ros": 97,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "dad4fcd21ee1001267e326b9dc932f0cddda9ea407f2a746c91c91195811d2d1",
+  "ours": "dad4fcd21ee1001267e326b9dc932f0cddda9ea407f2a746c91c91195811d2d1",
+  "identical": true,
+  "official_size": 247040,
+  "ours_size": 247040
+ },
+ "dbgsym": {
+  "official": "c7f11a7c465fb774837dd1b6e069475cb933ea310b970b5e67bed3bbda3ef019",
+  "ours": "c7f11a7c465fb774837dd1b6e069475cb933ea310b970b5e67bed3bbda3ef019",
+  "identical": true,
+  "official_size": 5274482,
+  "ours_size": 5274482
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

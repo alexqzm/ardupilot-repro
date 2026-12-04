@@ -1,0 +1,48 @@
+{
+ "deb": "ros-jazzy-tobas-mission-msgs",
+ "version": "2.16.9-1noble.20261105.062448",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "interfaces",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T062448Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 63,
+ "env_seconds": 30,
+ "build_seconds": 161,
+ "builddeps": 8,
+ "installed": 444,
+ "installed_ros": 75,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "c83e0113d4b50742d0fa9fc224400ccc4718665c497570d127200e0b878aa1de",
+  "ours": "615d3f2ef70783f0c63a90973365498c9dbf2a05bace6c3c7aadf59da6cfe606",
+  "identical": false,
+  "official_size": 160210,
+  "ours_size": 160246,
+  "diffoscope": "diffoscope-deb.txt"
+ },
+ "dbgsym": {
+  "official": "07739a95ffc033e8ece0c318deb68de2f4d180dbeb751eb8c0f06bd714f8cff5",
+  "ours": "3f4b5d849141b2ca3d71892cecd0173a3b0ecfc33c47468fa47cf851f5d25607",
+  "identical": false,
+  "official_size": 1015278,
+  "ours_size": 1014612,
+  "diffoscope": "diffoscope-dbgsym.txt"
+ },
+ "identical": false,
+ "repeat": {
+  "identical_to_run1": false,
+  "identical_to_official": false,
+  "diffoscope": "diffoscope-run1-run2.txt"
+ },
+ "hashseed": {
+  "run3_identical_to_run4": true,
+  "run3_identical_to_official": false
+ }
+}

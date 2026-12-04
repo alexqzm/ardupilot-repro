@@ -1,0 +1,42 @@
+--- /home/runner/work/_temp/out/ros-jazzy-lanelet2-python/official/ros-jazzy-lanelet2-python_1.2.3-1noble.20260618.175523_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-lanelet2-python/io/run1/ros-jazzy-lanelet2-python_1.2.3-1noble.20260618.175523_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-06-18 17:55:23.000000 debian-binary
+│  -rw-r--r--   0        0        0     1816 2026-06-18 17:55:23.000000 control.tar.zst
+│ --rw-r--r--   0        0        0  1160783 2026-06-18 17:55:23.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0  1160770 2026-06-18 17:55:23.000000 data.tar.zst
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── file list
+│ │ │ @@ -47,17 +47,17 @@
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1195 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/cmake/auto_dep_vars.cmake
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    15671 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/cmake/lanelet2_pythonAutoDepsConfig.cmake
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     4192 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/cmake/lanelet2_pythonConfig.cmake
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1861 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/cmake/lanelet2_pythonConfigVersion.cmake
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     4691 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/cmake/lanelet2_pythonTargets.cmake
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/environment/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)       41 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/environment/ament_prefix_path.dsv
+│ │ │ --rw-r--r--   0 root         (0) root         (0)      160 2026-02-23 15:57:35.000000 ./opt/ros/jazzy/share/lanelet2_python/environment/ament_prefix_path.sh
+│ │ │ +-rw-r--r--   0 root         (0) root         (0)      160 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/environment/ament_prefix_path.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)       41 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/environment/path.dsv
+│ │ │ --rw-r--r--   0 root         (0) root         (0)      185 2026-02-23 15:57:35.000000 ./opt/ros/jazzy/share/lanelet2_python/environment/path.sh
+│ │ │ +-rw-r--r--   0 root         (0) root         (0)      185 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/environment/path.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)       34 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/environment/pythonpath.dsv
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      166 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/environment/pythonpath.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1594 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/local_setup.bash
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      111 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/local_setup.dsv
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     4994 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/local_setup.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1957 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/local_setup.zsh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      180 2026-06-18 17:55:23.000000 ./opt/ros/jazzy/share/lanelet2_python/package.dsv
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 1162792   	Blocks: 2272       IO Block: 4096   regular file
+│ +  Size: 1162778   	Blocks: 2272       IO Block: 4096   regular file
+│  Device: 259,1	Links: 1
+│ -Access: (0644/-rw-r--r--)  Uid: ( 1001/  runner)   Gid: ( 1001/  runner)
+│ +Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  packer)   Gid: ( 1000/  packer)
+│  
+│ -Modify: 2026-12-03 22:18:38.708434248 +0000
+│ +Modify: 2026-12-03 22:24:15.806474456 +0000

@@ -1,0 +1,7 @@
+apt-src
+cmake
+debhelper
+libncurses-dev
+ros-jazzy-iceoryx-hoofs
+ros-jazzy-iceoryx-posh
+ros-jazzy-ros-workspace

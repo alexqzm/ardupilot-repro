@@ -1,0 +1,11 @@
+apt-src
+debhelper
+ros-jazzy-ament-cmake
+ros-jazzy-geometry-msgs
+ros-jazzy-ros-workspace
+ros-jazzy-rosidl-default-generators
+ros-jazzy-rosidl-typesupport-fastrtps-c
+ros-jazzy-rosidl-typesupport-fastrtps-cpp
+ros-jazzy-soccer-geometry-msgs
+ros-jazzy-soccer-vision-attribute-msgs
+ros-jazzy-std-msgs

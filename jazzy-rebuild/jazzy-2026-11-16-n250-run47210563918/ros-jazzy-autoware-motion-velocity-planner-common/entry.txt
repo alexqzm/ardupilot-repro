@@ -1,0 +1,5 @@
+ros-jazzy-autoware-motion-velocity-planner-common (1.9.0-1noble.20261105.160035) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Maxime Clement" <maxime.clement@tier4.jp>  Thu, 05 Nov 2026 08:00:35 -0800

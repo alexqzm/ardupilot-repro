@@ -1,0 +1,8 @@
+apt-src
+debhelper
+dh-python
+python3-all
+python3-pandas
+python3-setuptools
+ros-jazzy-ros-workspace
+ros-jazzy-tracetools-read

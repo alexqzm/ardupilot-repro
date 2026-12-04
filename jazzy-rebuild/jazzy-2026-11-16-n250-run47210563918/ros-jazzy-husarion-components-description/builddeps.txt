@@ -1,0 +1,11 @@
+apt-src
+debhelper
+ros-jazzy-ament-cmake
+ros-jazzy-depthai-descriptions
+ros-jazzy-realsense2-description
+ros-jazzy-robotiq-description
+ros-jazzy-ros-workspace
+ros-jazzy-ur-description
+ros-jazzy-urdf
+ros-jazzy-xacro
+ros-jazzy-zed-description

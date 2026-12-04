@@ -1,0 +1,9 @@
+apt-src
+debhelper
+libspdlog-dev
+ros-jazzy-ament-cmake-ros
+ros-jazzy-rcl-logging-interface
+ros-jazzy-rcpputils
+ros-jazzy-rcutils
+ros-jazzy-ros-workspace
+ros-jazzy-spdlog-vendor

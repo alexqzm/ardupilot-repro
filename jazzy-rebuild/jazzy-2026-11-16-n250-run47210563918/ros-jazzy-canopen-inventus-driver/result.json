@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-canopen-inventus-driver",
+ "version": "0.1.3-1noble.20261105.115951",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T115951Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 15,
+ "env_seconds": 134,
+ "build_seconds": 166,
+ "builddeps": 18,
+ "installed": 672,
+ "installed_ros": 116,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "b29d41840f00e367c95537862e6d3b5845c828cfe3175afec1231d3049f8c4cd",
+  "ours": "b29d41840f00e367c95537862e6d3b5845c828cfe3175afec1231d3049f8c4cd",
+  "identical": true,
+  "official_size": 305888,
+  "ours_size": 305888
+ },
+ "dbgsym": {
+  "official": "180e25dd269de2a1af71afbb7d733cb98420c2fb0192d7d9ab2f0695891f5f34",
+  "ours": "180e25dd269de2a1af71afbb7d733cb98420c2fb0192d7d9ab2f0695891f5f34",
+  "identical": true,
+  "official_size": 6763388,
+  "ours_size": 6763388
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

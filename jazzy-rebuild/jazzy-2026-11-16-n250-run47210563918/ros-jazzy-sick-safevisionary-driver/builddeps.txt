@@ -1,0 +1,12 @@
+apt-src
+debhelper
+libboost-dev
+ros-jazzy-ament-cmake
+ros-jazzy-cv-bridge
+ros-jazzy-lifecycle-msgs
+ros-jazzy-rclcpp
+ros-jazzy-rclcpp-lifecycle
+ros-jazzy-ros-workspace
+ros-jazzy-sensor-msgs
+ros-jazzy-sick-safevisionary-base
+ros-jazzy-sick-safevisionary-interfaces

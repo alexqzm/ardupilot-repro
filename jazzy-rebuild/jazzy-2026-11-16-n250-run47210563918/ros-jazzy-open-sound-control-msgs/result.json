@@ -1,0 +1,43 @@
+{
+ "deb": "ros-jazzy-open-sound-control-msgs",
+ "version": "0.0.2-1noble.20261105.053353",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "interfaces",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T053353Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 13,
+ "env_seconds": 36,
+ "build_seconds": 78,
+ "builddeps": 7,
+ "installed": 442,
+ "installed_ros": 73,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "5eb0b6b7666bf8c514f454226eee956bafcc82ea177e3d97eb40c8ca56eaeab9",
+  "ours": "4a9575c11b8ec4660c9f2431ef0df73b62eddd465bf6140dd61e6e2292b659ec",
+  "identical": false,
+  "official_size": 64152,
+  "ours_size": 64152,
+  "diffoscope": "diffoscope-deb.txt"
+ },
+ "dbgsym": {
+  "official": "ce7af5d499b14910fa21a6e6f4fc5186c4a48744dc10d61870fb80ad3029789d",
+  "ours": "39a86c663065dc08ad33055623c0f834df9a900742618f89f79a5d08f28ff722",
+  "identical": false,
+  "official_size": 348566,
+  "ours_size": 348518,
+  "diffoscope": "diffoscope-dbgsym.txt"
+ },
+ "identical": false,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": false
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-mrpt-comms",
+ "version": "3.6.2-1noble.20261109.080840",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261109T080840Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 90,
+ "env_seconds": 32,
+ "build_seconds": 73,
+ "builddeps": 9,
+ "installed": 330,
+ "installed_ros": 9,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "3cfc7bc0d9da9b83576acd0cde969b48fecc4ea5d28c2c1b1080a01b87e8c51c",
+  "ours": "3cfc7bc0d9da9b83576acd0cde969b48fecc4ea5d28c2c1b1080a01b87e8c51c",
+  "identical": true,
+  "official_size": 144160,
+  "ours_size": 144160
+ },
+ "dbgsym": {
+  "official": "20f362bc43686ad26a8c8e01eaa0896b5ebc47912d1ac4581d846211252a0882",
+  "ours": "20f362bc43686ad26a8c8e01eaa0896b5ebc47912d1ac4581d846211252a0882",
+  "identical": true,
+  "official_size": 641444,
+  "ours_size": 641444
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

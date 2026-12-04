@@ -1,0 +1,8 @@
+apt-src
+cmake
+debhelper
+pybind11-dev
+python3-dev
+ros-jazzy-mrpt-common
+ros-jazzy-mrpt-rtti
+ros-jazzy-ros-workspace

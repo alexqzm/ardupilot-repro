@@ -1,0 +1,139 @@
+--- /home/runner/work/_temp/out/ros-jazzy-septentrio-gnss-driver/io/run1/ros-jazzy-septentrio-gnss-driver_1.5.0-1noble.20261105.105454_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-septentrio-gnss-driver/io/run2/ros-jazzy-septentrio-gnss-driver_1.5.0-1noble.20261105.105454_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 10:54:54.000000 debian-binary
+│ --rw-r--r--   0        0        0    16428 2026-11-05 10:54:54.000000 control.tar.zst
+│ --rw-r--r--   0        0        0  1066736 2026-11-05 10:54:54.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0    16426 2026-11-05 10:54:54.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0  1066773 2026-11-05 10:54:54.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/include/septentrio_gnss_driver/septentrio_gnss_driver/msg/detail/base_vector_cart__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,18 +19,18 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ +#include "septentrio_gnss_driver/msg/detail/vector_info_cart__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "septentrio_gnss_driver/msg/detail/block_header__functions.h"
+│ │ │ -#include "septentrio_gnss_driver/msg/detail/vector_info_cart__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/septentrio_gnss_driver/septentrio_gnss_driver/msg/detail/base_vector_geod__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -21,16 +21,16 @@
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "septentrio_gnss_driver/msg/detail/block_header__functions.h"
+│ │ │  #include "septentrio_gnss_driver/msg/detail/vector_info_geod__functions.h"
+│ │ │ +#include "septentrio_gnss_driver/msg/detail/block_header__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/septentrio_gnss_driver/septentrio_gnss_driver/msg/detail/meas_epoch__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,19 +19,19 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "septentrio_gnss_driver/msg/detail/meas_epoch_channel_type2__functions.h"
+│ │ │  #include "septentrio_gnss_driver/msg/detail/meas_epoch_channel_type1__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "septentrio_gnss_driver/msg/detail/block_header__functions.h"
+│ │ │ -#include "septentrio_gnss_driver/msg/detail/meas_epoch_channel_type2__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/septentrio_gnss_driver/septentrio_gnss_driver/msg/detail/rf_status__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,18 +19,18 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ +#include "septentrio_gnss_driver/msg/detail/rf_band__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "septentrio_gnss_driver/msg/detail/block_header__functions.h"
+│ │ │ -#include "septentrio_gnss_driver/msg/detail/rf_band__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/lib/libseptentrio_gnss_driver__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: e3e99a44807f9453428cb504be287a430c598b03
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 79d0bb645f6b569482b1b2ce38cb2467e0435276
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 65393961 34343830 37663934 35333432 e99a44807f945342
+│ │ │ │ -  0x00000010 38636235 30346265 32383761 34333063 8cb504be287a430c
+│ │ │ │ -  0x00000020 35393862 30332e64 65627567 00000000 598b03.debug....
+│ │ │ │ -  0x00000030 017e2e31                            .~.1
+│ │ │ │ +  0x00000000 64306262 36343566 36623536 39343832 d0bb645f6b569482
+│ │ │ │ +  0x00000010 62316232 63653338 63623234 36376530 b1b2ce38cb2467e0
+│ │ │ │ +  0x00000020 34333532 37362e64 65627567 00000000 435276.debug....
+│ │ │ │ +  0x00000030 c0973076                            ..0v
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 1083356   	Blocks: 2120       IO Block: 4096   regular file
+│ +  Size: 1083392   	Blocks: 2120       IO Block: 4096   regular file
+│  Device: 252,0	Links: 1
+│  Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  ubuntu)   Gid: ( 1000/  ubuntu)
+│  
+│ -Modify: 2026-12-03 23:41:36.998990921 +0000
+│ +Modify: 2026-12-03 23:47:31.083029728 +0000

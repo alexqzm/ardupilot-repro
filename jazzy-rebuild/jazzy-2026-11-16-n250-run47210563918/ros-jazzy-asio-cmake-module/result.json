@@ -1,0 +1,53 @@
+{
+ "deb": "ros-jazzy-asio-cmake-module",
+ "version": "1.2.0-4noble.20260225.232707",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20260217",
+ "image_digest": "ubuntu@sha256:186072bba1b2f436cbb91ef2567abca677337cfc786c86e107d25b7072feef0c",
+ "ubuntu_snapshot": "20260225T232707Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 18,
+ "env_seconds": 29,
+ "build_seconds": 52,
+ "builddeps": 4,
+ "installed": 349,
+ "installed_ros": 18,
+ "installed_ros_built_later": 16,
+ "installed_ros_built_later_list": [
+  "ros-jazzy-ament-cmake=2.5.7-1noble.20261025.225914",
+  "ros-jazzy-ament-cmake-core=2.5.7-1noble.20261024.193249",
+  "ros-jazzy-ament-cmake-export-definitions=2.5.7-1noble.20261025.200000",
+  "ros-jazzy-ament-cmake-export-dependencies=2.5.7-1noble.20261025.201752",
+  "ros-jazzy-ament-cmake-export-include-directories=2.5.7-1noble.20261025.195958",
+  "ros-jazzy-ament-cmake-export-interfaces=2.5.7-1noble.20261025.201729",
+  "ros-jazzy-ament-cmake-export-libraries=2.5.7-1noble.20261025.200044",
+  "ros-jazzy-ament-cmake-export-link-flags=2.5.7-1noble.20261025.200049",
+  "ros-jazzy-ament-cmake-export-targets=2.5.7-1noble.20261025.201824",
+  "ros-jazzy-ament-cmake-gen-version-h=2.5.7-1noble.20261025.200052",
+  "ros-jazzy-ament-cmake-include-directories=2.5.7-1noble.20261025.200108",
+  "ros-jazzy-ament-cmake-libraries=2.5.7-1noble.20261025.200118",
+  "ros-jazzy-ament-cmake-python=2.5.7-1noble.20261025.200156",
+  "ros-jazzy-ament-cmake-target-dependencies=2.5.7-1noble.20261025.201826",
+  "ros-jazzy-ament-cmake-test=2.5.7-1noble.20261025.201953",
+  "ros-jazzy-ament-cmake-version=2.5.7-1noble.20261025.200158"
+ ],
+ "main": {
+  "official": "bc261fdb32a0d0679a107dc56cadf433dcfd82f393ab98f0b795ab43aca95e7d",
+  "ours": "fb31796c6d30c9b19315a8585ac3b0a7735ef4b7f285a19d176c2e3e232577e0",
+  "identical": false,
+  "official_size": 5936,
+  "ours_size": 5926,
+  "diffoscope": "diffoscope-deb.txt"
+ },
+ "dbgsym": null,
+ "identical": false,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": false
+ }
+}

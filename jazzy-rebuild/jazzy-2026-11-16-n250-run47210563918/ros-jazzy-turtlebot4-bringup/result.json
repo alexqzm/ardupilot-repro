@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-turtlebot4-bringup",
+ "version": "2.0.1-2noble.20261106.084014",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261106T084014Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 12,
+ "env_seconds": 89,
+ "build_seconds": 71,
+ "builddeps": 17,
+ "installed": 1193,
+ "installed_ros": 253,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "b783edf7bb1ae3474222e5bf9f7e7d4fc8e457a4171377206d690489f509b83f",
+  "ours": "b783edf7bb1ae3474222e5bf9f7e7d4fc8e457a4171377206d690489f509b83f",
+  "identical": true,
+  "official_size": 12060,
+  "ours_size": 12060
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

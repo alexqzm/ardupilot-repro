@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-gmock-vendor",
+ "version": "1.14.9000-2noble.20260225.143751",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "vendor",
+ "status": "ok",
+ "image": "ubuntu:noble-20260217",
+ "image_digest": "ubuntu@sha256:186072bba1b2f436cbb91ef2567abca677337cfc786c86e107d25b7072feef0c",
+ "ubuntu_snapshot": "20260225T143751Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 15,
+ "env_seconds": 42,
+ "build_seconds": 40,
+ "builddeps": 4,
+ "installed": 300,
+ "installed_ros": 1,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "3d4de557a07dc41e2abb1201964a892d79dffc5855dd805c009ad2e7386c44fb",
+  "ours": "3d4de557a07dc41e2abb1201964a892d79dffc5855dd805c009ad2e7386c44fb",
+  "identical": true,
+  "official_size": 101688,
+  "ours_size": 101688
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-autoware-perception-objects-converter",
+ "version": "1.9.0-1noble.20261105.094001",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T094001Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 19,
+ "env_seconds": 42,
+ "build_seconds": 130,
+ "builddeps": 11,
+ "installed": 506,
+ "installed_ros": 104,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "8138ba17659b3a6c402c6c641136c8383b031970b0e20ab4c5510286ead27de8",
+  "ours": "8138ba17659b3a6c402c6c641136c8383b031970b0e20ab4c5510286ead27de8",
+  "identical": true,
+  "official_size": 125420,
+  "ours_size": 125420
+ },
+ "dbgsym": {
+  "official": "2b808f821cbd7f5c4e494902834710545c074e06773feb268efb061e54e11297",
+  "ours": "2b808f821cbd7f5c4e494902834710545c074e06773feb268efb061e54e11297",
+  "identical": true,
+  "official_size": 2422996,
+  "ours_size": 2422996
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

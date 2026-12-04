@@ -1,0 +1,5 @@
+ros-jazzy-orbbec-camera-msgs (2.10.7-1noble.20261110.132955) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- yalian <yalian@orbbec.com>  Tue, 10 Nov 2026 05:29:55 -0800

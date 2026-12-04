@@ -1,0 +1,5 @@
+ros-jazzy-pointcloud-conversions (0.0.2-1noble.20261105.113012) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "li9i" <alexandros.filotheou@gmail.com>  Thu, 05 Nov 2026 03:30:12 -0800

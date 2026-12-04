@@ -1,0 +1,75 @@
+--- /home/runner/work/_temp/out/ros-jazzy-cob-msgs/io/run1/ros-jazzy-cob-msgs_2.8.12-1noble.20261105.060554_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-cob-msgs/io/run2/ros-jazzy-cob-msgs_2.8.12-1noble.20261105.060554_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 06:05:55.000000 debian-binary
+│ --rw-r--r--   0        0        0     6218 2026-11-05 06:05:55.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0     6217 2026-11-05 06:05:55.000000 control.tar.zst
+│  -rw-r--r--   0        0        0   118781 2026-11-05 06:05:55.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/include/cob_msgs/cob_msgs/msg/detail/dashboard_state__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,20 +19,20 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ +#include "cob_msgs/msg/detail/emergency_stop_state__functions.h"
+│ │ │ +#include "diagnostic_msgs/msg/detail/key_value__functions.h"
+│ │ │ +#include "cob_msgs/msg/detail/power_state__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "diagnostic_msgs/msg/detail/diagnostic_status__functions.h"
+│ │ │ -#include "cob_msgs/msg/detail/power_state__functions.h"
+│ │ │ -#include "cob_msgs/msg/detail/emergency_stop_state__functions.h"
+│ │ │ -#include "diagnostic_msgs/msg/detail/key_value__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/lib/libcob_msgs__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: aafde4c7ba8f315f32046744485a5ebbddd0af2c
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: a36b334b71ba00ac7aab51227a17a3760c439295
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 66646534 63376261 38663331 35663332 fde4c7ba8f315f32
+│ │ │ │ -  0x00000010 30343637 34343438 35613565 62626464 046744485a5ebbdd
+│ │ │ │ -  0x00000020 64306166 32632e64 65627567 00000000 d0af2c.debug....
+│ │ │ │ -  0x00000030 87b6b1f6                            ....
+│ │ │ │ +  0x00000000 36623333 34623731 62613030 61633761 6b334b71ba00ac7a
+│ │ │ │ +  0x00000010 61623531 32323761 31376133 37363063 ab51227a17a3760c
+│ │ │ │ +  0x00000020 34333932 39352e64 65627567 00000000 439295.debug....
+│ │ │ │ +  0x00000030 80d4064a                            ...J
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│    Size: 125192    	Blocks: 248        IO Block: 4096   regular file
+│  Device: 8,1	Links: 1
+│  Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  packer)   Gid: ( 1000/  packer)
+│  
+│ -Modify: 2026-12-03 23:14:58.700561489 +0000
+│ +Modify: 2026-12-03 23:15:39.971304727 +0000

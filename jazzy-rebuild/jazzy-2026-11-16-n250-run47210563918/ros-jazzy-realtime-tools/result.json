@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-realtime-tools",
+ "version": "3.14.1-1noble.20261105.103417",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T103417Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 83,
+ "env_seconds": 42,
+ "build_seconds": 47,
+ "builddeps": 10,
+ "installed": 494,
+ "installed_ros": 95,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "cb612c4b1f902ec9217b78d944610d32cd10077f45b07d23322746ab73fd97ee",
+  "ours": "cb612c4b1f902ec9217b78d944610d32cd10077f45b07d23322746ab73fd97ee",
+  "identical": true,
+  "official_size": 55238,
+  "ours_size": 55238
+ },
+ "dbgsym": {
+  "official": "66c135536535d893519db521ccb9596b6a1b8a3291bc8cd0822c77d33ac863ff",
+  "ours": "66c135536535d893519db521ccb9596b6a1b8a3291bc8cd0822c77d33ac863ff",
+  "identical": true,
+  "official_size": 291286,
+  "ours_size": 291286
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

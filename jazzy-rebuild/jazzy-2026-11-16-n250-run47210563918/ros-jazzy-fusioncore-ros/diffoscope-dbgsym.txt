@@ -1,0 +1,87 @@
+--- /home/runner/work/_temp/out/ros-jazzy-fusioncore-ros/official/ros-jazzy-fusioncore-ros-dbgsym_0.5.0-1noble.20261105.110619_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-fusioncore-ros/io/run1/ros-jazzy-fusioncore-ros-dbgsym_0.5.0-1noble.20261105.110619_amd64.ddeb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 11:06:19.000000 debian-binary
+│ --rw-r--r--   0        0        0     1015 2026-11-05 11:06:19.000000 control.tar.zst
+│ --rw-r--r--   0        0        0  9772629 2026-11-05 11:06:19.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0     1013 2026-11-05 11:06:19.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0  9772164 2026-11-05 11:06:19.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./control
+│ │ │ @@ -6,8 +6,8 @@
+│ │ │  Architecture: amd64
+│ │ │  Maintainer: "Manan Kharwar" <manan.kharwar@ansys.com>
+│ │ │  Installed-Size: 11872
+│ │ │  Depends: ros-jazzy-fusioncore-ros (= 0.5.0-1noble.20261105.110619)
+│ │ │  Section: debug
+│ │ │  Priority: optional
+│ │ │  Description: debug symbols for ros-jazzy-fusioncore-ros
+│ │ │ -Build-Ids: 0b9f8de1a9e8b9a487b49033bc065c76b887b0bc 0c44361ce74849560ae76c55579c5e3d58a071f5 38aeb66a8b537c1c0f6372dcd343cc17752eda2a 3b943566e737908a1a9dda598eee916080e3da6d 758085b87ff84d0c8b2a9c2a0218ee121001079e 79f63846760fd97d62dadd5dab91ea1bf472317f 88ce3e80381e379da3ceae40b9de64f3d605d795 925f782c20971cd941d7754e10eecc820304419c 968dd5b5bbc504ffb1e3d5c1245380ab59620dfc af6800f9b6943359a3058307051b3d62160847f2 c7024c532e0453fd5b1b75d1d0a178b422eaf495 f19f8bc303ba399f22cde2a40bb44b441fb66720
+│ │ │ +Build-Ids: 0b9f8de1a9e8b9a487b49033bc065c76b887b0bc 0c44361ce74849560ae76c55579c5e3d58a071f5 37d43c58d8a9cde7b42ff65105ab782a1c55a053 38aeb66a8b537c1c0f6372dcd343cc17752eda2a 3b943566e737908a1a9dda598eee916080e3da6d 758085b87ff84d0c8b2a9c2a0218ee121001079e 79f63846760fd97d62dadd5dab91ea1bf472317f 88ce3e80381e379da3ceae40b9de64f3d605d795 925f782c20971cd941d7754e10eecc820304419c 968dd5b5bbc504ffb1e3d5c1245380ab59620dfc c7024c532e0453fd5b1b75d1d0a178b422eaf495 f19f8bc303ba399f22cde2a40bb44b441fb66720
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+│ │ │ ├── line order
+│ │ │ │ @@ -1,12 +1,12 @@
+│ │ │ │  usr/lib/debug/.build-id/0b/9f8de1a9e8b9a487b49033bc065c76b887b0bc.debug
+│ │ │ │  usr/lib/debug/.build-id/0c/44361ce74849560ae76c55579c5e3d58a071f5.debug
+│ │ │ │ +usr/lib/debug/.build-id/37/d43c58d8a9cde7b42ff65105ab782a1c55a053.debug
+│ │ │ │  usr/lib/debug/.build-id/38/aeb66a8b537c1c0f6372dcd343cc17752eda2a.debug
+│ │ │ │  usr/lib/debug/.build-id/3b/943566e737908a1a9dda598eee916080e3da6d.debug
+│ │ │ │  usr/lib/debug/.build-id/75/8085b87ff84d0c8b2a9c2a0218ee121001079e.debug
+│ │ │ │  usr/lib/debug/.build-id/79/f63846760fd97d62dadd5dab91ea1bf472317f.debug
+│ │ │ │  usr/lib/debug/.build-id/88/ce3e80381e379da3ceae40b9de64f3d605d795.debug
+│ │ │ │  usr/lib/debug/.build-id/92/5f782c20971cd941d7754e10eecc820304419c.debug
+│ │ │ │  usr/lib/debug/.build-id/96/8dd5b5bbc504ffb1e3d5c1245380ab59620dfc.debug
+│ │ │ │ -usr/lib/debug/.build-id/af/6800f9b6943359a3058307051b3d62160847f2.debug
+│ │ │ │  usr/lib/debug/.build-id/c7/024c532e0453fd5b1b75d1d0a178b422eaf495.debug
+│ │ │ │  usr/lib/debug/.build-id/f1/9f8bc303ba399f22cde2a40bb44b441fb66720.debug
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── file list
+│ │ │ @@ -3,30 +3,30 @@
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/lib/
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/lib/debug/
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/0b/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    21920 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/0b/9f8de1a9e8b9a487b49033bc065c76b887b0bc.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/0c/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    32504 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/0c/44361ce74849560ae76c55579c5e3d58a071f5.debug
+│ │ │ +drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/37/
+│ │ │ +-rw-r--r--   0 root         (0) root         (0)    61504 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/37/d43c58d8a9cde7b42ff65105ab782a1c55a053.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/38/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    21928 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/38/aeb66a8b537c1c0f6372dcd343cc17752eda2a.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/3b/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    82312 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/3b/943566e737908a1a9dda598eee916080e3da6d.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/75/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    20264 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/75/8085b87ff84d0c8b2a9c2a0218ee121001079e.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/79/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    58560 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/79/f63846760fd97d62dadd5dab91ea1bf472317f.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/88/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)   183104 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/88/ce3e80381e379da3ceae40b9de64f3d605d795.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/92/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)   251480 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/92/5f782c20971cd941d7754e10eecc820304419c.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/96/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    21888 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/96/8dd5b5bbc504ffb1e3d5c1245380ab59620dfc.debug
+│ │ │ -drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/af/
+│ │ │ --rw-r--r--   0 root         (0) root         (0)    61504 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/af/6800f9b6943359a3058307051b3d62160847f2.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/c7/
+│ │ │  -rw-r--r--   0 root         (0) root         (0) 11230776 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/c7/024c532e0453fd5b1b75d1d0a178b422eaf495.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/f1/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)   143200 2026-11-05 11:06:19.000000 ./usr/lib/debug/.build-id/f1/9f8bc303ba399f22cde2a40bb44b441fb66720.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/share/
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/share/doc/
+│ │ │  lrwxrwxrwx   0 root         (0) root         (0)        0 2026-11-05 11:06:19.000000 ./usr/share/doc/ros-jazzy-fusioncore-ros-dbgsym -> ros-jazzy-fusioncore-ros
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 9773838   	Blocks: 19096      IO Block: 4096   regular file
+│ +  Size: 9773370   	Blocks: 19096      IO Block: 4096   regular file
+│  Device: 252,0	Links: 1
+│ -Access: (0644/-rw-r--r--)  Uid: ( 1001/  runner)   Gid: ( 1001/  runner)
+│ +Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  ubuntu)   Gid: ( 1000/  ubuntu)
+│  
+│ -Modify: 2026-12-03 23:17:48.414703702 +0000
+│ +Modify: 2026-12-03 23:21:06.579004130 +0000

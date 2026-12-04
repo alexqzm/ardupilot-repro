@@ -1,0 +1,5 @@
+ros-jazzy-lanelet2-python (1.2.3-1noble.20260618.175523) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Fabian Immel" <fabian.immel@kit.edu>  Thu, 18 Jun 2026 09:55:23 -0800

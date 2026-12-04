@@ -1,0 +1,10 @@
+apt-src
+cmake
+debhelper
+libeigen3-dev
+pybind11-dev
+python3-dev
+ros-jazzy-mrpt-common
+ros-jazzy-mrpt-config
+ros-jazzy-mrpt-math
+ros-jazzy-ros-workspace

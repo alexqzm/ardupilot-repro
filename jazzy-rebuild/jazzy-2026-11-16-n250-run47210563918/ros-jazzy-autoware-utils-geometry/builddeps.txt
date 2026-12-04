@@ -1,0 +1,11 @@
+apt-src
+debhelper
+libboost-system-dev
+ros-jazzy-ament-cmake-auto
+ros-jazzy-autoware-cmake
+ros-jazzy-autoware-internal-planning-msgs
+ros-jazzy-autoware-utils-math
+ros-jazzy-ros-workspace
+ros-jazzy-tf2
+ros-jazzy-tf2-eigen
+ros-jazzy-tf2-geometry-msgs

@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-tobas",
+ "version": "2.16.9-1noble.20261109.142438",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261109T142438Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 40,
+ "env_seconds": 26,
+ "build_seconds": 29,
+ "builddeps": 4,
+ "installed": 347,
+ "installed_ros": 18,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "f8788243f5aacb597d055504eb289a26b0f09cc545309bcbdf1de422921dcd48",
+  "ours": "f8788243f5aacb597d055504eb289a26b0f09cc545309bcbdf1de422921dcd48",
+  "identical": true,
+  "official_size": 6956,
+  "ours_size": 6956
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

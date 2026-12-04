@@ -1,0 +1,5 @@
+ros-jazzy-autoware-geography-utils (1.9.0-1noble.20261105.111515) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Yamato Ando" <yamato.ando@tier4.jp>  Thu, 05 Nov 2026 03:15:15 -0800

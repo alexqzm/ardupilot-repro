@@ -1,0 +1,5 @@
+ros-jazzy-leo-msgs (3.2.0-1noble.20261105.055326) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Fictionlab <support@fictionlab.pl>  Wed, 04 Nov 2026 21:53:27 -0800

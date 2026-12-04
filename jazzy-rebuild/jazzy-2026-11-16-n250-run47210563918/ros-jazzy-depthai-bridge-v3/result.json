@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-depthai-bridge-v3",
+ "version": "3.2.1-1noble.20261105.105702",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T105702Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 54,
+ "env_seconds": 116,
+ "build_seconds": 269,
+ "builddeps": 23,
+ "installed": 936,
+ "installed_ros": 131,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "b0178e8d368951166ed03a2a353a754d2766da9b573ce6cdb4776cc816595e0a",
+  "ours": "b0178e8d368951166ed03a2a353a754d2766da9b573ce6cdb4776cc816595e0a",
+  "identical": true,
+  "official_size": 196234,
+  "ours_size": 196234
+ },
+ "dbgsym": {
+  "official": "8b90ee89d3781089be7226d720c27a58878052e912d88f29947bd68149e47882",
+  "ours": "8b90ee89d3781089be7226d720c27a58878052e912d88f29947bd68149e47882",
+  "identical": true,
+  "official_size": 4346002,
+  "ours_size": 4346002
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

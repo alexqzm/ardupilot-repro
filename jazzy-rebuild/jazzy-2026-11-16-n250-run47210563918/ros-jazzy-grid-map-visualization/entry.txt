@@ -1,0 +1,5 @@
+ros-jazzy-grid-map-visualization (2.2.2-2noble.20261105.143322) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Maximilian Wulf <mwulf@anybotics.com>  Thu, 05 Nov 2026 06:33:22 -0800

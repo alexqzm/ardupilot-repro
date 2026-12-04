@@ -1,0 +1,5 @@
+ros-jazzy-microstrain-inertial-driver (4.10.0-2noble.20261105.153220) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Rob Fisher" <rob.fisher@parker.com>  Thu, 05 Nov 2026 07:32:20 -0800

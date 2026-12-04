@@ -1,0 +1,5 @@
+ros-jazzy-autoware-internal-planning-msgs (1.16.0-1noble.20261105.062812) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Yukihiro Saito" <yukihiro.saito@tier4.jp>  Wed, 04 Nov 2026 22:28:12 -0800

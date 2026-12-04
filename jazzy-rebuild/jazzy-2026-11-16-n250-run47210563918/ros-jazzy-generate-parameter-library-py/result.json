@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-generate-parameter-library-py",
+ "version": "0.7.7-1noble.20261006.141408",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "python",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261006T141408Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 15,
+ "env_seconds": 32,
+ "build_seconds": 41,
+ "builddeps": 10,
+ "installed": 310,
+ "installed_ros": 1,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "12f85fbc89bd8d0ae50644a04257cc9859309c333b86eccd2e5ef64d65d89c77",
+  "ours": "12f85fbc89bd8d0ae50644a04257cc9859309c333b86eccd2e5ef64d65d89c77",
+  "identical": true,
+  "official_size": 58174,
+  "ours_size": 58174
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

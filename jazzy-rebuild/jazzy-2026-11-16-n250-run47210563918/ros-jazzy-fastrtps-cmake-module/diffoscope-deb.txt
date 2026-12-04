@@ -1,0 +1,42 @@
+--- /home/runner/work/_temp/out/ros-jazzy-fastrtps-cmake-module/official/ros-jazzy-fastrtps-cmake-module_3.6.4-1noble.20260603.150331_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-fastrtps-cmake-module/io/run1/ros-jazzy-fastrtps-cmake-module_3.6.4-1noble.20260603.150331_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-06-03 15:03:31.000000 debian-binary
+│  -rw-r--r--   0        0        0      975 2026-06-03 15:03:31.000000 control.tar.zst
+│ --rw-r--r--   0        0        0     5826 2026-06-03 15:03:31.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0     5815 2026-06-03 15:03:31.000000 data.tar.zst
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── file list
+│ │ │ @@ -16,17 +16,17 @@
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-06-03 15:03:31.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/cmake/Modules/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     3064 2026-06-02 09:56:58.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/cmake/Modules/FindFastRTPS.cmake
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      694 2026-06-02 09:56:58.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/cmake/fastrtps_cmake_module-extras.cmake
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      432 2026-06-03 15:03:31.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/cmake/fastrtps_cmake_moduleConfig-version.cmake
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1429 2026-06-03 15:03:31.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/cmake/fastrtps_cmake_moduleConfig.cmake
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-06-03 15:03:31.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/environment/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)       41 2026-06-03 15:03:31.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/environment/ament_prefix_path.dsv
+│ │ │ --rw-r--r--   0 root         (0) root         (0)      160 2026-02-23 15:57:35.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/environment/ament_prefix_path.sh
+│ │ │ +-rw-r--r--   0 root         (0) root         (0)      160 2026-06-03 15:03:31.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/environment/ament_prefix_path.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)       41 2026-06-03 15:03:31.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/environment/path.dsv
+│ │ │ --rw-r--r--   0 root         (0) root         (0)      185 2026-02-23 15:57:35.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/environment/path.sh
+│ │ │ +-rw-r--r--   0 root         (0) root         (0)      185 2026-06-03 15:03:31.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/environment/path.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1594 2026-06-03 15:03:31.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/local_setup.bash
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      123 2026-06-03 15:03:31.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/local_setup.dsv
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     5006 2026-06-03 15:03:31.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/local_setup.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1957 2026-06-03 15:03:31.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/local_setup.zsh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      204 2026-06-03 15:03:31.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/package.dsv
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      807 2026-06-02 09:56:58.000000 ./opt/ros/jazzy/share/fastrtps_cmake_module/package.xml
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-06-03 15:03:31.000000 ./usr/
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 6994      	Blocks: 16         IO Block: 4096   regular file
+│ +  Size: 6984      	Blocks: 16         IO Block: 4096   regular file
+│  Device: 252,0	Links: 1
+│ -Access: (0644/-rw-r--r--)  Uid: ( 1001/  runner)   Gid: ( 1001/  runner)
+│ +Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  ubuntu)   Gid: ( 1000/  ubuntu)
+│  
+│ -Modify: 2026-12-03 23:51:34.895103801 +0000
+│ +Modify: 2026-12-03 23:52:45.498863876 +0000

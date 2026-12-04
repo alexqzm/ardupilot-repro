@@ -1,0 +1,12 @@
+apt-src
+cmake
+debhelper
+doxygen
+git
+libboost-all-dev
+libeigen3-dev
+python3-dev
+python3-numpy
+python3-scipy
+ros-jazzy-jrl-cmakemodules
+ros-jazzy-ros-workspace

@@ -1,0 +1,12 @@
+apt-src
+debhelper
+ros-jazzy-ament-cmake
+ros-jazzy-mrpt-hwdrivers
+ros-jazzy-mrpt-libros-bridge
+ros-jazzy-mrpt-msgs
+ros-jazzy-mrpt-sensorlib
+ros-jazzy-nmea-msgs
+ros-jazzy-rclcpp-components
+ros-jazzy-ros-environment
+ros-jazzy-ros-workspace
+ros-jazzy-tf2-ros

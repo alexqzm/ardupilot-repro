@@ -1,0 +1,5 @@
+ros-jazzy-rplidar-ros (2.1.0-4noble.20261105.093035) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Hunter L. Allen <hunterlallen@protonmail.com>  Thu, 05 Nov 2026 01:30:35 -0800

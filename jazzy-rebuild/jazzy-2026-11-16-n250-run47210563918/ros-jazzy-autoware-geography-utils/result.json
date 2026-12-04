@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-autoware-geography-utils",
+ "version": "1.9.0-1noble.20261105.111515",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T111515Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 16,
+ "env_seconds": 45,
+ "build_seconds": 101,
+ "builddeps": 11,
+ "installed": 755,
+ "installed_ros": 132,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "965bb06ae7076978aa5768c17d806f73b855ca90cb0a4c11f579569ea0387378",
+  "ours": "965bb06ae7076978aa5768c17d806f73b855ca90cb0a4c11f579569ea0387378",
+  "identical": true,
+  "official_size": 20948,
+  "ours_size": 20948
+ },
+ "dbgsym": {
+  "official": "40204d22b22279db3a25a06ff08f81ed1073632ba61cf0efb894a8f86c60fe8b",
+  "ours": "40204d22b22279db3a25a06ff08f81ed1073632ba61cf0efb894a8f86c60fe8b",
+  "identical": true,
+  "official_size": 185030,
+  "ours_size": 185030
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

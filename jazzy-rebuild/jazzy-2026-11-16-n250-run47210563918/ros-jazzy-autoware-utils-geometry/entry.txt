@@ -1,0 +1,5 @@
+ros-jazzy-autoware-utils-geometry (1.9.0-1noble.20261105.112947) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Jian Kang" <egon.kang@autocore.ai>  Thu, 05 Nov 2026 03:29:47 -0800

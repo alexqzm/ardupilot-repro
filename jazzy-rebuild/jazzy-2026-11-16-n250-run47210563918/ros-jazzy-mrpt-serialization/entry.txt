@@ -1,0 +1,5 @@
+ros-jazzy-mrpt-serialization (3.6.2-1noble.20261109.021057) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Jose-Luis Blanco-Claraco" <joseluisblancoc@gmail.com>  Sun, 08 Nov 2026 18:10:58 -0800

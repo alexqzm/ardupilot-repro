@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-microstrain-inertial-rqt",
+ "version": "4.10.0-2noble.20261105.150902",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T150902Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 40,
+ "env_seconds": 38,
+ "build_seconds": 47,
+ "builddeps": 13,
+ "installed": 674,
+ "installed_ros": 102,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "9f31a993b8d81e78fdef3a1fd02750264036637d9cb0cba442e13c5979e3a3a4",
+  "ours": "9f31a993b8d81e78fdef3a1fd02750264036637d9cb0cba442e13c5979e3a3a4",
+  "identical": true,
+  "official_size": 69782,
+  "ours_size": 69782
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

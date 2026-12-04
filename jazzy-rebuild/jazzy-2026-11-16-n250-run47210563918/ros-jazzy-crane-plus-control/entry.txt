@@ -1,0 +1,5 @@
+ros-jazzy-crane-plus-control (3.0.0-1noble.20261109.140958) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- RT Corporation <shop@rt-net.jp>  Mon, 09 Nov 2026 06:09:58 -0800

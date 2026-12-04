@@ -1,0 +1,39 @@
+--- /home/runner/work/_temp/out/ros-jazzy-gtsam/official/ros-jazzy-gtsam_4.2.0-4noble.20260225.055319_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-gtsam/io/run1/ros-jazzy-gtsam_4.2.0-4noble.20260225.055319_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-02-25 05:53:20.000000 debian-binary
+│  -rw-r--r--   0        0        0    12717 2026-02-25 05:53:20.000000 control.tar.zst
+│ --rw-r--r--   0        0        0  2153333 2026-02-25 05:53:20.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0  2153314 2026-02-25 05:53:20.000000 data.tar.zst
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── file list
+│ │ │ @@ -118,15 +118,15 @@
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     5405 2024-04-22 08:42:56.000000 ./opt/ros/jazzy/include/gtsam/geometry/Line3.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     4213 2024-04-22 08:42:56.000000 ./opt/ros/jazzy/include/gtsam/geometry/OrientedPlane3.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    10442 2024-04-22 08:42:56.000000 ./opt/ros/jazzy/include/gtsam/geometry/PinholeCamera.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    13873 2024-04-22 08:42:56.000000 ./opt/ros/jazzy/include/gtsam/geometry/PinholePose.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1954 2024-04-22 08:42:56.000000 ./opt/ros/jazzy/include/gtsam/geometry/PinholeSet.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     3894 2024-04-22 08:42:56.000000 ./opt/ros/jazzy/include/gtsam/geometry/Point2.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     2945 2024-04-22 08:42:56.000000 ./opt/ros/jazzy/include/gtsam/geometry/Point3.h
+│ │ │ --rw-r--r--   0 root         (0) root         (0)    10808 2026-02-25 05:53:19.000000 ./opt/ros/jazzy/include/gtsam/geometry/Pose2.h
+│ │ │ +-rw-r--r--   0 root         (0) root         (0)    10808 2026-02-25 05:53:20.000000 ./opt/ros/jazzy/include/gtsam/geometry/Pose2.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    14362 2024-04-22 08:42:56.000000 ./opt/ros/jazzy/include/gtsam/geometry/Pose3.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     5417 2024-04-22 08:42:56.000000 ./opt/ros/jazzy/include/gtsam/geometry/Quaternion.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     6273 2024-04-22 08:42:56.000000 ./opt/ros/jazzy/include/gtsam/geometry/Rot2.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    20354 2024-04-22 08:42:56.000000 ./opt/ros/jazzy/include/gtsam/geometry/Rot3.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     5582 2024-04-22 08:42:56.000000 ./opt/ros/jazzy/include/gtsam/geometry/SO3.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     3191 2024-04-22 08:42:56.000000 ./opt/ros/jazzy/include/gtsam/geometry/SO4.h
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     3517 2024-04-22 08:42:56.000000 ./opt/ros/jazzy/include/gtsam/geometry/SOn-inl.h
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 2166244   	Blocks: 4232       IO Block: 4096   regular file
+│ +  Size: 2166224   	Blocks: 4232       IO Block: 4096   regular file
+│  Device: 259,1	Links: 1
+│ -Access: (0644/-rw-r--r--)  Uid: ( 1001/  runner)   Gid: ( 1001/  runner)
+│ +Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  packer)   Gid: ( 1000/  packer)
+│  
+│ -Modify: 2026-12-03 22:11:19.487669653 +0000
+│ +Modify: 2026-12-03 22:50:46.986780365 +0000

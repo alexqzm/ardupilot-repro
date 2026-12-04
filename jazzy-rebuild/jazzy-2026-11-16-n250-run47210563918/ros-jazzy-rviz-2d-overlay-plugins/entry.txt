@@ -1,0 +1,5 @@
+ros-jazzy-rviz-2d-overlay-plugins (1.4.2-1noble.20261105.105823) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Team Spatzenhirn" <team-spatzenhirn@uni-ulm.de>  Thu, 05 Nov 2026 02:58:23 -0800

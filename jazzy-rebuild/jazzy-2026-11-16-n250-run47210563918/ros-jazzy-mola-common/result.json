@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-mola-common",
+ "version": "0.6.1-1noble.20261025.230749",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261025T230749Z",
+ "source_from": "gbp",
+ "entry_from": "official",
+ "prep_seconds": 46,
+ "env_seconds": 31,
+ "build_seconds": 29,
+ "builddeps": 8,
+ "installed": 356,
+ "installed_ros": 24,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "53bf064716be75dd15af0f4e77b8b2889d56b190ceb2f6aecab212da235f2328",
+  "ours": "53bf064716be75dd15af0f4e77b8b2889d56b190ceb2f6aecab212da235f2328",
+  "identical": true,
+  "official_size": 11722,
+  "ours_size": 11722
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

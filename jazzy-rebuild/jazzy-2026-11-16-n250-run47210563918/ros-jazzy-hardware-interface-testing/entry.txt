@@ -1,0 +1,5 @@
+ros-jazzy-hardware-interface-testing (4.50.0-1noble.20261105.140125) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Bence Magyar" <bence.magyar.robotics@gmail.com>  Thu, 05 Nov 2026 06:01:25 -0800

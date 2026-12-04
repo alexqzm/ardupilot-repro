@@ -1,0 +1,5 @@
+ros-jazzy-fuse-models (1.1.6-1noble.20261105.140205) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Tom Moore" <tmoore@locusrobotics.com>  Thu, 05 Nov 2026 06:02:05 -0800

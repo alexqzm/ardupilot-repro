@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-zenoh-security-tools",
+ "version": "0.2.13-1noble.20261105.063423",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T063423Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 17,
+ "env_seconds": 31,
+ "build_seconds": 91,
+ "builddeps": 9,
+ "installed": 444,
+ "installed_ros": 73,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "6925d77385f714f4655667fae5af8ec280812dfd3789485f6b8b43045c4355a5",
+  "ours": "6925d77385f714f4655667fae5af8ec280812dfd3789485f6b8b43045c4355a5",
+  "identical": true,
+  "official_size": 83226,
+  "ours_size": 83226
+ },
+ "dbgsym": {
+  "official": "e9045a00bda3e41b8cc36a5a869e0b3c155ee9b3abd10d62d574357bbafb6fac",
+  "ours": "e9045a00bda3e41b8cc36a5a869e0b3c155ee9b3abd10d62d574357bbafb6fac",
+  "identical": true,
+  "official_size": 1048240,
+  "ours_size": 1048240
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

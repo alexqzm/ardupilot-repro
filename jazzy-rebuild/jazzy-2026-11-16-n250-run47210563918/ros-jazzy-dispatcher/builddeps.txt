@@ -1,0 +1,12 @@
+apt-src
+debhelper
+libqt5opengl5-dev
+libyaml-cpp-dev
+qtbase5-dev
+ros-jazzy-ament-cmake
+ros-jazzy-builtin-interfaces
+ros-jazzy-rclcpp
+ros-jazzy-ros-workspace
+ros-jazzy-sensor-msgs
+ros-jazzy-std-msgs
+ros-jazzy-std-srvs

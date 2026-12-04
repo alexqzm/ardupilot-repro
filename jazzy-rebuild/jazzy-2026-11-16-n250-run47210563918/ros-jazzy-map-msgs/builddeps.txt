@@ -1,0 +1,10 @@
+apt-src
+debhelper
+ros-jazzy-ament-cmake
+ros-jazzy-nav-msgs
+ros-jazzy-ros-workspace
+ros-jazzy-rosidl-default-generators
+ros-jazzy-rosidl-typesupport-fastrtps-c
+ros-jazzy-rosidl-typesupport-fastrtps-cpp
+ros-jazzy-sensor-msgs
+ros-jazzy-std-msgs

@@ -1,0 +1,923 @@
+--- /home/runner/work/_temp/out/ros-jazzy-mvsim/io/run1/ros-jazzy-mvsim_2.0.0-1noble.20261109.092850_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-mvsim/io/run2/ros-jazzy-mvsim_2.0.0-1noble.20261109.092850_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-09 09:28:50.000000 debian-binary
+│ --rw-r--r--   0        0        0    14231 2026-11-09 09:28:50.000000 control.tar.zst
+│ --rw-r--r--   0        0        0  4007497 2026-11-09 09:28:50.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0    14236 2026-11-09 09:28:50.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0  4007496 2026-11-09 09:28:50.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_comms/__pycache__/__init__.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -19,11 +19,11 @@
+│ │ │ │        1
+│ │ │ │        ('*',)
+│ │ │ │        None
+│ │ │ │     names      ('',)
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_comms/__init__.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_comms/__init__.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab 0x00ff0201
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/AdvertiseServiceRequest_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        46
+│ │ │ │        175
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_ADVERTISESERVICEREQUEST', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/AdvertiseServiceRequest_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/AdvertiseServiceRequest_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/AdvertiseTopicRequest_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        43
+│ │ │ │        144
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_ADVERTISETOPICREQUEST', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/AdvertiseTopicRequest_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/AdvertiseTopicRequest_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/CallService_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        33
+│ │ │ │        92
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_CALLSERVICE', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/CallService_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/CallService_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/GenericAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        35
+│ │ │ │        89
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_GENERICANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/GenericAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/GenericAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/GenericObservation_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        40
+│ │ │ │        142
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_GENERICOBSERVATION', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/GenericObservation_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/GenericObservation_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/GetServiceInfoAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        42
+│ │ │ │        153
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_GETSERVICEINFOANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/GetServiceInfoAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/GetServiceInfoAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/GetServiceInfoRequest_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        43
+│ │ │ │        87
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_GETSERVICEINFOREQUEST', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/GetServiceInfoRequest_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/GetServiceInfoRequest_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/ListNodesAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        37
+│ │ │ │        69
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_LISTNODESANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/ListNodesAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/ListNodesAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/ListNodesRequest_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        38
+│ │ │ │        80
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_LISTNODESREQUEST', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/ListNodesRequest_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/ListNodesRequest_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/ListTopicsAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -130,13 +130,13 @@
+│ │ │ │        None
+│ │ │ │        55
+│ │ │ │        112
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', '', 'TopicInfo_pb2', 'TopicInfo__pb2', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_LISTTOPICSANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/ListTopicsAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/ListTopicsAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122010c014001300132011e010e010e
+│ │ │ │        0110fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/ListTopicsRequest_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        39
+│ │ │ │        83
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_LISTTOPICSREQUEST', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/ListTopicsRequest_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/ListTopicsRequest_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/ObservationLidar2D_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -130,13 +130,13 @@
+│ │ │ │        None
+│ │ │ │        53
+│ │ │ │        248
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', '', 'Pose_pb2', 'Pose__pb2', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_OBSERVATIONLIDAR2D', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/ObservationLidar2D_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/ObservationLidar2D_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122010c014001300132011e010e010e
+│ │ │ │        0110fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/Pose_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        26
+│ │ │ │        107
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_POSE', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/Pose_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/Pose_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/RegisterNodeAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        40
+│ │ │ │        99
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_REGISTERNODEANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/RegisterNodeAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/RegisterNodeAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/RegisterNodeRequest_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        41
+│ │ │ │        80
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_REGISTERNODEREQUEST', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/RegisterNodeRequest_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/RegisterNodeRequest_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/RuntimeObject_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -194,13 +194,13 @@
+│ │ │ │        48
+│ │ │ │        502
+│ │ │ │        396
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', '', 'Pose_pb2', 'Pose__pb2', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_RUNTIMEOBJECT', 'fields_by_name', '_serialized_options', '_serialized_start', '_serialized_end', '_RUNTIMEOBJECT_SHAPE')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/RuntimeObject_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/RuntimeObject_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122010c014001300132011e010e0128
+│ │ │ │        01280128012801280128010e010e010e0110f5
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvGetAllPosesAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -149,13 +149,13 @@
+│ │ │ │        158
+│ │ │ │        160
+│ │ │ │        280
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', '', 'Pose_pb2', 'Pose__pb2', 'Twist_pb2', 'Twist__pb2', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_NAMEDPOSE', '_serialized_start', '_serialized_end', '_SRVGETALLPOSESANSWER')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvGetAllPosesAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvGetAllPosesAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122010c010c014001300132011e010e
+│ │ │ │        010e010e010e0110fb
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvGetAllPoses_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        36
+│ │ │ │        68
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVGETALLPOSES', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvGetAllPoses_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvGetAllPoses_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvGetLightStateAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        44
+│ │ │ │        119
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVGETLIGHTSTATEANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvGetLightStateAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvGetLightStateAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvGetLightState_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        38
+│ │ │ │        94
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVGETLIGHTSTATE', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvGetLightState_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvGetLightState_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvGetPoseAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -138,13 +138,13 @@
+│ │ │ │        None
+│ │ │ │        64
+│ │ │ │        216
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', '', 'Pose_pb2', 'Pose__pb2', 'Twist_pb2', 'Twist__pb2', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVGETPOSEANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvGetPoseAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvGetPoseAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122010c010c014001300132011e010e
+│ │ │ │        010e0110fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvGetPose_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        32
+│ │ │ │        62
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVGETPOSE', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvGetPose_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvGetPose_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvGetVideoRecordingStatusAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        55
+│ │ │ │        184
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVGETVIDEORECORDINGSTATUSANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvGetVideoRecordingStatusAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvGetVideoRecordingStatusAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvGetVideoRecordingStatus_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        48
+│ │ │ │        76
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVGETVIDEORECORDINGSTATUS', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvGetVideoRecordingStatus_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvGetVideoRecordingStatus_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvInsertEntitiesAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        45
+│ │ │ │        124
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVINSERTENTITIESANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvInsertEntitiesAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvInsertEntitiesAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvInsertEntities_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        39
+│ │ │ │        89
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVINSERTENTITIES', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvInsertEntities_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvInsertEntities_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvRemoveEntitiesAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        45
+│ │ │ │        129
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVREMOVEENTITIESANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvRemoveEntitiesAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvRemoveEntitiesAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvRemoveEntities_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        39
+│ │ │ │        73
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVREMOVEENTITIES', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvRemoveEntities_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvRemoveEntities_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvRemoveObjectsAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        44
+│ │ │ │        127
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVREMOVEOBJECTSANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvRemoveObjectsAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvRemoveObjectsAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvRemoveObjects_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        38
+│ │ │ │        87
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVREMOVEOBJECTS', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvRemoveObjects_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvRemoveObjects_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvSetControllerTwistAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        49
+│ │ │ │        117
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVSETCONTROLLERTWISTANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvSetControllerTwistAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvSetControllerTwistAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvSetControllerTwist_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -130,13 +130,13 @@
+│ │ │ │        None
+│ │ │ │        56
+│ │ │ │        139
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', '', 'Twist_pb2', 'Twist__pb2', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVSETCONTROLLERTWIST', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvSetControllerTwist_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvSetControllerTwist_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122010c014001300132011e010e010e
+│ │ │ │        0110fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvSetLightStateAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        44
+│ │ │ │        107
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVSETLIGHTSTATEANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvSetLightStateAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvSetLightStateAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvSetLightState_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        38
+│ │ │ │        106
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVSETLIGHTSTATE', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvSetLightState_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvSetLightState_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvSetPoseAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -130,13 +130,13 @@
+│ │ │ │        None
+│ │ │ │        51
+│ │ │ │        181
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', '', 'Pose_pb2', 'Pose__pb2', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVSETPOSEANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvSetPoseAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvSetPoseAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122010c014001300132011e010e010e
+│ │ │ │        0110fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvSetPoseTwist_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -138,13 +138,13 @@
+│ │ │ │        None
+│ │ │ │        62
+│ │ │ │        163
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', '', 'Pose_pb2', 'Pose__pb2', 'Twist_pb2', 'Twist__pb2', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVSETPOSETWIST', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvSetPoseTwist_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvSetPoseTwist_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122010c010c014001300132011e010e
+│ │ │ │        010e0110fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvSetPose_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -130,13 +130,13 @@
+│ │ │ │        None
+│ │ │ │        44
+│ │ │ │        133
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', '', 'Pose_pb2', 'Pose__pb2', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVSETPOSE', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvSetPose_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvSetPose_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122010c014001300132011e010e010e
+│ │ │ │        0110fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvShutdownAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        39
+│ │ │ │        76
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVSHUTDOWNANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvShutdownAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvShutdownAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvShutdown_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        33
+│ │ │ │        46
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVSHUTDOWN', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvShutdown_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvShutdown_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvSpawnObjectsAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        43
+│ │ │ │        105
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVSPAWNOBJECTSANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvSpawnObjectsAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvSpawnObjectsAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvSpawnObjects_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -130,13 +130,13 @@
+│ │ │ │        None
+│ │ │ │        58
+│ │ │ │        119
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', '', 'RuntimeObject_pb2', 'RuntimeObject__pb2', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVSPAWNOBJECTS', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvSpawnObjects_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvSpawnObjects_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122010c014001300132011e010e010e
+│ │ │ │        0110fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvStartVideoRecordingAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        50
+│ │ │ │        139
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVSTARTVIDEORECORDINGANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvStartVideoRecordingAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvStartVideoRecordingAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvStartVideoRecording_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        45
+│ │ │ │        384
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVSTARTVIDEORECORDING', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvStartVideoRecording_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvStartVideoRecording_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvStopVideoRecordingAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        49
+│ │ │ │        171
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVSTOPVIDEORECORDINGANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvStopVideoRecordingAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvStopVideoRecordingAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SrvStopVideoRecording_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        43
+│ │ │ │        66
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SRVSTOPVIDEORECORDING', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SrvStopVideoRecording_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SrvStopVideoRecording_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SubscribeAnswer_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        37
+│ │ │ │        86
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SUBSCRIBEANSWER', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SubscribeAnswer_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SubscribeAnswer_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/SubscribeRequest_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        38
+│ │ │ │        96
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_SUBSCRIBEREQUEST', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/SubscribeRequest_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/SubscribeRequest_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/TimeStampedPose_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -130,13 +130,13 @@
+│ │ │ │        None
+│ │ │ │        49
+│ │ │ │        167
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', '', 'Pose_pb2', 'Pose__pb2', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_TIMESTAMPEDPOSE', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/TimeStampedPose_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/TimeStampedPose_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122010c014001300132011e010e010e
+│ │ │ │        0110fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/TopicInfo_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        31
+│ │ │ │        130
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_TOPICINFO', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/TopicInfo_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/TopicInfo_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/Twist_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        27
+│ │ │ │        106
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_TWIST', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/Twist_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/Twist_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/UnregisterNodeRequest_pb2.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -120,13 +120,13 @@
+│ │ │ │        None
+│ │ │ │        43
+│ │ │ │        84
+│ │ │ │     names      ('__doc__', 'google.protobuf.internal', 'builder', '_builder', 'google.protobuf', 'descriptor', '_descriptor', 'descriptor_pool', '_descriptor_pool', 'symbol_database', '_symbol_database', 'Default', '_sym_db', 'AddSerializedFile', 'DESCRIPTOR', 'BuildMessageAndEnumDescriptors', 'globals', 'BuildTopDescriptorsAndMessages', '_USE_C_DESCRIPTORS', '_options', '_UNREGISTERNODEREQUEST', '_serialized_start', '_serialized_end')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/UnregisterNodeRequest_pb2.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/UnregisterNodeRequest_pb2.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab
+│ │ │ │        0x00ff020104010c010c010c010c0122014001300132011e010e010e0110
+│ │ │ │        fd
+│ │ ├── ./opt/ros/jazzy/lib/python3/dist-packages/mvsim_msgs/__pycache__/__init__.cpython-312.pyc
+│ │ │ ├── Python bytecode
+│ │ │ │ @@ -85,11 +85,11 @@
+│ │ │ │        1
+│ │ │ │        ('Pose_pb2',)
+│ │ │ │        ('SrvSetPose_pb2',)
+│ │ │ │     names      ('sys', 'os', 'path', 'insert', 'join', 'dirname', 'realpath', '__file__', '', 'Pose_pb2', 'SrvSetPose_pb2')
+│ │ │ │     varnames   ()
+│ │ │ │     freevars   ()
+│ │ │ │     cellvars   ()
+│ │ │ │ -   filename   '/tmp/pip-target-rk835b80/lib/python/mvsim_msgs/__init__.py'
+│ │ │ │ +   filename   '/tmp/pip-target-hb1iti3t/lib/python/mvsim_msgs/__init__.py'
+│ │ │ │     name       '<module>'
+│ │ │ │     firstlineno 1
+│ │ │ │     lnotab 0x00ff0201100256019aff12030c010c02
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 4021922   	Blocks: 7856       IO Block: 4096   regular file
+│ +  Size: 4021924   	Blocks: 7856       IO Block: 4096   regular file
+│  Device: 259,1	Links: 1
+│  Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  packer)   Gid: ( 1000/  packer)
+│  
+│ -Modify: 2026-12-03 22:43:03.223608791 +0000
+│ +Modify: 2026-12-03 22:54:17.891795007 +0000

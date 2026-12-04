@@ -1,0 +1,5 @@
+ros-jazzy-realsense2-description (4.59.1-1noble.20261105.094320) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "LibRealSense ROS Team" <rsswsdk@realsensecloud.onmicrosoft.com>  Thu, 05 Nov 2026 01:43:20 -0800

@@ -1,0 +1,5 @@
+ros-jazzy-sick-safevisionary-driver (1.0.5-1noble.20261105.092912) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Christian Eichmann" <eichmann@fzi.de>  Thu, 05 Nov 2026 01:29:12 -0800

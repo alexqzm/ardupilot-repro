@@ -1,0 +1,8 @@
+apt-src
+debhelper
+libeigen3-dev
+libgl1-mesa-dev
+libglu1-mesa-dev
+libsuitesparse-dev
+ros-jazzy-ament-cmake
+ros-jazzy-ros-workspace

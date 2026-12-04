@@ -1,0 +1,5 @@
+ros-jazzy-tobas-dynamixel (2.16.9-1noble.20261109.141718) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Masayoshi Dohi" <m.dohi@tobas.jp>  Mon, 09 Nov 2026 06:17:18 -0800

@@ -1,0 +1,59 @@
+{
+ "deb": "ros-jazzy-etsi-its-denm-coding",
+ "version": "3.5.0-1noble.20260710.090335",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260610",
+ "image_digest": "ubuntu@sha256:4fbb8e6a8395de5a7550b33509421a2bafbc0aab6c06ba2cef9ebffbc7092d90",
+ "ubuntu_snapshot": "20260710T090335Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 14,
+ "env_seconds": 72,
+ "build_seconds": 67,
+ "builddeps": 4,
+ "installed": 347,
+ "installed_ros": 18,
+ "installed_ros_built_later": 16,
+ "installed_ros_built_later_list": [
+  "ros-jazzy-ament-cmake=2.5.7-1noble.20261025.225914",
+  "ros-jazzy-ament-cmake-core=2.5.7-1noble.20261024.193249",
+  "ros-jazzy-ament-cmake-export-definitions=2.5.7-1noble.20261025.200000",
+  "ros-jazzy-ament-cmake-export-dependencies=2.5.7-1noble.20261025.201752",
+  "ros-jazzy-ament-cmake-export-include-directories=2.5.7-1noble.20261025.195958",
+  "ros-jazzy-ament-cmake-export-interfaces=2.5.7-1noble.20261025.201729",
+  "ros-jazzy-ament-cmake-export-libraries=2.5.7-1noble.20261025.200044",
+  "ros-jazzy-ament-cmake-export-link-flags=2.5.7-1noble.20261025.200049",
+  "ros-jazzy-ament-cmake-export-targets=2.5.7-1noble.20261025.201824",
+  "ros-jazzy-ament-cmake-gen-version-h=2.5.7-1noble.20261025.200052",
+  "ros-jazzy-ament-cmake-include-directories=2.5.7-1noble.20261025.200108",
+  "ros-jazzy-ament-cmake-libraries=2.5.7-1noble.20261025.200118",
+  "ros-jazzy-ament-cmake-python=2.5.7-1noble.20261025.200156",
+  "ros-jazzy-ament-cmake-target-dependencies=2.5.7-1noble.20261025.201826",
+  "ros-jazzy-ament-cmake-test=2.5.7-1noble.20261025.201953",
+  "ros-jazzy-ament-cmake-version=2.5.7-1noble.20261025.200158"
+ ],
+ "main": {
+  "official": "7d210d22fd1054addd5cccb71facc624318d71003578aaffd792d6fa0fa20223",
+  "ours": "b0c71f97a4b4eac896f4df744fe9bc5396ac910a1c887bdc768b1391b9ad2f1c",
+  "identical": false,
+  "official_size": 144186,
+  "ours_size": 144180,
+  "diffoscope": "diffoscope-deb.txt"
+ },
+ "dbgsym": {
+  "official": "be2475ee7653ce393f5ad09e486181cb939ce1d5f47dc2cb721176767cf58bd4",
+  "ours": "be2475ee7653ce393f5ad09e486181cb939ce1d5f47dc2cb721176767cf58bd4",
+  "identical": true,
+  "official_size": 377740,
+  "ours_size": 377740
+ },
+ "identical": false,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": false
+ }
+}

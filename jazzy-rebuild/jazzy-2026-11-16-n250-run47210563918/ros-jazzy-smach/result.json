@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-smach",
+ "version": "3.0.3-3noble.20261025.230247",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261025T230247Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 14,
+ "env_seconds": 74,
+ "build_seconds": 39,
+ "builddeps": 8,
+ "installed": 348,
+ "installed_ros": 18,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "aac53b66816b82c6846ea4bdbc33ac9c676e315a8df758c06400d9bd0860cebe",
+  "ours": "aac53b66816b82c6846ea4bdbc33ac9c676e315a8df758c06400d9bd0860cebe",
+  "identical": true,
+  "official_size": 45894,
+  "ours_size": 45894
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

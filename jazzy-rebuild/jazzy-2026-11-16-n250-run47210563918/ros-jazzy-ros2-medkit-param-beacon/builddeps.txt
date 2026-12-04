@@ -1,0 +1,9 @@
+apt-src
+debhelper
+nlohmann-json3-dev
+ros-jazzy-ament-cmake
+ros-jazzy-rclcpp
+ros-jazzy-ros-workspace
+ros-jazzy-ros2-medkit-beacon-common
+ros-jazzy-ros2-medkit-cmake
+ros-jazzy-ros2-medkit-gateway

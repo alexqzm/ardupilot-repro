@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-opennav-docking-bt",
+ "version": "1.3.14-1noble.20261109.090714",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261109T090714Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 14,
+ "env_seconds": 39,
+ "build_seconds": 131,
+ "builddeps": 13,
+ "installed": 566,
+ "installed_ros": 143,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "f2a6c76d5284587cb83998348f524d0fe96c601670a0eabe4aca8f3054629d7d",
+  "ours": "f2a6c76d5284587cb83998348f524d0fe96c601670a0eabe4aca8f3054629d7d",
+  "identical": true,
+  "official_size": 140740,
+  "ours_size": 140740
+ },
+ "dbgsym": {
+  "official": "59378289e48e8fab81d6523afa2884d219a5c9ec74916cfd2cba7670789bc1a0",
+  "ours": "59378289e48e8fab81d6523afa2884d219a5c9ec74916cfd2cba7670789bc1a0",
+  "identical": true,
+  "official_size": 2732202,
+  "ours_size": 2732202
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

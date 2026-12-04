@@ -1,0 +1,42 @@
+--- /home/runner/work/_temp/out/ros-jazzy-asio-cmake-module/official/ros-jazzy-asio-cmake-module_1.2.0-4noble.20260225.232707_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-asio-cmake-module/io/run1/ros-jazzy-asio-cmake-module_1.2.0-4noble.20260225.232707_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-02-25 23:27:07.000000 debian-binary
+│  -rw-r--r--   0        0        0      972 2026-02-25 23:27:07.000000 control.tar.zst
+│ --rw-r--r--   0        0        0     4772 2026-02-25 23:27:07.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0     4762 2026-02-25 23:27:07.000000 data.tar.zst
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── file list
+│ │ │ @@ -16,17 +16,17 @@
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-02-25 23:27:07.000000 ./opt/ros/jazzy/share/asio_cmake_module/cmake/Modules/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      871 2024-04-19 06:52:37.000000 ./opt/ros/jazzy/share/asio_cmake_module/cmake/Modules/FindASIO.cmake
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      645 2024-04-19 06:52:37.000000 ./opt/ros/jazzy/share/asio_cmake_module/cmake/asio_cmake_module-extras.cmake
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      432 2026-02-25 23:27:07.000000 ./opt/ros/jazzy/share/asio_cmake_module/cmake/asio_cmake_moduleConfig-version.cmake
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1373 2026-02-25 23:27:07.000000 ./opt/ros/jazzy/share/asio_cmake_module/cmake/asio_cmake_moduleConfig.cmake
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-02-25 23:27:07.000000 ./opt/ros/jazzy/share/asio_cmake_module/environment/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)       41 2026-02-25 23:27:07.000000 ./opt/ros/jazzy/share/asio_cmake_module/environment/ament_prefix_path.dsv
+│ │ │ --rw-r--r--   0 root         (0) root         (0)      160 2026-02-23 15:57:35.000000 ./opt/ros/jazzy/share/asio_cmake_module/environment/ament_prefix_path.sh
+│ │ │ +-rw-r--r--   0 root         (0) root         (0)      160 2026-02-25 23:27:07.000000 ./opt/ros/jazzy/share/asio_cmake_module/environment/ament_prefix_path.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)       41 2026-02-25 23:27:07.000000 ./opt/ros/jazzy/share/asio_cmake_module/environment/path.dsv
+│ │ │ --rw-r--r--   0 root         (0) root         (0)      185 2026-02-23 15:57:35.000000 ./opt/ros/jazzy/share/asio_cmake_module/environment/path.sh
+│ │ │ +-rw-r--r--   0 root         (0) root         (0)      185 2026-02-25 23:27:07.000000 ./opt/ros/jazzy/share/asio_cmake_module/environment/path.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1594 2026-02-25 23:27:07.000000 ./opt/ros/jazzy/share/asio_cmake_module/local_setup.bash
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      115 2026-02-25 23:27:07.000000 ./opt/ros/jazzy/share/asio_cmake_module/local_setup.dsv
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     4998 2026-02-25 23:27:07.000000 ./opt/ros/jazzy/share/asio_cmake_module/local_setup.sh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)     1957 2026-02-25 23:27:07.000000 ./opt/ros/jazzy/share/asio_cmake_module/local_setup.zsh
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      188 2026-02-25 23:27:07.000000 ./opt/ros/jazzy/share/asio_cmake_module/package.dsv
+│ │ │  -rw-r--r--   0 root         (0) root         (0)      848 2024-04-19 06:52:37.000000 ./opt/ros/jazzy/share/asio_cmake_module/package.xml
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-02-25 23:27:07.000000 ./usr/
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 5936      	Blocks: 16         IO Block: 4096   regular file
+│ +  Size: 5926      	Blocks: 16         IO Block: 4096   regular file
+│  Device: 259,1	Links: 1
+│ -Access: (0644/-rw-r--r--)  Uid: ( 1001/  runner)   Gid: ( 1001/  runner)
+│ +Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  packer)   Gid: ( 1000/  packer)
+│  
+│ -Modify: 2026-12-03 23:44:23.441959626 +0000
+│ +Modify: 2026-12-03 23:45:56.866289832 +0000

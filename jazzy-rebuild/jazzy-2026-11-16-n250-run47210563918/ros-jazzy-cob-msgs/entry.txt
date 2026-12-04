@@ -1,0 +1,5 @@
+ros-jazzy-cob-msgs (2.8.12-1noble.20261105.060554) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Felix Messmer <felixmessmer@gmail.com>  Wed, 04 Nov 2026 22:05:55 -0800

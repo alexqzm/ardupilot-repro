@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-turtlebot3-autorace-detect",
+ "version": "1.2.2-1noble.20261105.091340",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T091340Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 17,
+ "env_seconds": 37,
+ "build_seconds": 59,
+ "builddeps": 9,
+ "installed": 493,
+ "installed_ros": 96,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "3a33cdc27fe3d92711af5e920e2dc6a9b571c213c0a33dfd69da6c87575478ed",
+  "ours": "3a33cdc27fe3d92711af5e920e2dc6a9b571c213c0a33dfd69da6c87575478ed",
+  "identical": true,
+  "official_size": 68630,
+  "ours_size": 68630
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

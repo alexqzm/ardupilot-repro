@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-autoware-motion-velocity-planner-common",
+ "version": "1.9.0-1noble.20261105.160035",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T160035Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 17,
+ "env_seconds": 105,
+ "build_seconds": 357,
+ "builddeps": 26,
+ "installed": 1365,
+ "installed_ros": 181,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "316ab514fc61ae78b9f95df84c48b66aff06b7a371851a213482eb37c6918a73",
+  "ours": "316ab514fc61ae78b9f95df84c48b66aff06b7a371851a213482eb37c6918a73",
+  "identical": true,
+  "official_size": 222638,
+  "ours_size": 222638
+ },
+ "dbgsym": {
+  "official": "52dde8e645da632f5625a5885a9787fa78657e2975cfcd3326a231d74d7c9b9e",
+  "ours": "52dde8e645da632f5625a5885a9787fa78657e2975cfcd3326a231d74d7c9b9e",
+  "identical": true,
+  "official_size": 6134406,
+  "ours_size": 6134406
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

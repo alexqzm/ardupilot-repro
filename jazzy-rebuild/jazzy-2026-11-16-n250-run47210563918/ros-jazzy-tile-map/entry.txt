@@ -1,0 +1,5 @@
+ros-jazzy-tile-map (4.2.0-2noble.20261106.081024) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Southwest Research Institute" <swri-robotics@swri.org>  Fri, 06 Nov 2026 00:10:24 -0800

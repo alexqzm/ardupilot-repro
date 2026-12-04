@@ -1,0 +1,70 @@
+--- /home/runner/work/_temp/out/ros-jazzy-rosbag2-interfaces/official/ros-jazzy-rosbag2-interfaces-dbgsym_0.26.11-1noble.20261105.053651_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-rosbag2-interfaces/io/run1/ros-jazzy-rosbag2-interfaces-dbgsym_0.26.11-1noble.20261105.053651_amd64.ddeb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 05:36:51.000000 debian-binary
+│  -rw-r--r--   0        0        0      968 2026-11-05 05:36:51.000000 control.tar.zst
+│ --rw-r--r--   0        0        0  3585146 2026-11-05 05:36:51.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0  3585249 2026-11-05 05:36:51.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./control
+│ │ │ @@ -6,8 +6,8 @@
+│ │ │  Architecture: amd64
+│ │ │  Maintainer: Michael Orlov <michael.orlov@apex.ai>
+│ │ │  Installed-Size: 4698
+│ │ │  Depends: ros-jazzy-rosbag2-interfaces (= 0.26.11-1noble.20261105.053651)
+│ │ │  Section: debug
+│ │ │  Priority: optional
+│ │ │  Description: debug symbols for ros-jazzy-rosbag2-interfaces
+│ │ │ -Build-Ids: 23086cfcab46d27910dea684cc5f71722e96263e 3626514563da6ff17fa037d2bac8b9eb4dc36db3 428a50bef821276bfb2b0059ea8da96dd3822a56 575749424989b8655f41d7e0e789fb89202fbcfe 5919a8e2647fcca822fdd46b2d0e51d2662bc026 7306dad1fd05491e48067dc4480cebc8daac72e4 95d7ac525705348e29468b6a48cb08a2faf92515 9b6aa5458c169abb3225f5a6981da544e2378f1d a5ed4a70e84b9849635c4257f70b1f29a717dcad be3d664b91f37eff456a496814c2de68870c1f0a ead055c2ece593e15361b604a046e3d38f7f162e
+│ │ │ +Build-Ids: 23086cfcab46d27910dea684cc5f71722e96263e 3626514563da6ff17fa037d2bac8b9eb4dc36db3 428a50bef821276bfb2b0059ea8da96dd3822a56 575749424989b8655f41d7e0e789fb89202fbcfe 5919a8e2647fcca822fdd46b2d0e51d2662bc026 7306dad1fd05491e48067dc4480cebc8daac72e4 95d7ac525705348e29468b6a48cb08a2faf92515 9b6aa5458c169abb3225f5a6981da544e2378f1d be3d664b91f37eff456a496814c2de68870c1f0a ead055c2ece593e15361b604a046e3d38f7f162e f13897413846225fa10fa752af9b25fdaaa6a444
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+│ │ │ ├── line order
+│ │ │ │ @@ -2,10 +2,10 @@
+│ │ │ │  usr/lib/debug/.build-id/36/26514563da6ff17fa037d2bac8b9eb4dc36db3.debug
+│ │ │ │  usr/lib/debug/.build-id/42/8a50bef821276bfb2b0059ea8da96dd3822a56.debug
+│ │ │ │  usr/lib/debug/.build-id/57/5749424989b8655f41d7e0e789fb89202fbcfe.debug
+│ │ │ │  usr/lib/debug/.build-id/59/19a8e2647fcca822fdd46b2d0e51d2662bc026.debug
+│ │ │ │  usr/lib/debug/.build-id/73/06dad1fd05491e48067dc4480cebc8daac72e4.debug
+│ │ │ │  usr/lib/debug/.build-id/95/d7ac525705348e29468b6a48cb08a2faf92515.debug
+│ │ │ │  usr/lib/debug/.build-id/9b/6aa5458c169abb3225f5a6981da544e2378f1d.debug
+│ │ │ │ -usr/lib/debug/.build-id/a5/ed4a70e84b9849635c4257f70b1f29a717dcad.debug
+│ │ │ │  usr/lib/debug/.build-id/be/3d664b91f37eff456a496814c2de68870c1f0a.debug
+│ │ │ │  usr/lib/debug/.build-id/ea/d055c2ece593e15361b604a046e3d38f7f162e.debug
+│ │ │ │ +usr/lib/debug/.build-id/f1/3897413846225fa10fa752af9b25fdaaa6a444.debug
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── file list
+│ │ │ @@ -15,16 +15,16 @@
+│ │ │  -rw-r--r--   0 root         (0) root         (0)   105144 2026-11-05 05:36:51.000000 ./usr/lib/debug/.build-id/59/19a8e2647fcca822fdd46b2d0e51d2662bc026.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:36:51.000000 ./usr/lib/debug/.build-id/73/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)   620280 2026-11-05 05:36:51.000000 ./usr/lib/debug/.build-id/73/06dad1fd05491e48067dc4480cebc8daac72e4.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:36:51.000000 ./usr/lib/debug/.build-id/95/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)   105200 2026-11-05 05:36:51.000000 ./usr/lib/debug/.build-id/95/d7ac525705348e29468b6a48cb08a2faf92515.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:36:51.000000 ./usr/lib/debug/.build-id/9b/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)  1326704 2026-11-05 05:36:51.000000 ./usr/lib/debug/.build-id/9b/6aa5458c169abb3225f5a6981da544e2378f1d.debug
+│ │ │ -drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:36:51.000000 ./usr/lib/debug/.build-id/a5/
+│ │ │ --rw-r--r--   0 root         (0) root         (0)   358488 2026-11-05 05:36:51.000000 ./usr/lib/debug/.build-id/a5/ed4a70e84b9849635c4257f70b1f29a717dcad.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:36:51.000000 ./usr/lib/debug/.build-id/be/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)   113144 2026-11-05 05:36:51.000000 ./usr/lib/debug/.build-id/be/3d664b91f37eff456a496814c2de68870c1f0a.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:36:51.000000 ./usr/lib/debug/.build-id/ea/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)   105200 2026-11-05 05:36:51.000000 ./usr/lib/debug/.build-id/ea/d055c2ece593e15361b604a046e3d38f7f162e.debug
+│ │ │ +drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:36:51.000000 ./usr/lib/debug/.build-id/f1/
+│ │ │ +-rw-r--r--   0 root         (0) root         (0)   358624 2026-11-05 05:36:51.000000 ./usr/lib/debug/.build-id/f1/3897413846225fa10fa752af9b25fdaaa6a444.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:36:51.000000 ./usr/share/
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:36:51.000000 ./usr/share/doc/
+│ │ │  lrwxrwxrwx   0 root         (0) root         (0)        0 2026-11-05 05:36:51.000000 ./usr/share/doc/ros-jazzy-rosbag2-interfaces-dbgsym -> ros-jazzy-rosbag2-interfaces
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 3586306   	Blocks: 7008       IO Block: 4096   regular file
+│ +  Size: 3586410   	Blocks: 7008       IO Block: 4096   regular file
+│  Device: 259,1	Links: 1
+│ -Access: (0644/-rw-r--r--)  Uid: ( 1001/  runner)   Gid: ( 1001/  runner)
+│ +Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  packer)   Gid: ( 1000/  packer)
+│  
+│ -Modify: 2026-12-03 23:32:36.733295915 +0000
+│ +Modify: 2026-12-03 23:36:07.600529998 +0000

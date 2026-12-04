@@ -1,0 +1,15 @@
+apt-src
+debhelper
+ros-jazzy-ament-cmake-auto
+ros-jazzy-autoware-common-msgs
+ros-jazzy-autoware-perception-msgs
+ros-jazzy-autoware-planning-msgs
+ros-jazzy-autoware-vehicle-msgs
+ros-jazzy-builtin-interfaces
+ros-jazzy-geometry-msgs
+ros-jazzy-ros-workspace
+ros-jazzy-rosidl-default-generators
+ros-jazzy-rosidl-typesupport-fastrtps-c
+ros-jazzy-rosidl-typesupport-fastrtps-cpp
+ros-jazzy-std-msgs
+ros-jazzy-unique-identifier-msgs

@@ -1,0 +1,577 @@
+--- /home/runner/work/_temp/out/ros-jazzy-autoware-internal-planning-msgs/io/run1/ros-jazzy-autoware-internal-planning-msgs_1.16.0-1noble.20261105.062812_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-autoware-internal-planning-msgs/io/run2/ros-jazzy-autoware-internal-planning-msgs_1.16.0-1noble.20261105.062812_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 06:28:12.000000 debian-binary
+│ --rw-r--r--   0        0        0    15636 2026-11-05 06:28:12.000000 control.tar.zst
+│ --rw-r--r--   0        0        0   393823 2026-11-05 06:28:12.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0    15663 2026-11-05 06:28:12.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0   393836 2026-11-05 06:28:12.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/msg/detail/candidate_trajectories__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,26 +19,26 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/string__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/generator_info__functions.h"
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/candidate_trajectory__functions.h"
+│ │ │  #include "autoware_vehicle_msgs/msg/detail/turn_indicators_command__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/generator_info__functions.h"
+│ │ │  #include "autoware_planning_msgs/msg/detail/trajectory_point__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/candidate_trajectory__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/string__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_internal_planning_msgs__msg__CandidateTrajectory__EXPECTED_HASH = {1, {
+│ │ │      0x32, 0xa6, 0xcb, 0x4b, 0x79, 0x1b, 0x0c, 0xaf,
+│ │ │      0x85, 0x07, 0xe4, 0x0a, 0xb6, 0x3b, 0xe1, 0x47,
+│ │ │      0x8a, 0x06, 0x74, 0xb6, 0xe4, 0xc1, 0xad, 0xbe,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/msg/detail/candidate_trajectory__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,23 +19,23 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "autoware_vehicle_msgs/msg/detail/turn_indicators_command__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │  #include "autoware_planning_msgs/msg/detail/trajectory_point__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_planning_msgs__msg__TrajectoryPoint__EXPECTED_HASH = {1, {
+│ │ │      0x7c, 0x70, 0x2c, 0x78, 0x6b, 0xee, 0x4e, 0x71,
+│ │ │      0x9b, 0xb3, 0x8a, 0xa0, 0x3d, 0x89, 0xec, 0x91,
+│ │ │      0x7c, 0x55, 0xf7, 0xe8, 0x93, 0x69, 0x35, 0x1d,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/msg/detail/control_point__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t geometry_msgs__msg__Point__EXPECTED_HASH = {1, {
+│ │ │      0x69, 0x63, 0x08, 0x48, 0x42, 0xa9, 0xb0, 0x44,
+│ │ │      0x94, 0xd6, 0xb2, 0x94, 0x1d, 0x11, 0x44, 0x47,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/msg/detail/generator_info__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,16 +19,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │  #include "std_msgs/msg/detail/string__functions.h"
+│ │ │ +#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t std_msgs__msg__String__EXPECTED_HASH = {1, {
+│ │ │      0xdf, 0x66, 0x8c, 0x74, 0x04, 0x82, 0xbb, 0xd4,
+│ │ │      0x8f, 0xb3, 0x9d, 0x76, 0xa7, 0x0d, 0xfd, 0x4b,
+│ │ │      0xd5, 0x9d, 0xb1, 0x28, 0x80, 0x21, 0x74, 0x35,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/msg/detail/path_point_with_lane_id__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,17 +19,17 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "autoware_planning_msgs/msg/detail/path_point__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "autoware_planning_msgs/msg/detail/path_point__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_planning_msgs__msg__PathPoint__EXPECTED_HASH = {1, {
+│ │ │      0xcb, 0x92, 0x0b, 0xcf, 0xec, 0x8a, 0xa1, 0xca,
+│ │ │      0x1c, 0xf2, 0x58, 0x4d, 0x6f, 0xa5, 0xb4, 0x74,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/msg/detail/path_with_lane_id__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,21 +19,21 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/path_point_with_lane_id__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/path_point_with_lane_id__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "autoware_planning_msgs/msg/detail/path_point__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_internal_planning_msgs__msg__PathPointWithLaneId__EXPECTED_HASH = {1, {
+│ │ │      0xfd, 0xad, 0x67, 0xc4, 0xa6, 0x63, 0x9c, 0xb1,
+│ │ │      0x64, 0xcd, 0x8a, 0xf2, 0xfb, 0xb0, 0x83, 0x43,
+│ │ │      0xc8, 0x24, 0x23, 0x27, 0x3e, 0xec, 0xd9, 0x90,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/msg/detail/planning_factor__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,25 +19,25 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/control_point__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/safety_factor_array__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │  #include "autoware_perception_msgs/msg/detail/predicted_path__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/control_point__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/safety_factor__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/safety_factor_array__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/safety_factor__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_internal_planning_msgs__msg__ControlPoint__EXPECTED_HASH = {1, {
+│ │ │      0xdd, 0x63, 0x6d, 0x5a, 0x68, 0x38, 0xf3, 0xae,
+│ │ │      0x0e, 0xc9, 0x85, 0xc4, 0xb1, 0x86, 0x48, 0xe1,
+│ │ │      0xc5, 0xa7, 0x73, 0x14, 0xa9, 0x87, 0x3a, 0x90,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/msg/detail/planning_factor_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,26 +19,26 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/planning_factor__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/control_point__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/safety_factor_array__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/planning_factor__functions.h"
+│ │ │  #include "autoware_perception_msgs/msg/detail/predicted_path__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/control_point__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/safety_factor__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/safety_factor_array__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/safety_factor__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_internal_planning_msgs__msg__ControlPoint__EXPECTED_HASH = {1, {
+│ │ │      0xdd, 0x63, 0x6d, 0x5a, 0x68, 0x38, 0xf3, 0xae,
+│ │ │      0x0e, 0xc9, 0x85, 0xc4, 0xb1, 0x86, 0x48, 0xe1,
+│ │ │      0xc5, 0xa7, 0x73, 0x14, 0xa9, 0x87, 0x3a, 0x90,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/msg/detail/safety_factor__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,20 +19,20 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ +#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │  #include "autoware_perception_msgs/msg/detail/predicted_path__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_perception_msgs__msg__PredictedPath__EXPECTED_HASH = {1, {
+│ │ │      0xd7, 0xe3, 0x25, 0x0f, 0x12, 0x55, 0x1f, 0xcc,
+│ │ │      0x92, 0x77, 0x78, 0x97, 0xe1, 0xae, 0x11, 0xd7,
+│ │ │      0x1f, 0x35, 0x5f, 0x77, 0x0b, 0x99, 0x31, 0x89,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/msg/detail/safety_factor_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,23 +19,23 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/safety_factor__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ +#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "autoware_perception_msgs/msg/detail/predicted_path__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/safety_factor__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ -#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_internal_planning_msgs__msg__SafetyFactor__EXPECTED_HASH = {1, {
+│ │ │      0xed, 0xe0, 0xfd, 0x2c, 0x33, 0x46, 0xb8, 0x70,
+│ │ │      0xac, 0x52, 0x8c, 0xd6, 0x92, 0xdb, 0xf9, 0x1b,
+│ │ │      0x9a, 0x9f, 0x69, 0x5b, 0x11, 0x07, 0xfc, 0xc9,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/msg/detail/scored_candidate_trajectories__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,27 +19,27 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/string__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/scored_candidate_trajectory__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/generator_info__functions.h"
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/candidate_trajectory__functions.h"
+│ │ │  #include "autoware_vehicle_msgs/msg/detail/turn_indicators_command__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/generator_info__functions.h"
+│ │ │  #include "autoware_planning_msgs/msg/detail/trajectory_point__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/candidate_trajectory__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/scored_candidate_trajectory__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/string__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_internal_planning_msgs__msg__CandidateTrajectory__EXPECTED_HASH = {1, {
+│ │ │      0x32, 0xa6, 0xcb, 0x4b, 0x79, 0x1b, 0x0c, 0xaf,
+│ │ │      0x85, 0x07, 0xe4, 0x0a, 0xb6, 0x3b, 0xe1, 0x47,
+│ │ │      0x8a, 0x06, 0x74, 0xb6, 0xe4, 0xc1, 0xad, 0xbe,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/msg/detail/scored_candidate_trajectory__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,24 +19,24 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ -#include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/candidate_trajectory__functions.h"
+│ │ │  #include "autoware_vehicle_msgs/msg/detail/turn_indicators_command__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ +#include "std_msgs/msg/detail/header__functions.h"
+│ │ │  #include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/duration__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │  #include "autoware_planning_msgs/msg/detail/trajectory_point__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/candidate_trajectory__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_internal_planning_msgs__msg__CandidateTrajectory__EXPECTED_HASH = {1, {
+│ │ │      0x32, 0xa6, 0xcb, 0x4b, 0x79, 0x1b, 0x0c, 0xaf,
+│ │ │      0x85, 0x07, 0xe4, 0x0a, 0xb6, 0x3b, 0xe1, 0x47,
+│ │ │      0x8a, 0x06, 0x74, 0xb6, 0xe4, 0xc1, 0xad, 0xbe,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/msg/detail/validation_report__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,18 +19,18 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/risk_level__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/metric_report__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/metric_report__functions.h"
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/risk_level__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_internal_planning_msgs__msg__MetricReport__EXPECTED_HASH = {1, {
+│ │ │      0xf4, 0x2d, 0xfb, 0x0a, 0x77, 0xe4, 0x70, 0xca,
+│ │ │      0x86, 0x41, 0x5c, 0x4e, 0x14, 0xe0, 0x78, 0x81,
+│ │ │      0xb4, 0x05, 0xbb, 0xff, 0x8d, 0x74, 0x1e, 0x17,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/msg/detail/validation_report_array__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -19,19 +19,19 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "autoware_internal_planning_msgs/msg/detail/validation_report__functions.h"
+│ │ │ +#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │  #include "autoware_internal_planning_msgs/msg/detail/metric_report__functions.h"
+│ │ │  #include "autoware_internal_planning_msgs/msg/detail/risk_level__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ +#include "autoware_internal_planning_msgs/msg/detail/validation_report__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_internal_planning_msgs__msg__MetricReport__EXPECTED_HASH = {1, {
+│ │ │      0xf4, 0x2d, 0xfb, 0x0a, 0x77, 0xe4, 0x70, 0xca,
+│ │ │      0x86, 0x41, 0x5c, 0x4e, 0x14, 0xe0, 0x78, 0x81,
+│ │ │      0xb4, 0x05, 0xbb, 0xff, 0x8d, 0x74, 0x1e, 0x17,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/srv/detail/clear_route__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -64,17 +64,17 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │  #include "autoware_common_msgs/msg/detail/response_status__functions.h"
+│ │ │ +#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_common_msgs__msg__ResponseStatus__EXPECTED_HASH = {1, {
+│ │ │      0x3a, 0x3e, 0xf7, 0x6a, 0x91, 0xd3, 0x67, 0x0f,
+│ │ │      0x2e, 0x2e, 0xdd, 0xcf, 0x21, 0xea, 0xfa, 0x1f,
+│ │ │      0x12, 0x91, 0x4b, 0x92, 0x9c, 0x8b, 0xa3, 0x9c,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/srv/detail/load_plugin__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -64,16 +64,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/srv/detail/set_lanelet_route__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -64,24 +64,24 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "autoware_planning_msgs/msg/detail/lanelet_segment__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  #include "autoware_common_msgs/msg/detail/response_status__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "autoware_planning_msgs/msg/detail/lanelet_primitive__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  #include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │ +#include "autoware_planning_msgs/msg/detail/lanelet_primitive__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │ +#include "autoware_planning_msgs/msg/detail/lanelet_segment__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_common_msgs__msg__ResponseStatus__EXPECTED_HASH = {1, {
+│ │ │      0x3a, 0x3e, 0xf7, 0x6a, 0x91, 0xd3, 0x67, 0x0f,
+│ │ │      0x2e, 0x2e, 0xdd, 0xcf, 0x21, 0xea, 0xfa, 0x1f,
+│ │ │      0x12, 0x91, 0x4b, 0x92, 0x9c, 0x8b, 0xa3, 0x9c,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/srv/detail/set_waypoint_route__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -64,22 +64,22 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ -#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  #include "autoware_common_msgs/msg/detail/response_status__functions.h"
+│ │ │  #include "std_msgs/msg/detail/header__functions.h"
+│ │ │ -#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ -#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  #include "unique_identifier_msgs/msg/detail/uuid__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/quaternion__functions.h"
+│ │ │ +#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  #include "geometry_msgs/msg/detail/point__functions.h"
+│ │ │ +#include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "geometry_msgs/msg/detail/pose__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t autoware_common_msgs__msg__ResponseStatus__EXPECTED_HASH = {1, {
+│ │ │      0x3a, 0x3e, 0xf7, 0x6a, 0x91, 0xd3, 0x67, 0x0f,
+│ │ │      0x2e, 0x2e, 0xdd, 0xcf, 0x21, 0xea, 0xfa, 0x1f,
+│ │ │      0x12, 0x91, 0x4b, 0x92, 0x9c, 0x8b, 0xa3, 0x9c,
+│ │ ├── ./opt/ros/jazzy/include/autoware_internal_planning_msgs/autoware_internal_planning_msgs/srv/detail/unload_plugin__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -64,16 +64,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/lib/libautoware_internal_planning_msgs__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: a840e62b76378014439d5fb26c713c1712ac2a71
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 9cda2a103d9f066567c599b7a0ecd59383e237ea
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 34306536 32623736 33373830 31343433 40e62b7637801443
+│ │ │ │ -  0x00000010 39643566 62323663 37313363 31373132 9d5fb26c713c1712
+│ │ │ │ -  0x00000020 61633261 37312e64 65627567 00000000 ac2a71.debug....
+│ │ │ │ -  0x00000030 89e5a8c9                            ....
+│ │ │ │ +  0x00000000 64613261 31303364 39663036 36353637 da2a103d9f066567
+│ │ │ │ +  0x00000010 63353939 62376130 65636435 39333833 c599b7a0ecd59383
+│ │ │ │ +  0x00000020 65323337 65612e64 65627567 00000000 e237ea.debug....
+│ │ │ │ +  0x00000030 a2a7a528                            ...(
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 409652    	Blocks: 808        IO Block: 4096   regular file
+│ +  Size: 409692    	Blocks: 808        IO Block: 4096   regular file
+│  Device: 252,0	Links: 1
+│  Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  ubuntu)   Gid: ( 1000/  ubuntu)
+│  
+│ -Modify: 2026-12-03 23:14:42.127412674 +0000
+│ +Modify: 2026-12-03 23:16:04.305400493 +0000

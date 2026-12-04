@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-autoware-behavior-velocity-planner-common",
+ "version": "1.9.0-1noble.20261105.121652",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T121652Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 15,
+ "env_seconds": 82,
+ "build_seconds": 474,
+ "builddeps": 40,
+ "installed": 1362,
+ "installed_ros": 178,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "ee92aa40c7fbcb5c21b1cd1886ee62742977e84bc218d29f0dba911663fbf321",
+  "ours": "ee92aa40c7fbcb5c21b1cd1886ee62742977e84bc218d29f0dba911663fbf321",
+  "identical": true,
+  "official_size": 170342,
+  "ours_size": 170342
+ },
+ "dbgsym": {
+  "official": "34c736db8ed7785e9b2208df236e5b20f8109da57bf5322b2cabd384e099f7d6",
+  "ours": "34c736db8ed7785e9b2208df236e5b20f8109da57bf5322b2cabd384e099f7d6",
+  "identical": true,
+  "official_size": 7400074,
+  "ours_size": 7400074
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

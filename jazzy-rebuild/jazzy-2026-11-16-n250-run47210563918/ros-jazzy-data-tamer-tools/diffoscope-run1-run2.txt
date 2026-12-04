@@ -1,0 +1,71 @@
+--- /home/runner/work/_temp/out/ros-jazzy-data-tamer-tools/io/run1/ros-jazzy-data-tamer-tools_0.11.0-1noble.20261105.092318_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-data-tamer-tools/io/run2/ros-jazzy-data-tamer-tools_0.11.0-1noble.20261105.092318_amd64.deb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 09:23:18.000000 debian-binary
+│ --rw-r--r--   0        0        0     4558 2026-11-05 09:23:18.000000 control.tar.zst
+│ --rw-r--r--   0        0        0   705781 2026-11-05 09:23:18.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0     4560 2026-11-05 09:23:18.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0   705645 2026-11-05 09:23:18.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── ./opt/ros/jazzy/include/data_tamer_tools/data_tamer_tools/srv/detail/rotate__description.c
+│ │ │┄ Ordering differences only
+│ │ │ @@ -64,16 +64,16 @@
+│ │ │    return &hash;
+│ │ │  }
+│ │ │  
+│ │ │  #include <assert.h>
+│ │ │  #include <string.h>
+│ │ │  
+│ │ │  // Include directives for referenced types
+│ │ │ -#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  #include "builtin_interfaces/msg/detail/time__functions.h"
+│ │ │ +#include "service_msgs/msg/detail/service_event_info__functions.h"
+│ │ │  
+│ │ │  // Hashes for external referenced types
+│ │ │  #ifndef NDEBUG
+│ │ │  static const rosidl_type_hash_t builtin_interfaces__msg__Time__EXPECTED_HASH = {1, {
+│ │ │      0xb1, 0x06, 0x23, 0x5e, 0x25, 0xa4, 0xc5, 0xed,
+│ │ │      0x35, 0x09, 0x8a, 0xa0, 0xa6, 0x1a, 0x3e, 0xe9,
+│ │ │      0xc9, 0xb1, 0x8d, 0x19, 0x7f, 0x39, 0x8b, 0x0e,
+│ │ ├── ./opt/ros/jazzy/lib/libdata_tamer_tools__rosidl_generator_c.so
+│ │ │┄ File has been modified after NT_GNU_BUILD_ID has been applied.
+│ │ │ ├── readelf --wide --notes {}
+│ │ │ │ @@ -1,8 +1,8 @@
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.property
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │    GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature: IBT, SHSTK
+│ │ │ │  
+│ │ │ │  Displaying notes found in: .note.gnu.build-id
+│ │ │ │    Owner                Data size 	Description
+│ │ │ │ -  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 1eecba9dfbf45ca4585fd306a45fca3c6667371a
+│ │ │ │ +  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)	    Build ID: 41c1925371e2ff34febd609fdab431091cdfdc9a
+│ │ │ ├── readelf --wide --decompress --hex-dump=.gnu_debuglink {}
+│ │ │ │ @@ -1,7 +1,7 @@
+│ │ │ │  
+│ │ │ │  Hex dump of section '.gnu_debuglink':
+│ │ │ │ -  0x00000000 65636261 39646662 66343563 61343538 ecba9dfbf45ca458
+│ │ │ │ -  0x00000010 35666433 30366134 35666361 33633636 5fd306a45fca3c66
+│ │ │ │ -  0x00000020 36373337 31612e64 65627567 00000000 67371a.debug....
+│ │ │ │ -  0x00000030 dbd52386                            ..#.
+│ │ │ │ +  0x00000000 63313932 35333731 65326666 33346665 c1925371e2ff34fe
+│ │ │ │ +  0x00000010 62643630 39666461 62343331 30393163 bd609fdab431091c
+│ │ │ │ +  0x00000020 64666463 39612e64 65627567 00000000 dfdc9a.debug....
+│ │ │ │ +  0x00000030 4cd09a4e                            L..N
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 710532    	Blocks: 1392       IO Block: 4096   regular file
+│ +  Size: 710398    	Blocks: 1392       IO Block: 4096   regular file
+│  Device: 252,0	Links: 1
+│  Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  ubuntu)   Gid: ( 1000/  ubuntu)
+│  
+│ -Modify: 2026-12-03 22:03:30.115909226 +0000
+│ +Modify: 2026-12-03 22:07:01.877163763 +0000

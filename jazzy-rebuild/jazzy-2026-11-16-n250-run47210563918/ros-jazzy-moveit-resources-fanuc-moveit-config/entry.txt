@@ -1,0 +1,5 @@
+ros-jazzy-moveit-resources-fanuc-moveit-config (3.1.0-1noble.20261105.150534) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Dave Coleman <dave@dav.ee>  Thu, 05 Nov 2026 07:05:34 -0800

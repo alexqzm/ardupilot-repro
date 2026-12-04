@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-image-view",
+ "version": "5.0.13-1noble.20261105.094648",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T094648Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 13,
+ "env_seconds": 70,
+ "build_seconds": 316,
+ "builddeps": 13,
+ "installed": 901,
+ "installed_ros": 113,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "2451d76337652218a8b7ba15740c18927f8fac1f3df2db0a81cd2241cacc613a",
+  "ours": "2451d76337652218a8b7ba15740c18927f8fac1f3df2db0a81cd2241cacc613a",
+  "identical": true,
+  "official_size": 291888,
+  "ours_size": 291888
+ },
+ "dbgsym": {
+  "official": "99ab1306f3e95058ca8e2e61bd60166f7a97486f3d511277095e9b25f17c4f82",
+  "ours": "99ab1306f3e95058ca8e2e61bd60166f7a97486f3d511277095e9b25f17c4f82",
+  "identical": true,
+  "official_size": 7638358,
+  "ours_size": 7638358
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

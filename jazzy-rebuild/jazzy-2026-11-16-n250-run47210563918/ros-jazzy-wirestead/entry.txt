@@ -1,0 +1,5 @@
+ros-jazzy-wirestead (0.10.1-1noble.20261030.120117) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Jinwoo Sung" <jwsung91@gmail.com>  Fri, 30 Oct 2026 04:01:17 -0800
