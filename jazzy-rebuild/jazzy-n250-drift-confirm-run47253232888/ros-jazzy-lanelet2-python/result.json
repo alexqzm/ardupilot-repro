@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-lanelet2-python",
+ "version": "1.2.3-1noble.20260618.175523",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-09-11",
+ "arch": "amd64",
+ "stratum": "compiled",
+ "status": "ok",
+ "image": "ubuntu:noble-20260610",
+ "image_digest": "ubuntu@sha256:4fbb8e6a8395de5a7550b33509421a2bafbc0aab6c06ba2cef9ebffbc7092d90",
+ "ubuntu_snapshot": "20260618T175523Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 16,
+ "env_seconds": 84,
+ "build_seconds": 565,
+ "builddeps": 12,
+ "installed": 579,
+ "installed_ros": 12,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "50425e14b23f8e40da295d37113a9094b5ae1c0d3921f3843d401540953408b5",
+  "ours": "50425e14b23f8e40da295d37113a9094b5ae1c0d3921f3843d401540953408b5",
+  "identical": true,
+  "official_size": 1162792,
+  "ours_size": 1162792
+ },
+ "dbgsym": {
+  "official": "e3006b093c85586685b1326a1a516f6158ad240d7e66206f9af5c3be546ca82b",
+  "ours": "e3006b093c85586685b1326a1a516f6158ad240d7e66206f9af5c3be546ca82b",
+  "identical": true,
+  "official_size": 23785346,
+  "ours_size": 23785346
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

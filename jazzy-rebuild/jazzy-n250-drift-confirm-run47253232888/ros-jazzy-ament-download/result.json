@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-ament-download",
+ "version": "0.0.5-6noble.20260225.232332",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-04-13",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20260217",
+ "image_digest": "ubuntu@sha256:186072bba1b2f436cbb91ef2567abca677337cfc786c86e107d25b7072feef0c",
+ "ubuntu_snapshot": "20260225T232332Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 10,
+ "env_seconds": 36,
+ "build_seconds": 27,
+ "builddeps": 4,
+ "installed": 349,
+ "installed_ros": 18,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "c14f7b2e6b208db155e03c3fd4ddc0d98a5a6be37f05569fcaa2f3dfce6321a0",
+  "ours": "c14f7b2e6b208db155e03c3fd4ddc0d98a5a6be37f05569fcaa2f3dfce6321a0",
+  "identical": true,
+  "official_size": 8652,
+  "ours_size": 8652
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

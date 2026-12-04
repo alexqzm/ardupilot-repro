@@ -1,0 +1,41 @@
+{
+ "deb": "ros-jazzy-canboat-vendor",
+ "version": "0.0.6-1noble.20260225.233346",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-04-13",
+ "arch": "amd64",
+ "stratum": "vendor",
+ "status": "ok",
+ "image": "ubuntu:noble-20260217",
+ "image_digest": "ubuntu@sha256:186072bba1b2f436cbb91ef2567abca677337cfc786c86e107d25b7072feef0c",
+ "ubuntu_snapshot": "20260225T233346Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 12,
+ "env_seconds": 58,
+ "build_seconds": 75,
+ "builddeps": 5,
+ "installed": 349,
+ "installed_ros": 18,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "564763e52aab5cd4fe78c3e6bf66719058a00d5d578dbc82c037b78437f19675",
+  "ours": "564763e52aab5cd4fe78c3e6bf66719058a00d5d578dbc82c037b78437f19675",
+  "identical": true,
+  "official_size": 313242,
+  "ours_size": 313242
+ },
+ "dbgsym": {
+  "official": "6e276c3ff7addcfbfff7578625f917a0082b9615cd28c50fb255f9977e5e1778",
+  "ours": "6e276c3ff7addcfbfff7578625f917a0082b9615cd28c50fb255f9977e5e1778",
+  "identical": true,
+  "official_size": 379396,
+  "ours_size": 379396
+ },
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

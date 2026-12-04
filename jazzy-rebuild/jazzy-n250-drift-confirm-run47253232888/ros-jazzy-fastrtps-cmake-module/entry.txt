@@ -1,0 +1,5 @@
+ros-jazzy-fastrtps-cmake-module (3.6.4-1noble.20260603.150331) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- Shane Loretz <sloretz@openrobotics.org>  Wed, 03 Jun 2026 07:03:31 -0800
