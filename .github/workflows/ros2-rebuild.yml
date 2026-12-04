@@ -49,15 +49,29 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - name: diffoscope
+        # в прогоне 47210563918 этот шаг на 5 раннерах из 250 завис на 2–3 часа (обычно 18 с): время ограничено,
+        # при неудаче — ещё две попытки
+        timeout-minutes: 20
+        run: |
+          for i in 1 2 3; do
+            if timeout 300 sudo apt-get update -q -o Acquire::http::Timeout=30 -o Acquire::Retries=3 &&
+               timeout 600 sudo apt-get install -q -y --no-install-recommends -o Acquire::http::Timeout=30 diffoscope-minimal; then
+              exit 0
+            fi
+            echo "установка diffoscope, попытка $i не удалась"
+            sudo dpkg --configure -a || true
+            sleep 10
+          done
+          exit 1
       - name: Место на диске
         # сборка идёт в контейнере; Android SDK, .NET, GHC и CodeQL раннера ей не нужны — удаляются в фоне,
-        # чтобы тяжёлым пакетам хватило места; на результат сборки это не влияет
+        # чтобы тяжёлым пакетам хватило места; на результат сборки это не влияет. После установки diffoscope,
+        # чтобы удаление не шло одновременно с apt
         run: |
           df -h / | tail -n 1
           sudo setsid nohup rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/.ghcup \
             /opt/hostedtoolcache/CodeQL > /dev/null 2>&1 < /dev/null &
-      - name: diffoscope
-        run: sudo apt-get update -q && sudo apt-get install -q -y --no-install-recommends diffoscope-minimal
       - name: Пересборка
         run: |
           jq --arg d "$DEB" '. as $r | ($r.targets[] | select(.deb == $d))

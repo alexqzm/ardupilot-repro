@@ -1,0 +1,103 @@
+{
+ "distro": "jazzy",
+ "codename": "noble",
+ "arch": "amd64",
+ "snapshot": "2026-11-16",
+ "repeat": true,
+ "name": "jazzy-2026-11-16-n250-rerun",
+ "created": "2026-12-04",
+ "note": "этап 3, повтор сбоев конвейера по протоколу (ros2/README.md, «Этап 3»): задания этих 5 целей запроса jazzy-2026-11-16-n250 зависли на установке diffoscope (apt) на 2–3 часа, прогон 47210563918 отменён, чтобы collect собрал остальные 245; цели те же, без изменений",
+ "sampling": {
+  "from_request": "jazzy-2026-11-16-n250",
+  "seed": "f00f41d9d5e5d636919eb5adf25c15699363f2b7deedd101de7a4bc47ec73755"
+ },
+ "targets": [
+  {
+   "deb": "ros-jazzy-etsi-its-spatem-ts-msgs",
+   "version": "3.5.0-1noble.20261105.054950",
+   "filename": "pool/main/r/ros-jazzy-etsi-its-spatem-ts-msgs/ros-jazzy-etsi-its-spatem-ts-msgs_3.5.0-1noble.20261105.054950_amd64.deb",
+   "sha256": "ef8ea431811466f2573ae1cc0713fb0564c2e5d8872248365cc4a952b0942aaa",
+   "size": 344568,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-etsi-its-spatem-ts-msgs/ros-jazzy-etsi-its-spatem-ts-msgs-dbgsym_3.5.0-1noble.20261105.054950_amd64.deb",
+    "sha256": "289afdf903fc6dc009c4748fdab3773de61f3af4ceeff01a873e6b67db16714a",
+    "size": 3393128
+   },
+   "rosdistro_version": "3.5.0-1",
+   "release_url": "https://github.com/ros2-gbp/etsi_its_messages-release.git",
+   "repo": "etsi_its_messages",
+   "package": "etsi_its_spatem_ts_msgs",
+   "stratum": "interfaces",
+   "same_version_at_head": true,
+   "sample_stage": 2
+  },
+  {
+   "deb": "ros-jazzy-robot-localization",
+   "version": "3.8.4-1noble.20261105.105419",
+   "filename": "pool/main/r/ros-jazzy-robot-localization/ros-jazzy-robot-localization_3.8.4-1noble.20261105.105419_amd64.deb",
+   "sha256": "d0ad0c15455b0b0b731955a0a464259450ec012b5a9e3aa29aee0ec0ba06abe4",
+   "size": 914632,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-robot-localization/ros-jazzy-robot-localization-dbgsym_3.8.4-1noble.20261105.105419_amd64.deb",
+    "sha256": "a07e8217f38a8fb9dadf64836e427a38d8ac048c9c6874a64d79aa492606d5b4",
+    "size": 21989228
+   },
+   "rosdistro_version": "3.8.4-1",
+   "release_url": "https://github.com/ros2-gbp/robot_localization-release.git",
+   "repo": "robot_localization",
+   "package": "robot_localization",
+   "stratum": "interfaces",
+   "same_version_at_head": true,
+   "sample_stage": 2
+  },
+  {
+   "deb": "ros-jazzy-ros-babel-fish",
+   "version": "2.26.40-1noble.20261105.103317",
+   "filename": "pool/main/r/ros-jazzy-ros-babel-fish/ros-jazzy-ros-babel-fish_2.26.40-1noble.20261105.103317_amd64.deb",
+   "sha256": "3e5ae5c69d72b14087b0a8c8734e94c7688c8c868bbd82e11b4a02a380396306",
+   "size": 371766,
+   "dbgsym": {
+    "filename": "pool/main/r/ros-jazzy-ros-babel-fish/ros-jazzy-ros-babel-fish-dbgsym_2.26.40-1noble.20261105.103317_amd64.deb",
+    "sha256": "0ba41b996257c0f7a0d09aa4728335639c438b2f736475429be53581d9e8d0e1",
+    "size": 7010534
+   },
+   "rosdistro_version": "2.26.40-1",
+   "release_url": "https://github.com/ros2-gbp/ros_babel_fish-release.git",
+   "repo": "ros_babel_fish",
+   "package": "ros_babel_fish",
+   "stratum": "interfaces",
+   "same_version_at_head": false,
+   "sample_stage": 3
+  },
+  {
+   "deb": "ros-jazzy-crazyflie-server-py",
+   "version": "1.0.7-1noble.20261105.103952",
+   "filename": "pool/main/r/ros-jazzy-crazyflie-server-py/ros-jazzy-crazyflie-server-py_1.0.7-1noble.20261105.103952_amd64.deb",
+   "sha256": "731a70ff9e59c459bf46411333abd98138bc32f40f66c45028f74a0528bf3a1d",
+   "size": 35184,
+   "dbgsym": null,
+   "rosdistro_version": "1.0.7-1",
+   "release_url": "https://github.com/ros2-gbp/crazyswarm2-release.git",
+   "repo": "crazyswarm2",
+   "package": "crazyflie_server_py",
+   "stratum": "other",
+   "same_version_at_head": true,
+   "sample_stage": 3
+  },
+  {
+   "deb": "ros-jazzy-tobas-tile-proxy",
+   "version": "2.16.9-1noble.20261019.185324",
+   "filename": "pool/main/r/ros-jazzy-tobas-tile-proxy/ros-jazzy-tobas-tile-proxy_2.16.9-1noble.20261019.185324_amd64.deb",
+   "sha256": "eff467387df5bc58a0cb09b7b90a003ab572f6db45d38f3686da9119c30f91da",
+   "size": 6598,
+   "dbgsym": null,
+   "rosdistro_version": "2.16.9-1",
+   "release_url": "https://github.com/ros2-gbp/tobas-release.git",
+   "repo": "tobas",
+   "package": "tobas_tile_proxy",
+   "stratum": "python",
+   "same_version_at_head": false,
+   "sample_stage": 3
+  }
+ ]
+}
