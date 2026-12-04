@@ -1,8 +1,9 @@
-"""Согласованность архива сервера прошивок с тегами выпусков.
+"""Consistency of the firmware server's archive with the release tags.
 
-Для стабильного выпуска изделия сравнивает git-sha всех файлов .apj выпуска в манифесте с коммитом
-тега <Изделие>-<версия>. Расхождение значит, что архив и тег указывают на разные коммиты: например,
-при перевыпуске тег переставили, а прошивки плат не пересобрали (Copter 4.6.3).
+For a stable release of a vehicle, compares the git-sha of every .apj file of the release in the manifest
+with the commit of the tag <Vehicle>-<version>. A difference means that the archive and the tag name
+different commits: for example, the tag was moved on a re-release but the board firmware was not rebuilt
+(Copter 4.6.3).
 """
 from __future__ import annotations
 
@@ -10,7 +11,7 @@ from collections import Counter
 
 
 def check(manifest, releases: list, tags: dict) -> list:
-    """releases — [(изделие, версия)], tags — {"Изделие-версия": коммит}; по строке на выпуск."""
+    """releases: [(vehicle, version)], tags: {"Vehicle-version": commit}; one row per release."""
     rows = []
     for vehicle, version in releases:
         files = [e for e in manifest.entries
@@ -31,12 +32,12 @@ def check(manifest, releases: list, tags: dict) -> list:
 
 
 def table(rows: list) -> str:
-    """Таблица Markdown: выпуск, коммит тега, файлы .apj и коммиты, из которых они собраны."""
-    out = ["| Выпуск | Коммит тега | Файлов .apj | Из коммита тега | Другие коммиты | Согласован |",
+    """Markdown table: release, tag commit, .apj files and the commits they were built from."""
+    out = ["| Release | Tag commit | .apj files | From the tag commit | Other commits | Consistent |",
            "|---|---|---|---|---|---|"]
     for r in rows:
         other = ", ".join(f"`{sha[:8]}` — {n}" for sha, n in r["git_sha"].items() if sha != r["tag_commit"]) or "—"
-        tag = f"`{r['tag_commit'][:8]}`" if r["tag_commit"] else "тега нет"
+        tag = f"`{r['tag_commit'][:8]}`" if r["tag_commit"] else "no tag"
         out.append(f"| {r['release']} | {tag} | {r['apj_files']} | {r['from_tag_commit']} | {other} | "
-                   f"{'да' if r['consistent'] else 'нет'} |")
+                   f"{'yes' if r['consistent'] else 'no'} |")
     return "\n".join(out) + "\n"

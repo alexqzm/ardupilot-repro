@@ -121,7 +121,7 @@ def test_archive_against_tags(tmp_path):
     assert stale["git_sha"] == {"3" * 40: 1}
     assert missing["tag_commit"] is None and missing["apj_files"] == 0 and not missing["consistent"]
     md = archive_table(rows)
-    assert "| Copter-4.6.3 | `99999999` | 1 | 0 | `33333333` — 1 | нет |" in md
+    assert "| Copter-4.6.3 | `99999999` | 1 | 0 | `33333333` — 1 | no |" in md
 
 
 def test_plan_is_deterministic(tmp_path):
@@ -172,12 +172,12 @@ def test_statement_and_report():
     s = report.summary(plan, [res])
     assert s["sample"] == {"n": 1, "ok": 1, "wilson95": [report.wilson(1, 1)[0], 1.0]}
     md = report.markdown(plan, "p", [res])
-    assert "| Copter-4.7.2 | CubeOrange | выборка | совпадает побитово |" in md
+    assert "| Copter-4.7.2 | CubeOrange | sample | bit-identical |" in md
     assert "| Copter-4.7.2 | `ffffffff` | `ffffffff` | 4.7.2-FIRMWARE_VERSION_TYPE_OFFICIAL |" in md
     block = report.readme_block(plan, [res])
-    readme = "a\n" + report.README_BEGIN + "\nстарое\n" + report.README_END + "\nb\n"
+    readme = "a\n" + report.README_BEGIN + "\nold\n" + report.README_END + "\nb\n"
     new = report.readme_with_block(readme, block)
-    assert new.startswith("a\n" + report.README_BEGIN) and "пересобранные из коммитов выпусков: 1;" in new and "старое" not in new
+    assert new.startswith("a\n" + report.README_BEGIN) and "rebuilt from the release commits: 1;" in new and "old" not in new
 
 
 def test_wilson():
@@ -190,7 +190,7 @@ def test_wilson():
 def test_wilson_rounded_once():
     # 46 из 48, как в study-2026-11: верхняя граница 0,98849…; округление до 4 знаков перед выводом давало 98,9 %
     lo, hi = report.wilson(46, 48)
-    assert report._pct(lo) == "86,0 %" and report._pct(hi) == "98,8 %"
+    assert report._pct(lo) == "86.0%" and report._pct(hi) == "98.8%"
 
 
 def test_romfs_unpack_formats():
@@ -264,9 +264,9 @@ def test_report_variants(tmp_path):
     assert s["paths_official"]["located"] == 1 and s["paths_official"]["file_macro"]["n"] == 1
     assert s["paths_official"]["reproducible"] == 0
     md = report.markdown(plan, "p", rows, None, extra)
-    assert "встроены в 1 из 1 проверенных" in md
-    assert "| дерево в каталоге сборочного сервера, сборка вне дерева (waf --out) | Copter-4.5.7 | Pixhawk6X | " \
-           "не совпадает | совпадает побитово | 1.3 | `/mnt/srv`; `--out /tmp/out` |" in md
+    assert "embedded in 1 of 1 checked" in md
+    assert "| tree at the build server's path, out-of-tree build (waf --out) | Copter-4.5.7 | Pixhawk6X | " \
+           "different | bit-identical | 1.3 | `/mnt/srv`; `--out /tmp/out` |" in md
 
 
 
