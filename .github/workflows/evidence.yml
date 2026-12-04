@@ -1,6 +1,6 @@
 # Доказательства для выпуска 0.1.3 (замечания рецензии к статье):
-# 1) дайджесты .apj ранних запусков плана study-2026-11 и их сравнение с основным прогоном
-#    (повторяемость сборки: 326 пар в docs/methodology.md);
+# 1) результаты ранних запусков плана study-2026-11 (артефакты results-all, JSON без двоичных
+#    файлов) в results/early-runs/<запуск>/ и их сравнение с основным прогоном в results/repeats/;
 # 2) сверка архива тулчейна с firmware.ardupilot.org с тем же архивом на сайте Arm.
 # Запускается пушем в ветку evidence-0.1.3; результаты коммитятся в ту же ветку.
 name: evidence
@@ -26,13 +26,17 @@ jobs:
         run: |
           set -euo pipefail
           for r in 42276130906 42277928415 42284373594 42290492511; do
-            gh run download "$r" -R "$GITHUB_REPOSITORY" -n results-all -D "$RUNNER_TEMP/early/$r"
+            d="results/early-runs/$r"
+            rm -rf "$d"
+            gh run download "$r" -R "$GITHUB_REPOSITORY" -n results-all -D "$d"
+            gh api "repos/$GITHUB_REPOSITORY/actions/runs/$r" \
+              --jq '{run_id: .id, head_sha, head_branch, created_at, conclusion, event, path}' > "$d/RUN.json"
           done
-          find "$RUNNER_TEMP/early" -name '*.json' | wc -l
-          python3 ci/collect_repeats.py "$RUNNER_TEMP/early" results/study-2026-11 results/repeats
+          find results/early-runs -name '*.json' | wc -l
+          python3 ci/collect_repeats.py results/early-runs results/study-2026-11 results/repeats
 
       - name: Тулчейн с сайта Arm и с firmware.ardupilot.org
-        if: always()
+        if: ${{ always() && hashFiles('results/toolchain/gcc-arm-10-2020-q4.json') == '' }}
         continue-on-error: true
         run: |
           set -euo pipefail
@@ -69,6 +73,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add results/repeats results/toolchain 2>/dev/null || true
-          git commit -m "Доказательства для 0.1.3: дайджесты ранних запусков и сверка тулчейна с архивом Arm" || exit 0
+          git add results/early-runs results/repeats results/toolchain 2>/dev/null || true
+          git commit -m "Доказательства для 0.1.3: результаты ранних запусков и их сравнение с основным прогоном" || exit 0
           git push
