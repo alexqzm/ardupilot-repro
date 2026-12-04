@@ -1,0 +1,19 @@
+{
+ "archive": "gcc-arm-none-eabi-10-2020-q4-major-x86_64-linux.tar.bz2",
+ "retrieved": "2026-12-04T09:18Z",
+ "arm": {
+  "url": "https://developer.arm.com/-/media/Files/downloads/gnu-rm/10-2020q4/gcc-arm-none-eabi-10-2020-q4-major-x86_64-linux.tar.bz2",
+  "sha256": "21134caa478bbf5352e239fbc6e2da3038f8d2207e089efc96c3b55f1edcd618",
+  "md5": "8312c4c91799885f222f663fc81f9a31",
+  "size": 156882554
+ },
+ "ardupilot": {
+  "url": "https://firmware.ardupilot.org/Tools/STM32-tools/gcc-arm-none-eabi-10-2020-q4-major-x86_64-linux.tar.bz2",
+  "sha256": "21134caa478bbf5352e239fbc6e2da3038f8d2207e089efc96c3b55f1edcd618",
+  "md5": "8312c4c91799885f222f663fc81f9a31",
+  "size": 156882554
+ },
+ "pinned_sha256": "21134caa478bbf5352e239fbc6e2da3038f8d2207e089efc96c3b55f1edcd618",
+ "identical": true,
+ "arm_matches_pinned": true
+}

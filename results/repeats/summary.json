@@ -1,0 +1,1484 @@
+{
+ "early_results_per_target": [
+  2,
+  3,
+  4
+ ],
+ "early_results_without_digest": 34,
+ "early_runs": [
+  "42276130906",
+  "42277928415",
+  "42284373594",
+  "42290492511"
+ ],
+ "pairs": 333,
+ "pairs_different": 3,
+ "targets": {
+  "Copter-4.4.4/CUAV-Nora": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "d574a927666cecd02046d8e1651e9bd62392307f75792cd1d5196c99adc2a1ce"
+  },
+  "Copter-4.4.4/CubeBlack": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "23ed25df550be2d94393f7a51b6923745eeeaac12833c14b8e76b7bf0f528968"
+  },
+  "Copter-4.4.4/CubeOrange": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "3cc5188082a6118d1f59b5137859da8c5e9fd1e36e95f80c25ecb60fb9340a2a"
+  },
+  "Copter-4.4.4/CubeOrangePlus": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "8b8ffc44d00f4264565ee2c35260b36811b91a9eee79bfe6576c5b05184db4f1"
+  },
+  "Copter-4.4.4/CubeYellow": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "0d4572b1f9cf0766f6d9a986725a7e01a14ee7257b7f7958655ffe664945ed0f"
+  },
+  "Copter-4.4.4/DrotekP3Pro": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "6aff312a75901c14847d4833e189b295b07d199e8576db6e35325518aa4c150c"
+  },
+  "Copter-4.4.4/MatekF405-Wing": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "035b016da5590142f9fc65198f665b4a8b364d65ec3be1e84b093bc57a882704"
+  },
+  "Copter-4.4.4/MatekH743": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "de9d027fae30fbc9fe5ca9863b3c0ea992531fbec377d09b9ea862dfb0305862"
+  },
+  "Copter-4.4.4/Pixhawk4": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "36126394e21d9c534ea39ce7fff19827ac50f6fd1c119d865ba904a91d33eb45"
+  },
+  "Copter-4.4.4/Pixhawk6X": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "ed137939d68b47e2f3ba69b5f96f563dbaf2ef86d5883fb7b76ac3a4ac0e4d9d"
+  },
+  "Copter-4.4.4/SPRacingH7": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906",
+    "42277928415"
+   ],
+   "main_apj_sha256": "28dd693c33c5f76309614bd8d1c7e56a2f239b600f9de16ebc4df1f0e6c06d7f"
+  },
+  "Copter-4.4.4/fmuv3": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "6d335a845ffef06946bf8ed0897b288bda12569c58f0793932d9389b114f3df7"
+  },
+  "Copter-4.5.7/CubeBlack": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "86f9a64a0bfd8a9b6786a2f1132c737868e0049da45d5fcf522420b99684e8ca"
+  },
+  "Copter-4.5.7/CubeOrange": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "55ccf3e399d3edb9bf6e100306431f7c734b79ac475a07f327202e5dd55169aa"
+  },
+  "Copter-4.5.7/CubeOrangePlus": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "418b966e8e7c323be331a4a279ec7dad7bee18521e05a19b9985004caf3b7139"
+  },
+  "Copter-4.5.7/CubePurple": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "7e9552875d5c9c6021e85a0b152178848afe42ea86c85b8db535e90f02ff4106"
+  },
+  "Copter-4.5.7/CubeYellow": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "17836c3231724e35adb18eb06ee815e9990b26f37bcb202bf3c11f8283afc6cb"
+  },
+  "Copter-4.5.7/MatekF405-Wing": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "4b4d550b85d6da7f110359f483506853f9da5daf8449dc32d1b78bd084d2547a"
+  },
+  "Copter-4.5.7/MatekH743": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "469c9ba7b6a62d2c6eeb6d317613046710632c3da6c547c4ce0fdfd561ac7f8e"
+  },
+  "Copter-4.5.7/Pixhawk4": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "ac5dacc9e15be3b6667d8319cc69feb8257f70ff96e4892eec53ff9411811e7d"
+  },
+  "Copter-4.5.7/Pixhawk6X": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "a0d177de9c69a2c7932aaa6e037e926484cb6cfa36db1060d83ebc48d153cb3f"
+  },
+  "Copter-4.5.7/SpeedyBeeF405Mini": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "7a65ae3fe45542b6cfe87547aa15697b4a4d081b31f3aab6552f0c1fa1d7cf35"
+  },
+  "Copter-4.5.7/VRBrain-v52": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "0c3bf3e9b5a13f8aaa3db6a2c1a699ff42ab27c8b918c6e5c97ea2303fb05409"
+  },
+  "Copter-4.5.7/speedybeef4": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "6e8a2685792ca2e5723cfa1f9cc5710e831490f87dcd8e079a6e391fd80737d2"
+  },
+  "Copter-4.6.3-tag/CubeBlack": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "8f5f225cb6451673746435889bc430975f6d9eed04c6bb02432559c662c21fee"
+  },
+  "Copter-4.6.3-tag/CubeOrange": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "f546d8248a5db7ec5ae29e3d148953a06a9a67dcd3d431fc741bf33b102b0875"
+  },
+  "Copter-4.6.3-tag/CubeOrangePlus": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "95742a8636142966baf3f2675168db01bed01a109a5ead5820738e5cfd7f0c08"
+  },
+  "Copter-4.6.3-tag/CubeYellow": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "bbbf4c525abafaa5c44eb43c80453127f87ec6602fc278658ecd1074c6d661ff"
+  },
+  "Copter-4.6.3-tag/MatekF405-Wing": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "0108ab8f857b8eea9f29690daa690df2fe80d01ae8934199dce83a50a5e0cf46"
+  },
+  "Copter-4.6.3-tag/MatekH743": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "9b13483519c283f4e83da216074cc5b8b0030cb087be4f023485009e58f9775c"
+  },
+  "Copter-4.6.3-tag/Pixhawk4": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "aa7df955c7d61dfc443f4a5f2bd9b5d4335aada1aa96ef71ccf3c5e83145f7ed"
+  },
+  "Copter-4.6.3-tag/Pixhawk6X": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "5882250e31308f9669bd39c2c3818e25931e3ff47f2b14509f619991152e8c53"
+  },
+  "Copter-4.6.3/3DRControlZeroG": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "3ab5e72656d5fe3e04aa4dfd65603cf21e99056afb1704786b171599e2169f1c"
+  },
+  "Copter-4.6.3/CUAV-Pixhack-v3": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "22fa0aa64ebd26c5d05a30e3dc0feece37d94108a4443852b7e482defbacf95a"
+  },
+  "Copter-4.6.3/CubeBlack": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "7c167004dd37819659ad20c8e34a809bb00dbfdf96fdfc856311b86947ca1e4a"
+  },
+  "Copter-4.6.3/CubeOrange": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "9f29536bec98cec7bf368fc7d12ce81cdf88221a8c89c026fff61f308bd8a1e5"
+  },
+  "Copter-4.6.3/CubeOrangePlus": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "cf56a953d6c9205485acb4fad629bc0c981d94254a2692749d41bf2afe9a09d4"
+  },
+  "Copter-4.6.3/CubeYellow": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "eaafa4ee9fa7c6614fd958fda9da888edfa7f20a495f4a85ef0ccb9a73cc0161"
+  },
+  "Copter-4.6.3/MambaH743v4": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "59557ffad784588d7eceba7bfe23449fd6ea733e7f672e5924546e3b3d549d9c"
+  },
+  "Copter-4.6.3/MatekF405-Wing": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "ca09578a3734f78fe59aa4324d7df90dc7524d37a2da4fea54b6e6e88e2807be"
+  },
+  "Copter-4.6.3/MatekH743": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "877797699e0a1651747a447abf8ccb168bd1e1caf4212c3a7863c6adc3e874bd"
+  },
+  "Copter-4.6.3/Pixhawk4": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "8482ac826b04c4a3dd7d732e380133a28902047b8541438acb0467067d6c3428"
+  },
+  "Copter-4.6.3/Pixhawk6C": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "16607408e606a235b3472234a7c56d6afefe9a4a66b92921e5ca8cd79094a027"
+  },
+  "Copter-4.6.3/Pixhawk6X": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "9c667bd3ef7ad9ce96cb10c638ec71dcd8c4cdfb50c4a870fdf5b23a00522766"
+  },
+  "Copter-4.7.2/ARKV6S": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "8f5d56848b13eb68c54542b7c4472a03be484bb09bf8f355ebe7507daa9e0a1d"
+  },
+  "Copter-4.7.2/CubeBlack": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "510358ed3b73f1ea05813fb858858e14bc17d320999cbc802422a38167de79ff"
+  },
+  "Copter-4.7.2/CubeOrange": {
+   "early_runs_different": [
+    "42276130906",
+    "42277928415",
+    "42284373594"
+   ],
+   "early_runs_same": [
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "95ab5dee46134dd1c1eb3d245d11d97875f2abcdd26a2a13d95e103cfe7a54c7"
+  },
+  "Copter-4.7.2/CubeOrangePlus": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "df898cc12331945d3242a9fec357cbc7adeafc532d801e496dac461e57c0896c"
+  },
+  "Copter-4.7.2/CubeYellow": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "a9fa983285174cec29ba9ade91cfd2d907bc96664bc53cdd98aa5b174e0fed20"
+  },
+  "Copter-4.7.2/MatekF405-Wing": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "f44c0657b94621a8ac5e5b134877672cacc276a377c00425cd3b464bd90a096a"
+  },
+  "Copter-4.7.2/MatekH743": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "40b4757b3d9c55c4b91ff852d65c728c35cd202248aecee804035ed1794ed037"
+  },
+  "Copter-4.7.2/MicoAir743": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "75104ecda0e53ef10d5f28d29340c598173a6c22957f0d1f8b2c02361d4a05bc"
+  },
+  "Copter-4.7.2/OmnibusNanoV6-bdshot": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "d61930fdddbfaf0ba21717a3fd8a21df906f4d80b33d41527f1eb28739a7e13c"
+  },
+  "Copter-4.7.2/Pixhawk1": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "61a30eab1e09b23024b89a3ad873deb729273a39d0e336a46a19e51da2bcd907"
+  },
+  "Copter-4.7.2/Pixhawk4": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "5e2a0ef273e26e2c30f76e94781a695ee00285e653aa84122bea36903a886c63"
+  },
+  "Copter-4.7.2/Pixhawk6X": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "d631b4275929eb04f20f6b904f5c1194d73b307c79f2504faa108a2e9c6b8b6f"
+  },
+  "Plane-4.4.4/CubeBlack": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "d938d96a8b509e00593a962434a28147b3cda424ea3953823c4fd4bbc3230801"
+  },
+  "Plane-4.4.4/CubeOrange": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "01dc7507dd96424438ee803f75a3e61a7c469f68d8efb2892a40989132cf011c"
+  },
+  "Plane-4.4.4/CubeOrangePlus": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "486fc94cab9eab5cd9d4b62b606cb38f8184d0b85304591cd0db0714bd08b0bf"
+  },
+  "Plane-4.4.4/CubeYellow": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "d5028b468e36ec10757bc3a3a11b3e6301d4e176421a7a1766466e04579bf2d5"
+  },
+  "Plane-4.4.4/MatekF405-Wing": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "06d300e69efe8630afe2bc94632f873871b37db71f2763ad6bf927322b257efe"
+  },
+  "Plane-4.4.4/MatekH743": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "ca6ef108efdd0c58284ea23adf8d0bdab93fa81b281a89e5a1c2ea52c2b1d123"
+  },
+  "Plane-4.4.4/Pixhawk1-bdshot": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "0e38d1ec905300341c14c269778679ff5274e706b8448bc8407674388f8260a7"
+  },
+  "Plane-4.4.4/Pixhawk4": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "c2a0a84794a8b991257882929bb2b4a3b65c5a9d144669a5c630a7e4fddff361"
+  },
+  "Plane-4.4.4/Pixhawk6X": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "5aee25ad0528565b770418c8fd069e6f21bfdc3cf3e67ea2d209f9adb02bd189"
+  },
+  "Plane-4.4.4/Pixracer": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "a025958faa70a280e282c1c92e9cec8d24fd215f3f6c5dfbd30eb0006a155c19"
+  },
+  "Plane-4.4.4/SPRacingH7": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906",
+    "42277928415"
+   ],
+   "main_apj_sha256": "e594158ea6b72b8994def72fb020658619b24aafcfdf98cf0cbac60f0781dcf7"
+  },
+  "Plane-4.4.4/fmuv5": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42284373594",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "eb8b26afecb0d7af1f6d6738f05c86884487d4a5cd543bf05a6df15232cc9c60"
+  },
+  "Plane-4.5.7/AIRLink": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "6da668b6b982c8d63cd64994eb645a3071022be0f97e44a99f8cdc38b9b1fb7c"
+  },
+  "Plane-4.5.7/CubeBlack": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "e23c0c367c132022b34473650277794a1c4f2739c0e595222b0f7a4725619f3d"
+  },
+  "Plane-4.5.7/CubeOrange": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "3c146fb298bda312f8f7c6842e8e6cac2b38717db42c1c237c89a76c7b1fc65a"
+  },
+  "Plane-4.5.7/CubeOrangePlus": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "7a535a282201881ca7156c35ea9b415aed471e0631de736850fd9c0adba642d8"
+  },
+  "Plane-4.5.7/CubeYellow": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "40ccd493af95644132ab769b1b2551725e6483bdbc99354f6f33b4a5536e771a"
+  },
+  "Plane-4.5.7/KakuteF7Mini": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "23d6bf61f31941a3c9e4a77a359975076ed45ae237d7df164209b69ec5371240"
+  },
+  "Plane-4.5.7/MatekF405-Wing": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "80f85166d76e502ba275399c408a5e967586d2aa83ccefca4b92568084f2c043"
+  },
+  "Plane-4.5.7/MatekH743": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "f2fcff9141460d02131383da24fdea571dafb442b3dc9ebfcd9e87d16d7d2258"
+  },
+  "Plane-4.5.7/PixSurveyA1-IND": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "3f076b4642a336884619a9cf5008dc71b9062e268524a6600a8a0ed1eeb4c880"
+  },
+  "Plane-4.5.7/Pixhawk4": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "f9b0db5864e72443475b1d714f1987b582e4b1be6eb61cceab109a29b95eef60"
+  },
+  "Plane-4.5.7/Pixhawk6X": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "9acbf221935419d4803e71dbe03edb97fa22d48cf1789fa43b610079cf493642"
+  },
+  "Plane-4.5.7/VRBrain-v52": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "335507b9883e7e269acf059385e2855b8cc6e5eb2efacb9921914bb07bafd098"
+  },
+  "Plane-4.6.3/CubeBlack": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "5bc04da16da1b7242e6b9e94d525b47f52cff6a50167ec40cab5be6f4552c11b"
+  },
+  "Plane-4.6.3/CubeOrange": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "73155fef81a1f741b36b8b3a5df7a542f8dde9bd2fb17381d9b01cd9a71aa7ee"
+  },
+  "Plane-4.6.3/CubeOrangePlus": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "b422b142bc3f0cda097361c000fe36fa848f08b7773b2213a61afc0b8cded439"
+  },
+  "Plane-4.6.3/CubeYellow": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "3ed2384ca04a24782ec8a7577f1566201e7d1d79fe443a980a6b15fbf91b6f4c"
+  },
+  "Plane-4.6.3/FlywooF405Pro": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "ba17942336b3be270c2581d278eefe5e15e8e30922f0d2e373aab7d69a084c74"
+  },
+  "Plane-4.6.3/MatekF405-Wing": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "d102fea3df065ee2f3ed6ddedfd01a653684ef39628cd500320db277c062debe"
+  },
+  "Plane-4.6.3/MatekH743": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "5ac99f26afcf0f79f6150551b853c5b09f820a40a8ec40d8366ee5c6d1069a5a"
+  },
+  "Plane-4.6.3/PixFlamingo-F767": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "2030ebdf76a44f8778d2fae6eafb6e7ccb118760379aa867f9d97d4b922b2309"
+  },
+  "Plane-4.6.3/Pixhawk4": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "001225a8a7a09261696937b82ffd268f28e811b8206228280cb9b288ddeda0a1"
+  },
+  "Plane-4.6.3/Pixhawk6X": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "cc22f262e68c1fecde0c9029cfd1b61b0d37d6bfe2bdb97a874004935bc844ff"
+  },
+  "Plane-4.6.3/R9Pilot": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "ce32a15195b67c63a186864778f81bdb3a7835a4f99f446973b837c1bb69d5fe"
+  },
+  "Plane-4.6.3/modalai_fc-v1": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "2fc233f149cee9fa1ec743b6e1d07ceaa67e8e6d0db6602115e9aa63c56621b5"
+  },
+  "Plane-4.7.2/CubeBlack": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "7a5e7704f10438b221f187fabe197e1f23072420f975d9433b1f2bca24069828"
+  },
+  "Plane-4.7.2/CubeOrange": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "1a10501c64544b3256b9ac48268411d57087a6ec47c03e7ba8cc670d5c16bb1c"
+  },
+  "Plane-4.7.2/CubeOrangePlus": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "6d7617a8f61a27f195cf340b6164a2779ab8f9c87c3ccb2ff6fc07b58c2d4b72"
+  },
+  "Plane-4.7.2/CubePurple": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "230f168f1b184b45a10450dafcebd7b269b18bd637e4c747af05be5e00b481f6"
+  },
+  "Plane-4.7.2/CubeYellow": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "fb096112ff68b97114dec3309ace9d6e5d87bed153315c70282532cdf662f1ff"
+  },
+  "Plane-4.7.2/JHEMCUF405PRO": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "524541a66fc259f459ed51db1bec67c17dd63cf1910e9aae52d78704757f39d9"
+  },
+  "Plane-4.7.2/MatekF405-Wing": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "fd27f62a5c805c8fbecc1b9cfd4e0f77dc60c23d311f942d2bab8296b41f17fb"
+  },
+  "Plane-4.7.2/MatekH743": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "78c2909ec94e6e17da53e52ce08f6639d7a68697ad2b51ee582a7f1d2bc44972"
+  },
+  "Plane-4.7.2/NarinFC-H7": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "8f2207c64a1860ba1d1803c8822be59dbf1a7d389c007c0239c756e355f955c2"
+  },
+  "Plane-4.7.2/OMNIBUSF7V2": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "9af417d4ce6cdd4ae94d3628deb374b335f3a538eef424ca590186ca67a07cd4"
+  },
+  "Plane-4.7.2/Pixhawk4": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "951cd5067844f6e5b76dc35fc9a5fb54880c759df7a1467b4b746ec1d1970db0"
+  },
+  "Plane-4.7.2/Pixhawk6X": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "1014c53a1a91814db1daff23004f1f38dca383997214c75aa3e9b139fae98d0e"
+  },
+  "Rover-4.4.0/CubeBlack": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "64f671018e450f479e3a4a29fb6b7b2b8991d40313dafd4f4837dc820947d33d"
+  },
+  "Rover-4.4.0/CubeOrange": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "366552c85f0e9dfa7d5dd78c5a09df31a513e3b69b7f3828fcc25828d7291f90"
+  },
+  "Rover-4.4.0/CubeOrangePlus": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "784c2c82e74c50fa214e3c3a58d0bf7f42dbc59fcf9df335dce05838fe371ef1"
+  },
+  "Rover-4.4.0/CubeYellow": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "f9cfa6e4d7bb3c15c11187463b94e735f6fa4bb535b387b427272ccf62361ab1"
+  },
+  "Rover-4.4.0/MatekF405-Wing": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "79252461d2c564ce78f2d1c361791f4d9a5990543b765e292dca9fa98cac74c8"
+  },
+  "Rover-4.4.0/MatekF765-SE": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "a8b5a04f0140e66d3d8a89eefaf5a7081a7193e792470a1de756e45a24bf9b5c"
+  },
+  "Rover-4.4.0/MatekH743": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "c6f971bb78f959b69d3a81f67c75e16a404672f0d44742bbfc8d15eca91f92e4"
+  },
+  "Rover-4.4.0/Pixhawk4": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "4eb16dd603e9a668a896c067a6f5c6e344cfaeee65b622743baa9ce04d2fba1c"
+  },
+  "Rover-4.4.0/Pixhawk6X": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "3c1a4bd7da6cca965f8b1b8ce2694c552d8f42b3e05563df2ca9f02c0888ac3b"
+  },
+  "Rover-4.4.0/fmuv3": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "ef4f68c9376c61240d8f70b7227c6c214135a51f89fe18cf007f4022bfd63fde"
+  },
+  "Rover-4.4.0/mRoControlZeroF7": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [
+    "42276130906"
+   ],
+   "main_apj_sha256": "24434c52ff866280e539a26f48d593fc7862ad68abc3f3bd8b9ccff001522838"
+  },
+  "Rover-4.4.0/mini-pix": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42277928415",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "31aee5228f102d38e814aacced275eb4c82289d8afd10e99a6c8edeb68c9bc45"
+  },
+  "Rover-4.5.7/CubeBlack": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "2c27f60d23bed769d2368673c70f143214de006176185968ec5382488205f7dc"
+  },
+  "Rover-4.5.7/CubeOrange": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "8bde604f0b751db69782009407f5dcaeebe433cecf8ce54ff4b99c86166f1dfd"
+  },
+  "Rover-4.5.7/CubeOrangePlus": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "bd67d9cc3fc4a2ebf13d075d8425a6326235e382e551f1abdd4cfa0def87509a"
+  },
+  "Rover-4.5.7/CubeYellow": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "04d0459a7d666702decd6b0a58bf0eda2412c021566ff005f59b0c00d9917eff"
+  },
+  "Rover-4.5.7/MFT-SEMA100": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "f14276e6cda823a758163905d5fdb79190a0e92f26507488c4650707df2a30e9"
+  },
+  "Rover-4.5.7/MatekF405-Wing": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "1a001eef3ac72c8983e0f7961ab4a7e75525d072516785387b9fb145f3edf4e8"
+  },
+  "Rover-4.5.7/MatekH743": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "f26e4a82b2c37fcb60159b29c43f60b946a626120c75b0419724c525b3456eb5"
+  },
+  "Rover-4.5.7/Pixhawk4": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "7003cbdd106dd72bf93346c38771b0181aecb1c7c6f4f65699f51729d7e04d22"
+  },
+  "Rover-4.5.7/Pixhawk5X": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "144c124c453c192db10537b305e0b058052f78956f372d4e32a3fbbe6be06d9a"
+  },
+  "Rover-4.5.7/Pixhawk6X": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "d690a8321e3f999a7c4d5b3ea1be5ac513d3d36dc418c298646986d1801d3d30"
+  },
+  "Rover-4.5.7/TMotorH743": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "a84c5dc2b1d27840dc4769ae37a899f23c1003e66486ec1729fbc85702211a8a"
+  },
+  "Rover-4.5.7/VRUBrain-v51": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "8d6666c224f36ee3be82d8ff2eb841352256fcea81b25d56437449cee842cc67"
+  },
+  "Rover-4.6.3/CubeBlack": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "1d08967a525d19d810eaad923b4f3634a1d97e971e390a5f1fc53c28a1f6c69d"
+  },
+  "Rover-4.6.3/CubeOrange": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "864f655bf757399a10360aaa9045af232a052062bb6f73f80d8b0d024965fc5a"
+  },
+  "Rover-4.6.3/CubeOrangePlus": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "b753f32cfa61209bbe1f31d9422986e636d241d9299460393fda691146ef9631"
+  },
+  "Rover-4.6.3/CubeYellow": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "13c238eabc7be2592669c3c7dcfc22f597e8487d0da17d7fe5c2b79bc796ca65"
+  },
+  "Rover-4.6.3/JHEMCU-H743HD": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "34ee6d1de5bd1c0ca50435015d7e9bb26491cc2260c5a414123fb640bee3042b"
+  },
+  "Rover-4.6.3/MatekF405-Wing": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "4183fd8dd24b7580721dc1a5c1500857935765885ce5be222ca18616feeb9833"
+  },
+  "Rover-4.6.3/MatekH743": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "e3a2cb389a43ae831bde0d30abc2c6d8426d52b489ffb19d5b3be14fcd3ec97e"
+  },
+  "Rover-4.6.3/MicoAir743-AIO": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "9e16c95228436b731ce364d9a4d49318de4f05acaabeaab1e49f69caa86405b5"
+  },
+  "Rover-4.6.3/PixPilot-V6PRO": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "3a930889c6d1e0674d6c66d494209cec8fe40cf407f0a7e321bfce4f9841b484"
+  },
+  "Rover-4.6.3/Pixhawk4": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "fe53b115791708e53e1f508611010e970757b97fca0b563e1559b1322e08813b"
+  },
+  "Rover-4.6.3/Pixhawk6X": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "41a26144ec82f800a75dbb30cf76991a3b141c7a3ca2218e1c2ad49c19b3ede2"
+  },
+  "Rover-4.6.3/Pixracer": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "88a8cc1e840408286ac48fc98e4983be29960fb7f1169c649b4781116b0d0b0b"
+  },
+  "Rover-4.7.2/BCubeF745v2": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "c0c979de6c97d5025cfe273222715f81a39fcfff5ffc73553e953af180b4e9fe"
+  },
+  "Rover-4.7.2/CubeBlack": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "84557e14fc35f216ad0e6571eafc75d07cd4984bccc84c4b77d5ee8462700c1b"
+  },
+  "Rover-4.7.2/CubeOrange": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "c9bc24f42e911fa6908406b4ccaeb574dde5415ab317642a290aad87bc6b9918"
+  },
+  "Rover-4.7.2/CubeOrangePlus": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "3e305bd9515b71281cb984206b4d8e516028486a76e0ba80941f5ff401125300"
+  },
+  "Rover-4.7.2/CubeYellow": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "a292580080a144da4c01d4222dc77f286570231d724a403585ca7344dd007fc8"
+  },
+  "Rover-4.7.2/KakuteF4": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "7cb5ef820d7c1bdd2c1b03d5e086d4fa162170e79807f145a708043eeb088c35"
+  },
+  "Rover-4.7.2/MFT-SEMA100": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "1503aa9ee228d1c8fde42838d501b4b4bde0f26a1843223385c356f19a1dfdce"
+  },
+  "Rover-4.7.2/MatekF405-Wing": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "af7db29fa227b0744573d12f407712feacf711c4f7d8bbf3a57ce0c3d7c1b64f"
+  },
+  "Rover-4.7.2/MatekH743": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "7dcb9189ecdebd84ba0c2a3e42ee25199a8b2b64027b4d70e8b0b2ba4d4d6471"
+  },
+  "Rover-4.7.2/PixFlamingo": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "b682e2ad08944d571a0fc58f9c4f1ff00c42858e3f91f14c2b31732ad4f8af89"
+  },
+  "Rover-4.7.2/Pixhawk4": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "e8ddd33b5e4a7442a26015898d044fdf7c46c1f9cd57ae3464fb8c7fbe195573"
+  },
+  "Rover-4.7.2/Pixhawk6X": {
+   "early_runs_different": [],
+   "early_runs_same": [
+    "42276130906",
+    "42290492511"
+   ],
+   "early_runs_without_digest": [],
+   "main_apj_sha256": "64955162416d1c47d669c50f75466998688dcdfd9b648412d29b5a5688c16ce5"
+  }
+ },
+ "targets_in_main_run": 152,
+ "targets_with_early_results": 152
+}
