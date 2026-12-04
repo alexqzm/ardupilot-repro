@@ -1,0 +1,80 @@
+--- /home/runner/work/_temp/out/ros-jazzy-etsi-its-spatem-ts-msgs/official/ros-jazzy-etsi-its-spatem-ts-msgs-dbgsym_3.5.0-1noble.20261105.054950_amd64.deb
++++ /home/runner/work/_temp/out/ros-jazzy-etsi-its-spatem-ts-msgs/io/run1/ros-jazzy-etsi-its-spatem-ts-msgs-dbgsym_3.5.0-1noble.20261105.054950_amd64.ddeb
+├── file list
+│ @@ -1,3 +1,3 @@
+│  -rw-r--r--   0        0        0        4 2026-11-05 05:49:50.000000 debian-binary
+│ --rw-r--r--   0        0        0      988 2026-11-05 05:49:50.000000 control.tar.zst
+│ --rw-r--r--   0        0        0  3391948 2026-11-05 05:49:50.000000 data.tar.zst
+│ +-rw-r--r--   0        0        0      980 2026-11-05 05:49:50.000000 control.tar.zst
+│ +-rw-r--r--   0        0        0  3391413 2026-11-05 05:49:50.000000 data.tar.zst
+├── control.tar.zst
+│ ├── control.tar
+│ │ ├── ./control
+│ │ │ @@ -6,8 +6,8 @@
+│ │ │  Architecture: amd64
+│ │ │  Maintainer: "Jean-Pierre Busch" <jean-pierre.busch@rwth-aachen.de>
+│ │ │  Installed-Size: 4193
+│ │ │  Depends: ros-jazzy-etsi-its-spatem-ts-msgs (= 3.5.0-1noble.20261105.054950)
+│ │ │  Section: debug
+│ │ │  Priority: optional
+│ │ │  Description: debug symbols for ros-jazzy-etsi-its-spatem-ts-msgs
+│ │ │ -Build-Ids: 063b494ac0df96065321a3c340baf2b490e26ac7 09c934c54d458bda8bfe57b57abc072a7ccfc0d7 151cbecde9c1bd14186d5b84bad0b42f08973763 2b7be6434653c7eba5dec22fe6cf9950a573aa89 50d6571e0c4c8f979467c553cc19da091fb56809 6f3becb94b35629b57a3bc1d807989b26c8563e4 d0d669178f26264cec029b8095d5466e76675489 f0be30edcae6302619dc342949c0fce9e9a0caa1 f222c12b10f7dded1eff61d31ee0ccad8ea5bae0 fdc382e26098759d90af465d7563a7fef58bd97b ff2d1644f1d270804bf34d7c857b1408afc1e8d8
+│ │ │ +Build-Ids: 09c934c54d458bda8bfe57b57abc072a7ccfc0d7 151cbecde9c1bd14186d5b84bad0b42f08973763 2b7be6434653c7eba5dec22fe6cf9950a573aa89 50d6571e0c4c8f979467c553cc19da091fb56809 6f3becb94b35629b57a3bc1d807989b26c8563e4 bfd413f4c9c8c69eab2c4e7be0e61f5194315859 d0d669178f26264cec029b8095d5466e76675489 f0be30edcae6302619dc342949c0fce9e9a0caa1 f222c12b10f7dded1eff61d31ee0ccad8ea5bae0 fdc382e26098759d90af465d7563a7fef58bd97b ff2d1644f1d270804bf34d7c857b1408afc1e8d8
+│ │ ├── ./md5sums
+│ │ │ ├── ./md5sums
+│ │ │ │┄ Files differ
+│ │ │ ├── line order
+│ │ │ │ @@ -1,11 +1,11 @@
+│ │ │ │ -usr/lib/debug/.build-id/06/3b494ac0df96065321a3c340baf2b490e26ac7.debug
+│ │ │ │  usr/lib/debug/.build-id/09/c934c54d458bda8bfe57b57abc072a7ccfc0d7.debug
+│ │ │ │  usr/lib/debug/.build-id/15/1cbecde9c1bd14186d5b84bad0b42f08973763.debug
+│ │ │ │  usr/lib/debug/.build-id/2b/7be6434653c7eba5dec22fe6cf9950a573aa89.debug
+│ │ │ │  usr/lib/debug/.build-id/50/d6571e0c4c8f979467c553cc19da091fb56809.debug
+│ │ │ │  usr/lib/debug/.build-id/6f/3becb94b35629b57a3bc1d807989b26c8563e4.debug
+│ │ │ │ +usr/lib/debug/.build-id/bf/d413f4c9c8c69eab2c4e7be0e61f5194315859.debug
+│ │ │ │  usr/lib/debug/.build-id/d0/d669178f26264cec029b8095d5466e76675489.debug
+│ │ │ │  usr/lib/debug/.build-id/f0/be30edcae6302619dc342949c0fce9e9a0caa1.debug
+│ │ │ │  usr/lib/debug/.build-id/f2/22c12b10f7dded1eff61d31ee0ccad8ea5bae0.debug
+│ │ │ │  usr/lib/debug/.build-id/fd/c382e26098759d90af465d7563a7fef58bd97b.debug
+│ │ │ │  usr/lib/debug/.build-id/ff/2d1644f1d270804bf34d7c857b1408afc1e8d8.debug
+├── data.tar.zst
+│ ├── data.tar
+│ │ ├── file list
+│ │ │ @@ -1,24 +1,24 @@
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:49:50.000000 ./
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:49:50.000000 ./usr/
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:49:50.000000 ./usr/lib/
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:49:50.000000 ./usr/lib/debug/
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/
+│ │ │ -drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/06/
+│ │ │ --rw-r--r--   0 root         (0) root         (0)   343416 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/06/3b494ac0df96065321a3c340baf2b490e26ac7.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/09/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    93552 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/09/c934c54d458bda8bfe57b57abc072a7ccfc0d7.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/15/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)  1201520 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/15/1cbecde9c1bd14186d5b84bad0b42f08973763.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/2b/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    75960 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/2b/7be6434653c7eba5dec22fe6cf9950a573aa89.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/50/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)    71000 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/50/d6571e0c4c8f979467c553cc19da091fb56809.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/6f/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)   223224 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/6f/3becb94b35629b57a3bc1d807989b26c8563e4.debug
+│ │ │ +drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/bf/
+│ │ │ +-rw-r--r--   0 root         (0) root         (0)   343424 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/bf/d413f4c9c8c69eab2c4e7be0e61f5194315859.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/d0/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)  1394000 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/d0/d669178f26264cec029b8095d5466e76675489.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/f0/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)   108944 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/f0/be30edcae6302619dc342949c0fce9e9a0caa1.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/f2/
+│ │ │  -rw-r--r--   0 root         (0) root         (0)   612456 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/f2/22c12b10f7dded1eff61d31ee0ccad8ea5bae0.debug
+│ │ │  drwxr-xr-x   0 root         (0) root         (0)        0 2026-11-05 05:49:50.000000 ./usr/lib/debug/.build-id/fd/
+├── stat {}
+│ @@ -1,8 +1,8 @@
+│  
+│ -  Size: 3393128   	Blocks: 6632       IO Block: 4096   regular file
+│ +  Size: 3392586   	Blocks: 6632       IO Block: 4096   regular file
+│  Device: 252,0	Links: 1
+│ -Access: (0644/-rw-r--r--)  Uid: ( 1001/  runner)   Gid: ( 1001/  runner)
+│ +Access: (0666/-rw-rw-rw-)  Uid: ( 1000/  ubuntu)   Gid: ( 1000/  ubuntu)
+│  
+│ -Modify: 2026-12-04 02:39:45.098420533 +0000
+│ +Modify: 2026-12-04 02:42:53.255157445 +0000

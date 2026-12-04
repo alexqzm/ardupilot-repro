@@ -1,0 +1,35 @@
+{
+ "deb": "ros-jazzy-crazyflie-server-py",
+ "version": "1.0.7-1noble.20261105.103952",
+ "snapshot": "2026-11-16",
+ "ros_snapshot": "2026-11-16",
+ "arch": "amd64",
+ "stratum": "other",
+ "status": "ok",
+ "image": "ubuntu:noble-20260917",
+ "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+ "ubuntu_snapshot": "20261105T103952Z",
+ "source_from": "building",
+ "entry_from": "official",
+ "prep_seconds": 11,
+ "env_seconds": 54,
+ "build_seconds": 38,
+ "builddeps": 16,
+ "installed": 511,
+ "installed_ros": 112,
+ "installed_ros_built_later": 0,
+ "installed_ros_built_later_list": [],
+ "main": {
+  "official": "731a70ff9e59c459bf46411333abd98138bc32f40f66c45028f74a0528bf3a1d",
+  "ours": "731a70ff9e59c459bf46411333abd98138bc32f40f66c45028f74a0528bf3a1d",
+  "identical": true,
+  "official_size": 35184,
+  "ours_size": 35184
+ },
+ "dbgsym": null,
+ "identical": true,
+ "repeat": {
+  "identical_to_run1": true,
+  "identical_to_official": true
+ }
+}

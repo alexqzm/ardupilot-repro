@@ -1,0 +1,209 @@
+[
+  {
+    "deb": "ros-jazzy-crazyflie-server-py",
+    "version": "1.0.7-1noble.20261105.103952",
+    "snapshot": "2026-11-16",
+    "ros_snapshot": "2026-11-16",
+    "arch": "amd64",
+    "stratum": "other",
+    "status": "ok",
+    "image": "ubuntu:noble-20260917",
+    "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+    "ubuntu_snapshot": "20261105T103952Z",
+    "source_from": "building",
+    "entry_from": "official",
+    "prep_seconds": 11,
+    "env_seconds": 54,
+    "build_seconds": 38,
+    "builddeps": 16,
+    "installed": 511,
+    "installed_ros": 112,
+    "installed_ros_built_later": 0,
+    "installed_ros_built_later_list": [],
+    "main": {
+      "official": "731a70ff9e59c459bf46411333abd98138bc32f40f66c45028f74a0528bf3a1d",
+      "ours": "731a70ff9e59c459bf46411333abd98138bc32f40f66c45028f74a0528bf3a1d",
+      "identical": true,
+      "official_size": 35184,
+      "ours_size": 35184
+    },
+    "dbgsym": null,
+    "identical": true,
+    "repeat": {
+      "identical_to_run1": true,
+      "identical_to_official": true
+    }
+  },
+  {
+    "deb": "ros-jazzy-etsi-its-spatem-ts-msgs",
+    "version": "3.5.0-1noble.20261105.054950",
+    "snapshot": "2026-11-16",
+    "ros_snapshot": "2026-11-16",
+    "arch": "amd64",
+    "stratum": "interfaces",
+    "status": "ok",
+    "image": "ubuntu:noble-20260917",
+    "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+    "ubuntu_snapshot": "20261105T054950Z",
+    "source_from": "building",
+    "entry_from": "official",
+    "prep_seconds": 10,
+    "env_seconds": 39,
+    "build_seconds": 429,
+    "builddeps": 7,
+    "installed": 444,
+    "installed_ros": 75,
+    "installed_ros_built_later": 0,
+    "installed_ros_built_later_list": [],
+    "main": {
+      "official": "ef8ea431811466f2573ae1cc0713fb0564c2e5d8872248365cc4a952b0942aaa",
+      "ours": "8c51a50b2ded40aa0480f3dbce8356d5c39af3aea77ff3287ff27c2c8a1245c5",
+      "identical": false,
+      "official_size": 344568,
+      "ours_size": 344418,
+      "diffoscope": "diffoscope-deb.txt"
+    },
+    "dbgsym": {
+      "official": "289afdf903fc6dc009c4748fdab3773de61f3af4ceeff01a873e6b67db16714a",
+      "ours": "52a0c299cab5b221741a6936035ef813cd19fc795493a7e30751aa2791806503",
+      "identical": false,
+      "official_size": 3393128,
+      "ours_size": 3392586,
+      "diffoscope": "diffoscope-dbgsym.txt"
+    },
+    "identical": false,
+    "repeat": {
+      "identical_to_run1": false,
+      "identical_to_official": false,
+      "diffoscope": "diffoscope-run1-run2.txt"
+    },
+    "hashseed": {
+      "run3_identical_to_run4": true,
+      "run3_identical_to_official": false
+    }
+  },
+  {
+    "deb": "ros-jazzy-robot-localization",
+    "version": "3.8.4-1noble.20261105.105419",
+    "snapshot": "2026-11-16",
+    "ros_snapshot": "2026-11-16",
+    "arch": "amd64",
+    "stratum": "interfaces",
+    "status": "ok",
+    "image": "ubuntu:noble-20260917",
+    "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+    "ubuntu_snapshot": "20261105T105419Z",
+    "source_from": "building",
+    "entry_from": "official",
+    "prep_seconds": 11,
+    "env_seconds": 48,
+    "build_seconds": 964,
+    "builddeps": 28,
+    "installed": 532,
+    "installed_ros": 125,
+    "installed_ros_built_later": 0,
+    "installed_ros_built_later_list": [],
+    "main": {
+      "official": "d0ad0c15455b0b0b731955a0a464259450ec012b5a9e3aa29aee0ec0ba06abe4",
+      "ours": "e2ff40791c0827ae763acec82b1f0b03a475414d24055d2de656bf88bc8d5749",
+      "identical": false,
+      "official_size": 914632,
+      "ours_size": 914630,
+      "diffoscope": "diffoscope-deb.txt"
+    },
+    "dbgsym": {
+      "official": "a07e8217f38a8fb9dadf64836e427a38d8ac048c9c6874a64d79aa492606d5b4",
+      "ours": "e07c2efabdf12d9a1cf85fdd06b388ba8fddde7032fc0c97b1239d7d0e727b94",
+      "identical": false,
+      "official_size": 21989228,
+      "ours_size": 21987908,
+      "diffoscope": "diffoscope-dbgsym.txt"
+    },
+    "identical": false,
+    "repeat": {
+      "identical_to_run1": false,
+      "identical_to_official": false,
+      "diffoscope": "diffoscope-run1-run2.txt"
+    },
+    "hashseed": {
+      "run3_identical_to_run4": true,
+      "run3_identical_to_official": false
+    }
+  },
+  {
+    "deb": "ros-jazzy-ros-babel-fish",
+    "version": "2.26.40-1noble.20261105.103317",
+    "snapshot": "2026-11-16",
+    "ros_snapshot": "2026-11-16",
+    "arch": "amd64",
+    "stratum": "interfaces",
+    "status": "ok",
+    "image": "ubuntu:noble-20260917",
+    "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+    "ubuntu_snapshot": "20261105T103317Z",
+    "source_from": "gbp",
+    "entry_from": "official",
+    "prep_seconds": 47,
+    "env_seconds": 59,
+    "build_seconds": 199,
+    "builddeps": 13,
+    "installed": 493,
+    "installed_ros": 97,
+    "installed_ros_built_later": 0,
+    "installed_ros_built_later_list": [],
+    "main": {
+      "official": "3e5ae5c69d72b14087b0a8c8734e94c7688c8c868bbd82e11b4a02a380396306",
+      "ours": "3e5ae5c69d72b14087b0a8c8734e94c7688c8c868bbd82e11b4a02a380396306",
+      "identical": true,
+      "official_size": 371766,
+      "ours_size": 371766
+    },
+    "dbgsym": {
+      "official": "0ba41b996257c0f7a0d09aa4728335639c438b2f736475429be53581d9e8d0e1",
+      "ours": "0ba41b996257c0f7a0d09aa4728335639c438b2f736475429be53581d9e8d0e1",
+      "identical": true,
+      "official_size": 7010534,
+      "ours_size": 7010534
+    },
+    "identical": true,
+    "repeat": {
+      "identical_to_run1": true,
+      "identical_to_official": true
+    }
+  },
+  {
+    "deb": "ros-jazzy-tobas-tile-proxy",
+    "version": "2.16.9-1noble.20261019.185324",
+    "snapshot": "2026-11-16",
+    "ros_snapshot": "2026-11-16",
+    "arch": "amd64",
+    "stratum": "python",
+    "status": "ok",
+    "image": "ubuntu:noble-20260917",
+    "image_digest": "ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55",
+    "ubuntu_snapshot": "20261019T185324Z",
+    "source_from": "gbp",
+    "entry_from": "official",
+    "prep_seconds": 110,
+    "env_seconds": 48,
+    "build_seconds": 38,
+    "builddeps": 6,
+    "installed": 293,
+    "installed_ros": 1,
+    "installed_ros_built_later": 0,
+    "installed_ros_built_later_list": [],
+    "main": {
+      "official": "eff467387df5bc58a0cb09b7b90a003ab572f6db45d38f3686da9119c30f91da",
+      "ours": "eff467387df5bc58a0cb09b7b90a003ab572f6db45d38f3686da9119c30f91da",
+      "identical": true,
+      "official_size": 6598,
+      "ours_size": 6598
+    },
+    "dbgsym": null,
+    "identical": true,
+    "repeat": {
+      "identical_to_run1": true,
+      "identical_to_official": true
+    }
+  }
+]

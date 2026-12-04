@@ -1,0 +1,5 @@
+ros-jazzy-etsi-its-spatem-ts-msgs (3.5.0-1noble.20261105.054950) noble; urgency=high
+
+  * Append timestamp when binarydeb was built.
+
+ -- "Jean-Pierre Busch" <jean-pierre.busch@rwth-aachen.de>  Wed, 04 Nov 2026 21:49:50 -0800
