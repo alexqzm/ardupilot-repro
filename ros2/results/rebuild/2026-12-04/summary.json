@@ -1,0 +1,403 @@
+{
+ "tool": "rosrepro 0.0.2",
+ "targets": 250,
+ "outcomes": {
+  "bitwise": 193,
+  "deb_only": 0,
+  "differs": 57,
+  "failed": 0
+ },
+ "bitwise_share": 0.772,
+ "bitwise_wilson95": [
+  0.7161087831505828,
+  0.8196587019238954
+ ],
+ "built": 250,
+ "bitwise_share_of_built": 0.772,
+ "bitwise_wilson95_of_built": [
+  0.7161087831505828,
+  0.8196587019238954
+ ],
+ "determinism": {
+  "deterministic": 214,
+  "hashseed": 35,
+  "nondeterministic": 1
+ },
+ "env_exact": 231,
+ "source_from": {
+  "building": 202,
+  "gbp": 48
+ },
+ "by_stratum": {
+  "compiled": {
+   "n": 114,
+   "bitwise": 106,
+   "deb_only": 0,
+   "differs": 8,
+   "failed": 0
+  },
+  "interfaces": {
+   "n": 39,
+   "bitwise": 6,
+   "deb_only": 0,
+   "differs": 33,
+   "failed": 0
+  },
+  "other": {
+   "n": 74,
+   "bitwise": 62,
+   "deb_only": 0,
+   "differs": 12,
+   "failed": 0
+  },
+  "python": {
+   "n": 15,
+   "bitwise": 15,
+   "deb_only": 0,
+   "differs": 0,
+   "failed": 0
+  },
+  "vendor": {
+   "n": 8,
+   "bitwise": 4,
+   "deb_only": 0,
+   "differs": 4,
+   "failed": 0
+  }
+ },
+ "differing_classes": {
+  "elf": 34,
+  "generated_source": 25,
+  "python": 1
+ },
+ "stratified": {
+  "estimate": 0.7718593269580113,
+  "ci95_normal": [
+   0.7346211697606987,
+   0.8090974841553239
+  ],
+  "strata": {
+   "compiled": {
+    "N": 1123,
+    "n": 114,
+    "k": 106,
+    "share": 0.9298245614035088,
+    "wilson95": [
+     0.8676111649415449,
+     0.96401465657103
+    ]
+   },
+   "interfaces": {
+    "N": 386,
+    "n": 39,
+    "k": 6,
+    "share": 0.15384615384615385,
+    "wilson95": [
+     0.07247472376982099,
+     0.29729463648926696
+    ]
+   },
+   "other": {
+    "N": 729,
+    "n": 74,
+    "k": 62,
+    "share": 0.8378378378378378,
+    "wilson95": [
+     0.7376018659372965,
+     0.9047293642002805
+    ]
+   },
+   "python": {
+    "N": 149,
+    "n": 15,
+    "k": 15,
+    "share": 1.0,
+    "wilson95": [
+     0.7961166989641515,
+     1.0
+    ]
+   },
+   "vendor": {
+    "N": 77,
+    "n": 8,
+    "k": 4,
+    "share": 0.5,
+    "wilson95": [
+     0.21521606221387757,
+     0.7847839377861224
+    ]
+   }
+  }
+ },
+ "hidden_inputs": {
+  "H1-rosidl": {
+   "title": "генератор кода rosidl: порядок обхода множества зависит от PYTHONHASHSEED",
+   "packages": [
+    "ros-jazzy-automotive-navigation-msgs",
+    "ros-jazzy-autoware-adapi-v1-msgs",
+    "ros-jazzy-autoware-internal-planning-msgs",
+    "ros-jazzy-autoware-perception-msgs",
+    "ros-jazzy-cob-msgs",
+    "ros-jazzy-data-tamer-msgs",
+    "ros-jazzy-data-tamer-tools",
+    "ros-jazzy-ds-dbw-msgs",
+    "ros-jazzy-dynamic-tf-publisher",
+    "ros-jazzy-etsi-its-spatem-ts-msgs",
+    "ros-jazzy-fusioncore-ros",
+    "ros-jazzy-grid-map-msgs",
+    "ros-jazzy-kartech-linear-actuator-msgs",
+    "ros-jazzy-leo-msgs",
+    "ros-jazzy-map-msgs",
+    "ros-jazzy-marker-msgs",
+    "ros-jazzy-marti-introspection-msgs",
+    "ros-jazzy-moveit-task-constructor-msgs",
+    "ros-jazzy-mqtt-client-interfaces",
+    "ros-jazzy-nebula-msgs",
+    "ros-jazzy-nmea-msgs",
+    "ros-jazzy-novatel-oem6-msgs",
+    "ros-jazzy-orbbec-camera-msgs",
+    "ros-jazzy-rmf-door-msgs",
+    "ros-jazzy-rmw-dds-common",
+    "ros-jazzy-robot-localization",
+    "ros-jazzy-rosbag2-interfaces",
+    "ros-jazzy-rosbag2-performance-benchmarking-msgs",
+    "ros-jazzy-septentrio-gnss-driver",
+    "ros-jazzy-soccer-model-msgs",
+    "ros-jazzy-statistics-msgs",
+    "ros-jazzy-theora-image-transport",
+    "ros-jazzy-tobas-mission-msgs",
+    "ros-jazzy-twist-mux-msgs"
+   ],
+   "evidence": "две наши сборки различаются, две с PYTHONHASHSEED=0 совпадают; различаются сгенерированные *__description.c и библиотеки rosidl_generator_c"
+  },
+  "H1-rosidl, вероятно": {
+   "title": "тот же механизм, не подтверждён",
+   "packages": [
+    "ros-jazzy-open-sound-control-msgs"
+   ],
+   "evidence": "две наши сборки совпали между собой; от официальной отличается только библиотека rosidl_generator_c (Build ID и debuglink)"
+  },
+  "H1-pip": {
+   "title": "случайное имя временного каталога pip в файлах .pyc",
+   "packages": [
+    "ros-jazzy-mvsim"
+   ],
+   "evidence": "четыре наши сборки, в том числе две с PYTHONHASHSEED=0, различаются; в .pyc записаны разные каталоги pip-target-…"
+  },
+  "H2": {
+   "title": "сдвиг зависимостей: время файлов-хуков окружения из ament_cmake_core",
+   "packages": [
+    "ros-jazzy-ament-download",
+    "ros-jazzy-asio-cmake-module",
+    "ros-jazzy-canboat-vendor",
+    "ros-jazzy-ecl-build",
+    "ros-jazzy-etsi-its-denm-coding",
+    "ros-jazzy-fastrtps-cmake-module",
+    "ros-jazzy-gz-ogre-next-vendor",
+    "ros-jazzy-lanelet2-python",
+    "ros-jazzy-nlohmann-json-schema-validator-vendor",
+    "ros-jazzy-ros-environment",
+    "ros-jazzy-ros-workspace",
+    "ros-jazzy-tinyxml2-vendor",
+    "ros-jazzy-urg-c"
+   ],
+   "evidence": "различается только время ament_prefix_path.sh и path.sh; пересборка против снимка, где все зависимости ROS собраны раньше официальной сборки (2026-04-13, 2026-06-18, 2026-09-11), совпала побитово"
+  },
+  "H2, без снимка": {
+   "title": "тот же сдвиг, проверить нечем: подходящего снимка нет",
+   "packages": [
+    "ros-jazzy-tobas-dparam-common",
+    "ros-jazzy-tobas-quadprog",
+    "ros-jazzy-tobas-real-common",
+    "ros-jazzy-tobas-string-tools",
+    "ros-jazzy-tobas-wind-model"
+   ],
+   "evidence": "различаются те же два файла (в официальном пакете 2026-02-23 15:57:35); пакеты собраны 19.10.2026, ближайший снимок — 2026-11-16, а в нём 16 зависимостей собраны позже"
+  },
+  "H3": {
+   "title": "сборочная машина: -mtune=native",
+   "packages": [
+    "ros-jazzy-mrpt-libposes"
+   ],
+   "evidence": "различается машинный код libmrpt-bayes и libmrpt-poses; MRPT компилирует с -mtune=native (этап 2)"
+  },
+  "H4": {
+   "title": "время работы фермы в датах изменения файлов",
+   "packages": [
+    "ros-jazzy-audio-common",
+    "ros-jazzy-gtsam"
+   ],
+   "evidence": "gtsam: Pose2.h изменён патчем debian-changes-4.2.0-4noble при распаковке, у официального файла 05:53:19 — на секунду раньше отметки времени сборки, поэтому дата не ограничена (у нас 05:53:20); audio_common: дата в changelog пакета исходников (24.09.2026 07:00) позже его сборки фермой (21.09.2026 00:35:50), и дата debian/copyright из этой сборки попала в пакет; у нас пакет исходников собран заново из тега"
+  }
+ },
+ "runs": [
+  "jazzy-2026-11-16-n250-run47210563918",
+  "jazzy-2026-11-16-n250-rerun-run47253213734"
+ ],
+ "confirm": [
+  {
+   "deb": "ros-jazzy-ament-download",
+   "ros_snapshot": "2026-04-13",
+   "outcome": "bitwise",
+   "determinism": "deterministic",
+   "installed_ros_built_later": 0
+  },
+  {
+   "deb": "ros-jazzy-asio-cmake-module",
+   "ros_snapshot": "2026-04-13",
+   "outcome": "bitwise",
+   "determinism": "deterministic",
+   "installed_ros_built_later": 0
+  },
+  {
+   "deb": "ros-jazzy-canboat-vendor",
+   "ros_snapshot": "2026-04-13",
+   "outcome": "bitwise",
+   "determinism": "deterministic",
+   "installed_ros_built_later": 0
+  },
+  {
+   "deb": "ros-jazzy-ecl-build",
+   "ros_snapshot": "2026-04-13",
+   "outcome": "bitwise",
+   "determinism": "deterministic",
+   "installed_ros_built_later": 0
+  },
+  {
+   "deb": "ros-jazzy-etsi-its-denm-coding",
+   "ros_snapshot": "2026-09-11",
+   "outcome": "bitwise",
+   "determinism": "deterministic",
+   "installed_ros_built_later": 0
+  },
+  {
+   "deb": "ros-jazzy-fastrtps-cmake-module",
+   "ros_snapshot": "2026-06-18",
+   "outcome": "bitwise",
+   "determinism": "deterministic",
+   "installed_ros_built_later": 0
+  },
+  {
+   "deb": "ros-jazzy-gz-ogre-next-vendor",
+   "ros_snapshot": "2026-04-13",
+   "outcome": "bitwise",
+   "determinism": "deterministic",
+   "installed_ros_built_later": 0
+  },
+  {
+   "deb": "ros-jazzy-lanelet2-python",
+   "ros_snapshot": "2026-09-11",
+   "outcome": "bitwise",
+   "determinism": "deterministic",
+   "installed_ros_built_later": 0
+  },
+  {
+   "deb": "ros-jazzy-nlohmann-json-schema-validator-vendor",
+   "ros_snapshot": "2026-04-13",
+   "outcome": "bitwise",
+   "determinism": "deterministic",
+   "installed_ros_built_later": 0
+  },
+  {
+   "deb": "ros-jazzy-ros-environment",
+   "ros_snapshot": "2026-04-13",
+   "outcome": "bitwise",
+   "determinism": "deterministic",
+   "installed_ros_built_later": 0
+  },
+  {
+   "deb": "ros-jazzy-ros-workspace",
+   "ros_snapshot": "2026-04-13",
+   "outcome": "bitwise",
+   "determinism": "deterministic",
+   "installed_ros_built_later": 0
+  },
+  {
+   "deb": "ros-jazzy-tinyxml2-vendor",
+   "ros_snapshot": "2026-04-13",
+   "outcome": "bitwise",
+   "determinism": "deterministic",
+   "installed_ros_built_later": 0
+  },
+  {
+   "deb": "ros-jazzy-urg-c",
+   "ros_snapshot": "2026-04-13",
+   "outcome": "bitwise",
+   "determinism": "deterministic",
+   "installed_ros_built_later": 0
+  }
+ ],
+ "causes": {
+  "сдвиг зависимостей ROS (снимок окружения)": [
+   "ros-jazzy-ament-download",
+   "ros-jazzy-asio-cmake-module",
+   "ros-jazzy-canboat-vendor",
+   "ros-jazzy-ecl-build",
+   "ros-jazzy-etsi-its-denm-coding",
+   "ros-jazzy-fastrtps-cmake-module",
+   "ros-jazzy-gz-ogre-next-vendor",
+   "ros-jazzy-lanelet2-python",
+   "ros-jazzy-nlohmann-json-schema-validator-vendor",
+   "ros-jazzy-ros-environment",
+   "ros-jazzy-ros-workspace",
+   "ros-jazzy-tinyxml2-vendor",
+   "ros-jazzy-tobas-dparam-common",
+   "ros-jazzy-tobas-quadprog",
+   "ros-jazzy-tobas-real-common",
+   "ros-jazzy-tobas-string-tools",
+   "ros-jazzy-tobas-wind-model",
+   "ros-jazzy-urg-c"
+  ],
+  "другое": [
+   "ros-jazzy-audio-common",
+   "ros-jazzy-gtsam",
+   "ros-jazzy-mrpt-libposes",
+   "ros-jazzy-mvsim",
+   "ros-jazzy-open-sound-control-msgs"
+  ],
+  "rosidl: порядок обхода множества (PYTHONHASHSEED)": [
+   "ros-jazzy-automotive-navigation-msgs",
+   "ros-jazzy-autoware-adapi-v1-msgs",
+   "ros-jazzy-autoware-internal-planning-msgs",
+   "ros-jazzy-autoware-perception-msgs",
+   "ros-jazzy-cob-msgs",
+   "ros-jazzy-data-tamer-msgs",
+   "ros-jazzy-data-tamer-tools",
+   "ros-jazzy-ds-dbw-msgs",
+   "ros-jazzy-dynamic-tf-publisher",
+   "ros-jazzy-etsi-its-spatem-ts-msgs",
+   "ros-jazzy-fusioncore-ros",
+   "ros-jazzy-grid-map-msgs",
+   "ros-jazzy-kartech-linear-actuator-msgs",
+   "ros-jazzy-leo-msgs",
+   "ros-jazzy-map-msgs",
+   "ros-jazzy-marker-msgs",
+   "ros-jazzy-marti-introspection-msgs",
+   "ros-jazzy-moveit-task-constructor-msgs",
+   "ros-jazzy-mqtt-client-interfaces",
+   "ros-jazzy-nebula-msgs",
+   "ros-jazzy-nmea-msgs",
+   "ros-jazzy-novatel-oem6-msgs",
+   "ros-jazzy-orbbec-camera-msgs",
+   "ros-jazzy-rmf-door-msgs",
+   "ros-jazzy-rmw-dds-common",
+   "ros-jazzy-robot-localization",
+   "ros-jazzy-rosbag2-interfaces",
+   "ros-jazzy-rosbag2-performance-benchmarking-msgs",
+   "ros-jazzy-septentrio-gnss-driver",
+   "ros-jazzy-soccer-model-msgs",
+   "ros-jazzy-statistics-msgs",
+   "ros-jazzy-theora-image-transport",
+   "ros-jazzy-tobas-mission-msgs",
+   "ros-jazzy-twist-mux-msgs"
+  ]
+ },
+ "bitwise_with_corrected_environment": {
+  "k": 206,
+  "n": 250,
+  "wilson95": [
+   0.7719933833943993,
+   0.8662002385325525
+  ]
+ }
+}

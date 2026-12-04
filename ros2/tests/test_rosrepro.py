@@ -166,3 +166,21 @@ def test_differing_files_and_wilson():
     assert [rebuilds.file_class(f) for f in files] == ["generated_source", "elf"]
     lo, hi = rebuilds.wilson(46, 48)
     assert round(lo, 4) == 0.8602 and round(hi, 4) == 0.9885
+
+
+def test_stratified_and_stage_readme():
+    def row(deb, stratum, outcome):
+        return {"deb": deb, "stratum": stratum, "outcome": outcome, "determinism": "deterministic",
+                "differing_files": [], "differing_classes": [], "status": "ok", "attempts": ["x-run1"]}
+    rows = [row("a", "s1", "bitwise"), row("b", "s1", "differs"), row("c", "s2", "bitwise"), row("d", "s2", "deb_only")]
+    st = rebuilds.stratified(rows, {"s1": 30, "s2": 10})
+    # 0.75 * 1/2 + 0.25 * 2/2; s2 has p = 1, so only s1 adds variance: 0.75^2 * (1 - 2/30) * 0.25 / 1
+    assert abs(st["estimate"] - 0.625) < 1e-12
+    half = 1.959963984540054 * (0.75 ** 2 * (1 - 2 / 30) * 0.25) ** 0.5
+    assert abs(st["ci95_normal"][1] - (0.625 + half)) < 1e-12
+    assert st["strata"]["s2"]["k"] == 2 and st["strata"]["s1"]["n"] == 2
+    s = rebuilds.summary(rows)
+    s["stratified"] = st
+    s["hidden_inputs"] = {"H1": {"title": "t", "packages": ["b"], "evidence": "e"}}
+    text = rebuilds.readme(rows, s, "x", stage=3)
+    assert text.startswith("# Этап 3:") and "Стратифицированная оценка" in text and "| H1: t | 1 | b | e |" in text
