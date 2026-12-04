@@ -1,109 +1,125 @@
-# Изменения
+# Changelog
 
-Формат — [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/),
-версии — [SemVer](https://semver.org/lang/ru/). До 1.0 форматы плана и результатов могут меняться.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions follow
+[SemVer](https://semver.org/). Before 1.0 the formats of the plan and of the results may change.
 
 ## [Unreleased]
 
 ## [0.1.3] — 2026-12-04
 
-Данные, на которые опирается текст статьи о пересборке прошивок ArduPilot и которых не было в
-архиве 0.1.2.
+The data that the paper on rebuilding ArduPilot firmware relies on and that the 0.1.2 archive did
+not contain, and the documentation in English.
 
-### Добавлено
-- Результаты ранних запусков плана `study-2026-11` (42276130906, 42277928415, 42284373594,
-  42290492511) — артефакты `results-all` в `results/early-runs/` — и их сравнение с основным
-  прогоном в `results/repeats/` (`ci/collect_repeats.py`, рабочий процесс `evidence`): каждая из
-  152 сборок повторена в двух–четырёх ранних запусках, во всех 331 паре дайджесты `.apj` совпали.
-- Сверка архива тулчейна `gcc-arm-none-eabi-10-2020-q4-major` с тем же архивом на сайте Arm
-  (`results/toolchain/`): побитово совпадает с архивом firmware.ardupilot.org и с закреплённым
-  SHA-256.
-- Команда `aprepro archive`: сверяет коммиты файлов `.apj` стабильных выпусков в манифесте с
-  коммитами тегов выпусков.
-- Снимок манифеста от 03.12.2026 (`data/manifest-2026-12-03.json.gz`) и сверка архива с тегами для
-  снимков 06.11.2026 и 03.12.2026 (`results/archive-tags`): из выпусков исследования расходится
-  только Copter-4.6.3, выпуск 4.7.3 согласован с тегами у Copter, Plane и Rover. О находках
-  исследования сообщено разработчикам ArduPilot: issues
-  [#35525](https://github.com/ArduPilot/ardupilot/issues/35525) (zlib),
-  [#35526](https://github.com/ArduPilot/ardupilot/issues/35526) (архив Copter 4.6.3),
-  [#35527](https://github.com/ArduPilot/ardupilot/issues/35527) (пути у SPRacingH7).
+### Added
+- Results of the early runs of the plan `study-2026-11` (42276130906, 42277928415, 42284373594,
+  42290492511), the `results-all` artifacts in `results/early-runs/`, and their comparison with the
+  main run in `results/repeats/` (`ci/collect_repeats.py`, workflow `evidence`): each of the 152
+  builds was repeated in two to four early runs, and the `.apj` digests agree in all 331 pairs.
+- Comparison of the toolchain archive `gcc-arm-none-eabi-10-2020-q4-major` with the same archive on
+  Arm's site (`results/toolchain/`): it is byte-identical to the archive on firmware.ardupilot.org
+  and matches the pinned SHA-256.
+- Command `aprepro archive`: compares the commits of the `.apj` files of stable releases in the
+  manifest with the commits of the release tags.
+- Manifest snapshot of 3 December 2026 (`data/manifest-2026-12-03.json.gz`) and the archive check
+  against the tags for the snapshots of 6 November and 3 December 2026 (`results/archive-tags`): of
+  the releases of the study only Copter-4.6.3 diverges, and release 4.7.3 is consistent with its tags
+  for Copter, Plane and Rover. The findings of the study were reported to the ArduPilot developers in
+  issues [#35525](https://github.com/ArduPilot/ardupilot/issues/35525) (zlib),
+  [#35526](https://github.com/ArduPilot/ardupilot/issues/35526) (Copter 4.6.3 archive) and
+  [#35527](https://github.com/ArduPilot/ardupilot/issues/35527) (paths in SPRacingH7).
 
-### Исправлено
-- Методика: пар повторных сборок 331, а не 326, и ранних повторов на сборку от двух до четырёх.
-  Прежний подсчёт не был сохранён и по артефактам ранних запусков не воспроизводится.
+### Changed
+- The documentation is in English only: README, methodology, the READMEs of the result
+  directories, this changelog, `CITATION.cff`, `.zenodo.json` and the package description.
+  `README.en.md` is merged into `README.md`. The raw artifacts of the early runs and the note in the
+  metadata of the 3 December snapshot are kept as recorded, in Russian.
+- `aprepro report` and `aprepro archive` write their tables and text in English; `docs/results.md`
+  and the results block of the README are regenerated. Percentages are written as `86.0%`.
+- README: repeatability of the builds and the toolchain check against Arm's archive.
 
-### Изменено
-- README и README.en.md: повторяемость сборки и сверка тулчейна с архивом Arm.
+### Fixed
+- Methodology: 331 pairs of repeated builds, not 326, and two to four early repeats per build. The
+  earlier count was not saved and cannot be reproduced from the artifacts of the early runs.
 
 ## [0.1.2] — 2026-12-02
 
-Архив выпуска на Zenodo — [doi:10.5281/zenodo.24742169](https://doi.org/10.5281/zenodo.24742169).
+Zenodo archive of the release: [doi:10.5281/zenodo.24742169](https://doi.org/10.5281/zenodo.24742169).
 
-### Изменено
-- Случай Copter 4.6.3 в README и методике: тег указывает на коммит перевыпуска 20.11.2025
-  ([объявление](https://discuss.ardupilot.org/t/copter-4-6-3-released/140596)), а архив `stable-4.6.3` по снимку манифеста отстаёт от него —
-  прошивки плат собраны из `3fc7011a`, из `92b0cd78` только `sitl` и `sitl-heli`. Совпадение с
-  коммитом, который называет сервер, показывает, что образ получается из этого коммита, но не что
-  коммит и есть выпуск.
-- Предикат аттестации дополнен полями `source.tagCommit` (коммит тега выпуска) и
-  `environment.python` (версия интерпретатора); тип предиката прежний. Аттестации основного
-  прогона и вариантов перевыпущены из сохранённых результатов командой `aprepro attest`, без
-  пересборки; идентификатор `builder` прежний — запуск, в котором выполнены сборки. Поля, которых
-  нет в результатах ранних вариантов (`toolchainDir` у `build-path`, весь блок `environment` у
-  локального `zlib-ng`), записаны как `null`.
-- CI сверяет план со снимком манифеста без поля `"tool"`: план составлен версией 0.1.0.
-- README: пример проверки подписи относится к запуску с `attest`; опубликованный прогон не подписан.
+### Changed
+- The Copter 4.6.3 case in the README and the methodology: the tag points to the commit of the
+  re-release of 20 November 2025
+  ([announcement](https://discuss.ardupilot.org/t/copter-4-6-3-released/140596)), while the
+  `stable-4.6.3` archive lags behind it according to the manifest snapshot: the board firmware was
+  built from `3fc7011a`, and only `sitl` and `sitl-heli` from `92b0cd78`. A match with the commit
+  that the server names shows that the image is what that commit builds into, not that the commit is
+  the release.
+- The attestation predicate gained the fields `source.tagCommit` (the commit of the release tag) and
+  `environment.python` (the interpreter version); the predicate type is unchanged. The attestations
+  of the main run and of the variants were reissued from the stored results with `aprepro attest`,
+  without rebuilding; the `builder` id is unchanged, the run in which the builds were made. Fields
+  missing from the results of early variants (`toolchainDir` for `build-path`, the whole
+  `environment` block for the local `zlib-ng` build) are written as `null`.
+- CI compares the plan with the manifest snapshot without the `"tool"` field: the plan was made with
+  version 0.1.0.
+- README: the signature verification example applies to a run with `attest`; the published run is
+  not signed.
 
-### Добавлено
-- `README.en.md` — описание исследования, находок и запуска на английском.
-- Команда `aprepro attest`.
+### Added
+- `README.en.md`: the study, its findings and how to run it, in English.
+- Command `aprepro attest`.
 
 ## [0.1.1] — 2026-12-01
 
-Повторный выпуск того же коммита, что 0.1.0: выпуску 0.1.0 Zenodo не выдал DOI. Архив выпуска 0.1.1
-на Zenodo — [doi:10.5281/zenodo.24719243](https://doi.org/10.5281/zenodo.24719243). Код, данные и
-номер версии в файлах (0.1.0) не менялись: номер входит в план (`"tool"`), и CI сверяет план со
-снимком манифеста.
+A re-release of the same commit as 0.1.0, because Zenodo did not issue a DOI for 0.1.0. Zenodo archive
+of release 0.1.1: [doi:10.5281/zenodo.24719243](https://doi.org/10.5281/zenodo.24719243). Code,
+data and the version number in the files (0.1.0) are unchanged: the number is part of the plan
+(`"tool"`), and CI compares the plan with the manifest snapshot.
 
 ## [0.1.0] — 2026-12-01
 
-### Добавлено
-- Инструмент `aprepro`: манифест firmware.ardupilot.org, план с постоянной панелью плат и
-  детерминированной выборкой, исходники по коммиту, тулчейн с закреплённым SHA-256, сборка waf,
-  сверка `.apj`, разбор расхождений по ELF и ROMFS, аттестации in-toto с предикатом пересборки SCII,
-  сводка с интервалами Уилсона.
-- План `plans/study-2026-11.json` (13 групп, 152 сборки) и снимок манифеста от 06.11.2026.
-- Workflow `rebuild` для GitHub Actions: группы плана параллельно, проверка классического zlib,
-  необязательная бесключевая подпись аттестаций.
-- Методика и находки до прогона: зависимость прошивки от реализации zlib в Python, тег Copter-4.6.3
-  и тип выпуска в образе.
-- Проверка чувствительности к zlib по официальным ELF: блоки ROMFS пережимаются zlib среды и zlib-ng.
-- Пути сборки в образах: `build_paths` находит в загружаемых секциях ELF пути к файлам дерева
-  ArduPilot (абсолютные через `__FILE__` и относительные из отладочной информации) и каталоги
-  сборки и тулчейна (не меньше трёх компонентов: короче бывают случайные байты образа);
-  причина расхождения `build-path` в разборе.
-- `aprepro run --src-root`, `--out-dir` и `--toolchain-dir`: дерево, каталог сборки вне дерева
-  (`waf configure --out`, как у `Tools/scripts/build_binaries.py`) и тулчейн в заданных каталогах;
-  условия записываются в результат и в предикат аттестации (`environment`).
-- Результаты: основной прогон 42298809011 (152 сборки, `results/study-2026-11/`), варианты
-  `build-path` (42287280730) и `server-layout` (42290481338); методика дополнена находками прогона
-  и проверкой повторяемости.
-- Варианты прогона `results/<вариант>/<план>/` и таблица «Проверка причин повторной сборкой» в
-  сводке; в workflow `rebuild` — параметры `boards`, `src_root`, `out_dir`, `toolchain_dir`, `variant`.
+### Added
+- The `aprepro` tool: the firmware.ardupilot.org manifest, a plan with a fixed panel of boards and a
+  deterministic sample, source at a commit, a toolchain with a pinned SHA-256, the waf build,
+  comparison of `.apj` files, diagnosis of mismatches by ELF and ROMFS, in-toto attestations with
+  the SCII rebuild predicate, a summary with Wilson intervals.
+- The plan `plans/study-2026-11.json` (13 groups, 152 builds) and the manifest snapshot of
+  6 November 2026.
+- The `rebuild` workflow for GitHub Actions: the groups of a plan in parallel, a check for classic
+  zlib, optional keyless signing of the attestations.
+- Methodology and the findings before the run: the dependence of the firmware on the zlib
+  implementation in Python, the Copter-4.6.3 tag and the release type in the image.
+- Check of the sensitivity to zlib on the official ELF files: the ROMFS blocks are recompressed with
+  the environment's zlib and with zlib-ng.
+- Build paths in the images: `build_paths` finds, in the loadable sections of an ELF file, paths to
+  files of the ArduPilot tree (absolute through `__FILE__`, and relative from debug data) and build
+  and toolchain directories (at least three components: shorter ones occur as random bytes of the
+  image); the cause `build-path` in the diagnosis.
+- `aprepro run --src-root`, `--out-dir` and `--toolchain-dir`: the tree, a build directory outside
+  the tree (`waf configure --out`, as in `Tools/scripts/build_binaries.py`) and the toolchain in given
+  directories; the conditions are recorded in the result and in the attestation predicate
+  (`environment`).
+- Results: the main run 42298809011 (152 builds, `results/study-2026-11/`), the variants
+  `build-path` (42287280730) and `server-layout` (42290481338); the methodology gained the findings
+  of the run and the repeatability check.
+- Run variants `results/<variant>/<plan>/` and the table of causes confirmed by variant rebuilds in
+  the summary; the `rebuild` workflow gained the inputs `boards`, `src_root`, `out_dir`,
+  `toolchain_dir` and `variant`.
 
-### Исправлено
-- Сборка всегда с удалением каталога `build/` целиком: после удаления каталога одной платы waf не
-  собирал следующую (прерванный запуск 42274617056).
-- Линейка 4.4 собирается Python 3.10 (поле `python` групп плана): waf из 4.4 несовместим с 3.11.
-- Инициализируются все подмодули дерева: сборке 4.4 нужен `modules/uavcan`.
-- Загрузки повторяются и при обрыве ответа (`IncompleteRead`); непредвиденная ошибка на одной плате
-  не прерывает группу.
-- Платы, у которых вся прошивка во внешней флеш-памяти (SPRacingH7: пустой `image`, образ в
-  `extf_image`), сверяются по образу extf, а не отбрасываются как «файл без образа».
-- Артефакты `rebuild` содержат только результаты своего запуска: раньше в них попадал и каталог
-  `results/` из репозитория.
-- `requires-python >= 3.10`: инструментом запускаются и группы линейки 4.4 (Python 3.10); CI
-  проверяет 3.10, 3.11 и 3.13.
-- Границы интервала Уилсона округляются один раз, при выводе. Сводка хранила их с четырьмя знаками
-  и при выводе округляла ещё раз, поэтому для 46 из 48 верхняя граница выходила 98,9 % вместо
-  98,8 % (README, `docs/results.md`, `docs/methodology.md`).
+### Fixed
+- The build always removes the whole `build/` directory: after the directory of one board was
+  removed, waf did not build the next one (aborted run 42274617056).
+- The 4.4 line is built with Python 3.10 (the `python` field of the plan's groups): waf from 4.4 does
+  not work with 3.11.
+- All submodules of the tree are initialized: the 4.4 build needs `modules/uavcan`.
+- Downloads are retried when the response is cut off (`IncompleteRead`); an unexpected error on one
+  board does not abort the group.
+- Boards whose whole firmware is in external flash (SPRacingH7: empty `image`, the image in
+  `extf_image`) are compared by the extf image instead of being dropped as "a file without an
+  image".
+- The `rebuild` artifacts contain only the results of their own run: earlier they also included the
+  `results/` directory of the repository.
+- `requires-python >= 3.10`: the tool also runs the groups of the 4.4 line (Python 3.10); CI tests
+  3.10, 3.11 and 3.13.
+- The bounds of the Wilson interval are rounded once, on output. The summary stored them with four
+  digits and rounded them again on output, so for 46 of 48 the upper bound came out as 98.9% instead
+  of 98.8% (README, `docs/results.md`, `docs/methodology.md`).

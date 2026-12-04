@@ -1,12 +1,13 @@
-# Чувствительность к реализации zlib
+# Sensitivity to the zlib implementation
 
-Локальный прогон 06.11.2026: группа Copter-4.7.2 плана `study-2026-11`, плата CubeOrange, сборка
-интерпретатором Python 3.11.18, собранным с zlib-ng (`zlib.ZLIB_RUNTIME_VERSION` =
-`1.3.1.zlib-ng`), машина с двумя ядрами. Тот же коммит, тот же тулчейн, чистая сборка.
+Local run of 6 November 2026: group Copter-4.7.2 of the plan `study-2026-11`, board CubeOrange,
+built by Python 3.11.18 linked with zlib-ng (`zlib.ZLIB_RUNTIME_VERSION` = `1.3.1.zlib-ng`) on a
+two-core machine. Same commit, same toolchain, clean build.
 
-Итог `not-reproducible`: образ на 112 байт длиннее официального, 1388 областей различий,
-214 798 различающихся байт. Разбор по ELF (`diagnosis`): размером различаются только пять блоков
-ROMFS, их распакованное содержимое совпадает с официальным — причина `romfs-compression`.
+Result `not-reproducible`: the image is 112 bytes longer than the official one, with 1,388
+differing regions and 214,798 differing bytes. The diagnosis by ELF (`diagnosis`): only the five
+ROMFS blocks differ in size, and their decompressed content equals the official one; the cause is
+`romfs-compression`.
 
-Та же сборка интерпретатором с классическим zlib 1.3.2 дала `.apj`, побитово совпадающий с
-официальным; в основном прогоне в GitHub Actions эта плата собирается заново.
+The same build by an interpreter with classic zlib 1.3.2 gave an `.apj` bit-identical to the
+official one; in the main run in GitHub Actions this board is rebuilt from scratch.

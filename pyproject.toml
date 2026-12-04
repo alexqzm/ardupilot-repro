@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "ardupilot-repro"
 dynamic = ["version"]
-description = "Воспроизводимость официальных прошивок ArduPilot: пересборка из тегов, побитовая сверка с firmware.ardupilot.org, разбор расхождений, аттестации пересборки"
+description = "Reproducibility of official ArduPilot firmware: rebuilds from release commits, bit-for-bit comparison with firmware.ardupilot.org, diagnosis of mismatches, rebuild attestations"
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
