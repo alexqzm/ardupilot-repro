@@ -1,0 +1,90 @@
+{
+ "board": "SPRacingH7",
+ "build_commit": "db53a28f321dc8233ee49d3cc6b395b5835c768b",
+ "build_from": "release",
+ "build_seconds": 107.7,
+ "configure_seconds": 0.8,
+ "error": "в файле нет образа",
+ "finished": "2026-11-06T19:07:57Z",
+ "firmware_version": "4.4.4-FIRMWARE_VERSION_TYPE_OFFICIAL",
+ "git_version_commit": "db53a28f321dc8233ee49d3cc6b395b5835c768b",
+ "group": "Copter-4.4.4",
+ "manifest_commit": "db53a28f321dc8233ee49d3cc6b395b5835c768b",
+ "official_url": "https://firmware.ardupilot.org/Copter/stable-4.4.4/SPRacingH7/arducopter.apj",
+ "plan": "study-2026-11",
+ "python_zlib": "1.3",
+ "role": "sample",
+ "romfs_official": {
+  "blobs": [
+   {
+    "content_size": 26624,
+    "format": "gzip",
+    "local_zlib_equal": true,
+    "name": "ap_romfs_0",
+    "size": 18557,
+    "zlib_ng_equal": false
+   },
+   {
+    "content_size": 13824,
+    "format": "gzip",
+    "local_zlib_equal": true,
+    "name": "ap_romfs_1",
+    "size": 3239,
+    "zlib_ng_equal": false
+   },
+   {
+    "content_size": 13824,
+    "format": "gzip",
+    "local_zlib_equal": true,
+    "name": "ap_romfs_2",
+    "size": 3165,
+    "zlib_ng_equal": false
+   },
+   {
+    "content_size": 13824,
+    "format": "gzip",
+    "local_zlib_equal": true,
+    "name": "ap_romfs_3",
+    "size": 3049,
+    "zlib_ng_equal": false
+   },
+   {
+    "content_size": 13824,
+    "format": "gzip",
+    "local_zlib_equal": true,
+    "name": "ap_romfs_4",
+    "size": 3183,
+    "zlib_ng_equal": false
+   },
+   {
+    "content_size": 13824,
+    "format": "gzip",
+    "local_zlib_equal": true,
+    "name": "ap_romfs_5",
+    "size": 3068,
+    "zlib_ng_equal": false
+   },
+   {
+    "content_size": 3122,
+    "format": "gzip",
+    "local_zlib_equal": true,
+    "name": "ap_romfs_6",
+    "size": 1272,
+    "zlib_ng_equal": true
+   }
+  ],
+  "compressed": 7,
+  "local_zlib_all_equal": true,
+  "zlib": "1.3",
+  "zlib_ng": "2.3.3",
+  "zlib_ng_differs": true
+ },
+ "schema": "ardupilot-repro/result/v1",
+ "stage": "compare",
+ "started": "2026-11-06T19:06:07Z",
+ "tag": "Copter-4.4.4",
+ "tag_commit": "db53a28f321dc8233ee49d3cc6b395b5835c768b",
+ "vehicle": "Copter",
+ "verdict": "error",
+ "version": "4.4.4"
+}

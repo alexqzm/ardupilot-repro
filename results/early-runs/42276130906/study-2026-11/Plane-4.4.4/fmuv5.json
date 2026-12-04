@@ -1,0 +1,56 @@
+{
+ "board": "fmuv5",
+ "build_commit": "16b783822905668b160b0eb1ef5599ce0d3a0231",
+ "build_from": "release",
+ "error": "/opt/hostedtoolcache/Python/3.10.22/x64/bin/python ./waf plane -j4: код 1\nre_lowpolh.bin\nTraceback (most recent call last):\n  File \"/home/runner/work/_temp/work/src/16b783822905/modules/waf/waflib/Scripting.py\", line 158, in waf_entry_point\n    run_commands()\n  File \"/home/runner/work/_temp/work/src/16b783822905/modules/waf/waflib/Scripting.py\", line 251, in run_commands\n    ctx = run_command(cmd_name)\n  File \"/home/runner/work/_temp/work/src/16b783822905/modules/waf/waflib/Scripting.py\", line 235, in run_command\n    ctx.execute()\n  File \"/home/runner/work/_temp/work/src/16b783822905/Tools/ardupilotwaf/ardupilotwaf.py\", line 206, in execute\n    return execute_method(self)\n  File \"/home/runner/work/_temp/work/src/16b783822905/modules/waf/waflib/Scripting.py\", line 573, in execute\n    return execute_method(self)\n  File \"/home/runner/work/_temp/work/src/16b783822905/modules/waf/waflib/Build.py\", line 231, in execute\n    self.execute_build()\n  File \"/home/runner/work/_temp/work/src/16b783822905/modules/waf/waflib/Build.py\", line 244, in execute_build\n    self.recurse([self.run_dir])\n  File \"/home/runner/work/_temp/work/src/16b783822905/modules/waf/waflib/Context.py\", line 286, in recurse\n    user_function(self)\n  File \"/home/runner/work/_temp/work/src/16b783822905/wscript\", line 825, in build\n    _build_dynamic_sources(bld)\n  File \"/home/runner/work/_temp/work/src/16b783822905/wscript\", line 675, in _build_dynamic_sources\n    bld.srcnode.find_dir('modules/uavcan/libuavcan/include').abspath()\nAttributeError: 'NoneType' object has no attribute 'abspath'\n",
+ "finished": "2026-11-06T19:09:26Z",
+ "firmware_version": "4.4.4-FIRMWARE_VERSION_TYPE_OFFICIAL",
+ "git_version_commit": "16b783822905668b160b0eb1ef5599ce0d3a0231",
+ "group": "Plane-4.4.4",
+ "manifest_commit": "16b783822905668b160b0eb1ef5599ce0d3a0231",
+ "official_url": "https://firmware.ardupilot.org/Plane/stable-4.4.4/fmuv5/arduplane.apj",
+ "plan": "study-2026-11",
+ "python_zlib": "1.3",
+ "role": "sample",
+ "romfs_official": {
+  "blobs": [
+   {
+    "content_size": 16448,
+    "format": "gzip",
+    "local_zlib_equal": true,
+    "name": "ap_romfs_0",
+    "size": 11641,
+    "zlib_ng_equal": false
+   },
+   {
+    "content_size": 5014,
+    "format": "gzip",
+    "local_zlib_equal": true,
+    "name": "ap_romfs_1",
+    "size": 1814,
+    "zlib_ng_equal": false
+   },
+   {
+    "content_size": 41148,
+    "format": "gzip",
+    "local_zlib_equal": true,
+    "name": "ap_romfs_2",
+    "size": 29849,
+    "zlib_ng_equal": false
+   }
+  ],
+  "compressed": 3,
+  "local_zlib_all_equal": true,
+  "zlib": "1.3",
+  "zlib_ng": "2.3.3",
+  "zlib_ng_differs": true
+ },
+ "schema": "ardupilot-repro/result/v1",
+ "stage": "build",
+ "started": "2026-11-06T19:09:23Z",
+ "tag": "Plane-4.4.4",
+ "tag_commit": "16b783822905668b160b0eb1ef5599ce0d3a0231",
+ "vehicle": "Plane",
+ "verdict": "error",
+ "version": "4.4.4"
+}

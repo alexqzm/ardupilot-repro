@@ -29,6 +29,12 @@ the manifest snapshot of 6 November 2026 and GitHub Actions runners with `ubuntu
 - Random part of the sample: 46 of 48 reproducible (95.8%), 95% Wilson interval 86.0% to 98.8%.
 - By series: 4.4 — 34 of 36, 4.5 — 33 of 36, 4.6 — 30 of 36, 4.7 — 36 of 36.
 - Built from the `Copter-4.6.3` tag: 0 of 8.
+- Repeatability: each of the 152 builds was also run in two to four earlier runs of the plan on
+  other GitHub Actions virtual machines with the same directory layout; in all 331 pairs of an early
+  run and the main run the `.apj` digests agree, for mismatching images too. Another 34 early builds
+  failed and gave no digest. The artifacts of the early runs are in
+  [`results/early-runs/`](results/early-runs/), the comparison in
+  [`results/repeats/`](results/repeats/) (`ci/collect_repeats.py`).
 
 The full tables are in [`docs/results.md`](docs/results.md) (in Russian).
 
@@ -157,7 +163,9 @@ Three vehicle types, four release series and 12 boards per group; Sub, helicopte
 Tracker, AP_Periph and formats other than `.apj` were not rebuilt. The environment of the official
 build server is not published: its zlib implementation is inferred from which output matches, and
 its directories from the paths in the official images. The toolchain SHA-256 is pinned on first
-download. The state of the server's archive is known from the manifest snapshot of 6 November 2026; on
+download from firmware.ardupilot.org; the archive of the same release downloaded from Arm's site on
+4 December 2026 is byte-identical to it ([`results/toolchain/`](results/toolchain/)), so the server
+distributes Arm's release unchanged. The state of the server's archive is known from the manifest snapshot of 6 November 2026; on
 2 December 2026 the board directories in `stable-4.6.3` were dated 4 November 2025.
 A match confirms that the firmware is built from the named commit, not that the code is safe.
 
