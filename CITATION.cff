@@ -4,7 +4,7 @@ title: "ardupilot-repro: reproducibility of official ArduPilot firmware"
 type: software
 version: 0.1.3
 date-released: 2026-12-04
-doi: 10.5281/zenodo.24742169
+doi: 10.5281/zenodo.24825752
 license: Apache-2.0
 repository-code: "https://github.com/alexqzm/ardupilot-repro"
 authors:
